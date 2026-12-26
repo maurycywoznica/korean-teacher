@@ -21,7 +21,7 @@ function weakSpots(limit = 8) {
         kind: 'card',
         mod: deck,
         id: it.id,
-        label: it.ko || it.char || it.id,
+        label: C.textOf(it) || it.id,
         sub: it.pl || it.name_pl || it.name_en || '',
         mastery: sum.mastery,
         acc: sum.acc,

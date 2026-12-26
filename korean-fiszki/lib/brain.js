@@ -129,7 +129,7 @@ function buildDigest(now = Date.now()) {
   };
   const catalog = {};
   for (const deck of C.FLASH_DECKS) {
-    catalog[deck] = C.loadDeck(deck).map((it) => (deck === 'slowa' ? `${it.id}=${it.ko}` : `${it.id}=${it.char}`));
+    catalog[deck] = C.loadDeck(deck).map((it) => `${it.id}=${C.textOf(it)}`);
   }
   catalog.batchim = C.batchimSkillKeys();
   const knowledge = C.loadKnowledge().topics.map((t) => ({
@@ -164,6 +164,7 @@ function normalizeModule(m) {
   if (s.startsWith('samog')) return 'samogloski';
   if (s.startsWith('spol') || s.startsWith('spół')) return 'spolgloski';
   if (s.startsWith('pola') || s.startsWith('połą')) return 'polaczenia';
+  if (s.startsWith('zda')) return 'zdania';
   if (s.startsWith('slow') || s.startsWith('słów') || s.includes('word')) return 'slowa';
   return null;
 }
@@ -182,7 +183,7 @@ function makeKeyResolver(module) {
   }
   const items = C.loadDeck(module);
   const ids = new Set(items.map((it) => it.id));
-  const byChar = new Map(items.map((it) => [it.ko || it.char, it.id]));
+  const byChar = new Map(items.map((it) => [C.textOf(it), it.id]));
   return (raw) => {
     let k = String(raw || '').trim();
     k = k.replace(new RegExp(`^${module}:`), '').split('=')[0].trim();
@@ -206,7 +207,7 @@ function focusItem(module, key) {
     return { key, label: i ? (i.kind === 'final' ? key : i.short) : key, title: i ? i.note : '', tier: i ? i.tier : null };
   }
   const it = C.loadDeck(module).find((x) => x.id === key);
-  return { key, label: it ? it.ko || it.char : key, title: it ? it.pl || it.name_pl || it.name_en || '' : '' };
+  return { key, label: it ? C.textOf(it) : key, title: it ? it.pl || it.name_pl || it.name_en || '' : '' };
 }
 
 

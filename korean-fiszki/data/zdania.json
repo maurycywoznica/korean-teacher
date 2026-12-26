@@ -1,0 +1,22 @@
+[
+  {"id":"z-gram-01","text":"저는 밥을 먹어요.","pl":"Jem posiłek.","words":[["저는","ja"],["밥을","posiłek"],["먹어요","jem"]],"note":"Czasownik stoi na końcu. 을 oznacza rzecz, z którą coś robisz."},
+  {"id":"z-gram-02","text":"고양이가 우유를 마셔요.","pl":"Kot pije mleko.","words":[["고양이가","kot"],["우유를","mleko"],["마셔요","pije"]],"note":"Kolejność: kto, co, robi. 가 oznacza tego, kto to robi."},
+  {"id":"z-gram-03","text":"한국어를 공부해요.","pl":"Uczę się koreańskiego.","words":[["한국어를","koreański"],["공부해요","uczę się"]],"note":"„Ja” można pominąć, gdy wiadomo, o kim mowa."},
+  {"id":"z-gram-04","text":"한국어는 어려워요.","pl":"Koreański jest trudny.","words":[["한국어는","koreański"],["어려워요","jest trudny"]],"note":"어려워요 to już całe „jest trudny”, bez osobnego słowa „jest”."},
+  {"id":"z-gram-05","text":"오늘은 바빠요.","pl":"Dziś jestem zajęty.","words":[["오늘은","dziś"],["바빠요","jestem zajęty"]],"note":"은 pokazuje temat zdania: „co do dzisiaj…”."},
+  {"id":"z-gram-06","text":"누가 왔어요?","pl":"Kto przyszedł?","words":[["누가","kto"],["왔어요","przyszedł"]],"note":"왔어요 to czas przeszły od 와요 („przychodzi”)."},
+  {"id":"z-gram-07","text":"친구가 왔어요.","pl":"Przyjaciel przyszedł.","words":[["친구가","przyjaciel"],["왔어요","przyszedł"]],"note":"To odpowiedź na pytanie „kto?”, dlatego 가, a nie 는."},
+  {"id":"z-gram-08","text":"고양이가 귀여워요.","pl":"Kot jest uroczy.","words":[["고양이가","kot"],["귀여워요","jest uroczy"]]},
+  {"id":"z-gram-09","text":"물을 마셔요.","pl":"Piję wodę.","words":[["물을","wodę"],["마셔요","piję"]],"note":"을 po spółgłosce (물), 를 po samogłosce (우유)."},
+  {"id":"z-gram-10","text":"책을 읽어요.","pl":"Czytam książkę.","words":[["책을","książkę"],["읽어요","czytam"]],"note":"읽어요 czytasz [일거요]: ㄱ przechodzi do następnej sylaby."},
+  {"id":"z-gram-11","text":"학교에 가요.","pl":"Idę do szkoły.","words":[["학교에","do szkoły"],["가요","idę"]],"note":"에 pokazuje, dokąd idziesz."},
+  {"id":"z-gram-12","text":"학교에서 공부해요.","pl":"Uczę się w szkole.","words":[["학교에서","w szkole"],["공부해요","uczę się"]],"note":"에서 to miejsce, w którym coś robisz."},
+  {"id":"z-gram-13","text":"집에서 왔어요.","pl":"Przyszedłem z domu.","words":[["집에서","z domu"],["왔어요","przyszedłem"]],"note":"Przy ruchu 에서 znaczy „skąd”."},
+  {"id":"z-gram-14","text":"세 시에 만나요.","pl":"Spotykamy się o trzeciej.","words":[["세","trzy"],["시에","o godzinie"],["만나요","spotykamy się"]],"note":"에 stoi też po godzinie: „o której”."},
+  {"id":"z-gram-15","text":"밥을 먹었어요.","pl":"Zjadłem posiłek.","words":[["밥을","posiłek"],["먹었어요","zjadłem"]],"note":"먹어요 to „jem”, 먹었어요 to „zjadłem”."},
+  {"id":"z-gram-16","text":"밥을 먹을 거예요.","pl":"Zjem posiłek.","words":[["밥을","posiłek"],["먹을 거예요","zjem"]],"note":"-을 거예요 mówi o przyszłości."},
+  {"id":"z-gram-17","text":"밥을 안 먹어요.","pl":"Nie jem posiłku.","words":[["밥을","posiłek"],["안","nie"],["먹어요","jem"]],"note":"안 („nie”) stoi tuż przed czasownikiem."},
+  {"id":"z-gram-18","text":"학생이 아니에요.","pl":"Nie jestem uczniem.","words":[["학생이","uczniem"],["아니에요","nie jestem"]],"note":"Przed 아니에요 stoi 이 po spółgłosce albo 가 po samogłosce."},
+  {"id":"z-gram-19","text":"밥을 먹었어요?","pl":"Zjadłeś posiłek?","words":[["밥을","posiłek"],["먹었어요","zjadłeś"]],"note":"Pytanie różni się tylko melodią: głos idzie w górę na końcu."},
+  {"id":"z-gram-20","text":"어디에 가요?","pl":"Dokąd idziesz?","words":[["어디에","dokąd"],["가요","idziesz"]]}
+]

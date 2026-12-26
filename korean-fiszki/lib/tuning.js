@@ -6,6 +6,8 @@ const store = require('./store');
 const PARAMS = {
   now_session_size: { label: 'Długość sesji „Na teraz”', unit: 'zadań', min: 5, max: 50, step: 1, default: 30, needs_ok: true },
   new_per_session: { label: 'Ile nowych rzeczy na sesję', unit: 'szt.', min: 0, max: 10, step: 1, default: 4 },
+  // zdania mają własny limit: przy new_per_session = 1 prawie by nie wchodziły
+  new_sentences: { label: 'Ile nowych zdań na sesję', unit: 'zdań', min: 0, max: 20, step: 1, default: 5, needs_ok: true },
   auto_advance_ms: { label: 'Tempo: przejście dalej po dobrej odpowiedzi', unit: 'ms (0 = czekaj na Enter)', min: 0, max: 3000, step: 100, default: 1100 },
   flash_session_size: { label: 'Długość sesji fiszek', unit: 'kart', min: 3, max: 40, step: 1, default: 40, needs_ok: true },
   batchim_session_size: { label: 'Długość sesji batchimu', unit: 'ćwiczeń', min: 4, max: 30, step: 1, default: 20, needs_ok: true },

@@ -14,15 +14,17 @@ const DECKS = {
   polaczenia: 'polaczenia.json',
   slowa: 'slowa.json',
   frazy: 'frazy.json',
+  zdania: 'zdania.json',
   gramatyka: 'gramatyka.json',
 };
-const FLASH_DECKS = ['samogloski', 'spolgloski', 'polaczenia', 'slowa', 'frazy'];
+const FLASH_DECKS = ['samogloski', 'spolgloski', 'polaczenia', 'slowa', 'frazy', 'zdania'];
 const MODULE_LABELS = {
   samogloski: 'Samogłoski',
   spolgloski: 'Spółgłoski',
   polaczenia: 'Połączenia',
   slowa: 'Słówka',
   frazy: 'Zwroty',
+  zdania: 'Zdania ze słuchu',
   gramatyka: 'Gramatyka',
   batchim: 'Batchim',
   powtorka: 'Sprawdzian pamięci',
@@ -55,7 +57,9 @@ function readDataFile(file) {
 
 function loadDeck(name) {
   if (!DECKS[name]) return [];
-  return readDataFile(DECKS[name]);
+  const items = readDataFile(DECKS[name]);
+  // zdania z zajęć (mają datę lekcji) przed własnymi zdaniami aplikacji
+  return name === 'zdania' ? [...items].sort((a, b) => Boolean(b.lesson) - Boolean(a.lesson)) : items;
 }
 
 function loadBatchim() {
@@ -91,9 +95,12 @@ function markLessonRead(topic, lesson, isRead = true) {
   return { ok: true, read_at: h.knowledge_read[`${topic}:${lesson}`] || null };
 }
 
+// tekst karty w języku nauki: zdania mają `text`, słówka i zwroty `ko`, litery `char`
+const textOf = (item) => item.text || item.ko || item.char;
+
 function itemLabel(deck, item) {
   if (!item) return '?';
-  if (item.ko) return `${item.ko} (${item.pl})`;
+  if (item.text || item.ko) return `${textOf(item)} (${item.pl})`;
   const name = item.name_pl || item.name_en || '';
   return name ? `${item.char} (${name})` : item.char;
 }
@@ -168,6 +175,6 @@ function batchimUnlockedTier(states) {
 
 module.exports = {
   DECKS, FLASH_DECKS, MODULE_LABELS,
-  PRIVATE_DIR, readDataFile, loadDeck, loadBatchim, loadKnowledge, markLessonRead, itemLabel,
+  PRIVATE_DIR, readDataFile, loadDeck, loadBatchim, loadKnowledge, markLessonRead, textOf, itemLabel,
   deckStates, batchimStates, batchimSkillKeys, skillInfo, batchimUnlockedTier,
 };

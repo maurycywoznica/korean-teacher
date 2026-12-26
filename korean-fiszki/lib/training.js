@@ -33,19 +33,25 @@ function publicEntry(key, entry) {
 // Kolejka fiszek: najpierw to, co wskazało MiMo, potem „nie wiem” z ostatnich sesji,
 // potem reszta wg pilności (słabe i zaległe przed świeżo opanowanymi).
 // Zasada rozdziałów: NOWE karty tylko z otwartych rozdziałów; widziane wracają jako powtórki.
-function flashQueue(deck, { focus = [], count = flashSize(), scope = null } = {}) {
+// Zdania: najwyżej `maxNew` nowych, po kolei z pliku; widziane tylko po błędzie albo po terminie —
+// inaczej sesję dopełniłyby zdania sprzed minuty.
+function flashQueue(deck, { focus = [], count = flashSize(), scope = null, maxNew = deck === 'zdania' ? tuning.get('new_sentences') : Infinity } = {}) {
   const progress = store.loadProgress();
   const now = Date.now();
   const { items, states } = C.deckStates(deck, now);
   const byId = new Map(items.map((it) => [it.id, it]));
   const entry = (id) => progress.items[`${deck}:${id}`];
   const seen = (id) => (states.get(id) || {}).n > 0;
-  const allowed = (it) => (scope ? chapters.inScope(deck, it, scope) : true) && chapters.eligible(deck, it, seen(it.id));
+  const sentences = deck === 'zdania';
+  const waiting = (it) => !seen(it.id) || Boolean(entry(it.id)?.needs_review) || M.dueTs(states.get(it.id)) <= now;
+  const allowed = (it) => (scope ? chapters.inScope(deck, it, scope) : true) && chapters.eligible(deck, it, seen(it.id)) && (!sentences || waiting(it));
 
   const picked = [];
   const used = new Set();
+  let newLeft = maxNew;
   const push = (it) => {
     if (!it || used.has(it.id) || !allowed(it)) return;
+    if (!seen(it.id) && newLeft-- <= 0) return;
     used.add(it.id);
     picked.push(it);
   };
@@ -53,7 +59,7 @@ function flashQueue(deck, { focus = [], count = flashSize(), scope = null } = {}
   const available = items.filter((it) => !isHidden(entry(it.id), now) && allowed(it));
   available.filter((it) => entry(it.id)?.needs_review).forEach(push);
   available
-    .map((it) => ({ it, p: M.priority(states.get(it.id), now) + Math.random() * 0.35 }))
+    .map((it, i) => ({ it, p: sentences && !seen(it.id) ? 1 - i / 1000 : M.priority(states.get(it.id), now) + Math.random() * 0.35 }))
     .sort((a, b) => b.p - a.p)
     .forEach(({ it }) => push(it));
 
@@ -256,9 +262,10 @@ function startSession({ source = 'deck', deck, suggestion_id, focus, label, max_
   }
   // Talia liter (samogłoski, spółgłoski, połączenia) to test literek, nie słówek.
   // Orzech i sprawdzian pamięci z innych talii zostają przy „Na teraz”, batchimie i słówkach.
-  const LETTER_DECKS = ['samogloski', 'spolgloski', 'polaczenia'];
-  const letterDeck = LETTER_DECKS.includes(deck);
-  if (letterDeck) recallWanted = 0;
+  // Zdania tak samo: sesja to same zdania.
+  const PLAIN_DECKS = ['samogloski', 'spolgloski', 'polaczenia', 'zdania'];
+  const plainDeck = PLAIN_DECKS.includes(deck);
+  if (plainDeck) recallWanted = 0;
 
   // „Orzech do zgryzienia” NA POCZĄTKU KAŻDEJ sesji: słowa z głoskami, które będą w odpytywaniu.
   // Wpisana w Ustawieniach długość sesji obejmuje też orzecha (20 = razem z rozbiegiem).
@@ -350,7 +357,7 @@ function startSession({ source = 'deck', deck, suggestion_id, focus, label, max_
     const weakChars = picked.flatMap((it) =>
       it.char || it.symbol ? [it.char || it.symbol] : (it.syllables || []).flatMap((s) => [s.cho, s.jung, s.jong].filter(Boolean))
     );
-    const nut = letterDeck ? [] : orzechTasks(jamoForKeys(weakChars), tuning.get('orzech_size'));
+    const nut = plainDeck ? [] : orzechTasks(jamoForKeys(weakChars), tuning.get('orzech_size'));
     tasks = flashQueue(deck, { count: Math.max(3, flashSize() - nut.length - recallWanted), scope });
     tasks = withOrzech(tasks, nut);
     title = chDef ? chDef.title : C.MODULE_LABELS[deck];
