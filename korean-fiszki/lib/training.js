@@ -288,30 +288,36 @@ function startSession({ source = 'deck', deck, suggestion_id, focus, label, max_
     let sugBlocks = sug.blocks;
     if (letterPhase) {
       sugBlocks = sugBlocks.filter((b) => b.module !== 'slowa');
-      if (!sugBlocks.length) {
-        sugBlocks = [{ module: 'polaczenia', focus: [], count: 8, why: 'dwuznaki samogłoskowe — najpierw litery', new: false, scope: { deck: 'polaczenia', kind: L.VOWEL_KIND } }];
+      if (!sugBlocks.some((b) => b.module !== 'zdania')) {
+        sugBlocks = [...sugBlocks, { module: 'polaczenia', focus: [], count: 8, why: 'dwuznaki samogłoskowe — najpierw litery', new: false, scope: { deck: 'polaczenia', kind: L.VOWEL_KIND } }];
       }
     }
     const nut = letterPhase ? [] : orzechTasks(jamoForKeys(sugBlocks.filter((b) => !b.new).flatMap((b) => b.focus)), tuning.get('orzech_size'));
     const quiz = Math.max(4, tuning.get('now_session_size') - nut.length - recallWanted);
-    const sum = sugBlocks.reduce((n, b) => n + (Number(b.count) || 0), 0) || 1;
-    const counts = sugBlocks.map((b) => Math.max(2, Math.round(((Number(b.count) || 8) * quiz) / sum)));
-    for (let i = 0; counts.reduce((a, c) => a + c, 0) !== quiz && i < 200; i++) {
+    // nowe zdania mają własny limit, więc ich liczby nie skalujemy; reszta dzieli się tym, co zostało
+    const fixed = (b) => b.module === 'zdania' && b.new;
+    const reserved = sugBlocks.filter(fixed).reduce((n, b) => n + b.count, 0);
+    const open = sugBlocks.filter((b) => !fixed(b));
+    const total = reserved + (open.length ? Math.max(4, quiz - reserved) : 0);
+    const sum = open.reduce((n, b) => n + (Number(b.count) || 0), 0) || 1;
+    const counts = sugBlocks.map((b) => (fixed(b) ? b.count : Math.max(2, Math.round(((Number(b.count) || 8) * (total - reserved)) / sum))));
+    for (let i = 0; counts.reduce((a, c) => a + c, 0) !== total && i < 200; i++) {
       const j = i % counts.length;
-      if (counts.reduce((a, c) => a + c, 0) < quiz) counts[j] += 1;
+      if (fixed(sugBlocks[j])) continue;
+      if (counts.reduce((a, c) => a + c, 0) < total) counts[j] += 1;
       else if (counts[j] > 2) counts[j] -= 1;
     }
     const parts = sugBlocks.map((b, bi) => {
       const count = counts[bi];
       const scope = b.scope || (letterPhase && b.module === 'polaczenia' ? { deck: 'polaczenia', kind: L.VOWEL_KIND } : null);
-      const part = b.module === 'batchim' ? batchimTasks({ focus: b.focus, count }).tasks : flashQueue(b.module, { focus: b.focus, count, scope });
+      const part = b.module === 'batchim' ? batchimTasks({ focus: b.focus, count }).tasks : flashQueue(b.module, { focus: b.focus, count, scope, ...(b.module === 'zdania' && !b.new && { maxNew: 0 }) });
       part.forEach((t) => {
         t.block = bi;
         if (b.new) t.is_new_block = true;
       });
       return part;
     });
-    tasks = withOrzech(warmUp(interleave(parts)).slice(0, quiz), nut);
+    tasks = withOrzech(warmUp(interleave(parts)).slice(0, total), nut);
     title = 'Na teraz';
     blocks = sugBlocks.map((b, bi) => ({ module: b.module, label: C.MODULE_LABELS[b.module] || b.module, focus: b.focus, count: tasks.filter((t) => t.block === bi).length, why: b.why, new: Boolean(b.new) }));
     meta = { suggestion_id: sug.id, suggestion_source: sug.source };

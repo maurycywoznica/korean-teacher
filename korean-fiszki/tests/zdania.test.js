@@ -84,3 +84,38 @@ test('zdanie wraca, gdy minie jego termin', (t) => {
   t.mock.timers.enable({ apis: ['Date'], now: Date.now() + 11 * 60 * 1000 });
   assert.deepEqual(start().map((x) => x.item).slice(0, 2), [ids()[1], ids()[0]]);
 });
+
+// ---------- „Na teraz” ----------
+const coach = require('../lib/coach');
+const local = () => coach.localSuggestion(brain.buildDigest());
+const setNew = (value) => tuning.propose([{ param: 'new_sentences', value }], { source: 'ty' });
+
+test('„Na teraz” proponuje nowe zdania, ale nie zdradza ich treści', () => {
+  const s = local();
+  const block = s.blocks.find((b) => b.module === 'zdania' && b.new);
+  assert.equal(block.focus.length, 5);
+  assert.equal(block.count, 5);
+  const shown = JSON.stringify([s.headline, s.notes, coach.decorate({ ...s, ts: 0 }).blocks]);
+  for (const id of block.focus) assert.ok(!shown.includes(C.loadDeck('zdania').find((z) => z.id === id).text), id);
+  setNew(0);
+  assert.ok(!local().blocks.some((b) => b.module === 'zdania' && b.new));
+  setNew(5);
+});
+
+test('runda „Na teraz” ma pięć nowych zdań, a blok powtórek nie wciąga nowych', () => {
+  const h = require('../lib/store').loadHistory();
+  const blocks = [
+    { module: 'samogloski', focus: [], count: 25, why: '', new: false },
+    { module: 'zdania', focus: [ids()[1]], count: 12, why: '', new: false },
+    { module: 'zdania', focus: ids().slice(2, 7), count: 5, why: '', new: true },
+  ];
+  h.suggestions.push({ id: 'n-test', ts: Date.now(), source: 'local', headline: '', notes: [], blocks });
+  const run = () => T.startSession({ source: 'now', suggestion_id: 'n-test' }).tasks.filter((t) => t.mod === 'zdania');
+  let tasks = run();
+  assert.deepEqual(tasks.filter((t) => t.block === 1).map((t) => t.item), [ids()[1]]);
+  assert.deepEqual(tasks.filter((t) => t.block === 2).map((t) => t.item).sort(), ids().slice(2, 7).sort());
+  setNew(0);
+  tasks = run();
+  assert.deepEqual(tasks.map((t) => t.item), [ids()[1]]);
+  setNew(5);
+});

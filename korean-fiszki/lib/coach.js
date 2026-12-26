@@ -41,6 +41,9 @@ function lessonFor(digest, tier) {
   return l && !l.read ? l.id : null;
 }
 
+// co widać przy bloku; zdań nie pokazujemy, bo najpierw trzeba je zrozumieć ze słuchu
+const blockLabels = (b) => (b.module === 'zdania' ? `${b.focus.length} do posłuchania` : b.focus.map((k) => brain.focusItem(b.module, k).label).join(' '));
+
 // ---------- podpowiedź lokalna (bez AI, natychmiast) ----------
 function localSuggestion(digest) {
   const S = tuning.get('now_session_size');
@@ -53,8 +56,8 @@ function localSuggestion(digest) {
     const focus = [...new Set(rows.map((r) => r.id))].slice(0, 8);
     const need = m.due_count + m.weak_count * 1.5;
     if (need > 0 && focus.length) {
-      const worst = m.weakest[0];
-      cands.push({ module: deck, focus, need, labels: rows.slice(0, 3).map((r) => r.label.split(' (')[0]), why: m.due_count ? `${m.due_count} czeka na powtórkę${worst ? `, najsłabiej: ${worst.label.split(' (')[0]}` : ''}` : 'najsłabsze karty' });
+      const worst = deck === 'zdania' ? null : m.weakest[0];
+      cands.push({ module: deck, focus, need, labels: deck === 'zdania' ? ['zdania ze słuchu'] : rows.slice(0, 3).map((r) => r.label.split(' (')[0]), why: m.due_count ? `${m.due_count} czeka na powtórkę${worst ? `, najsłabiej: ${worst.label.split(' (')[0]}` : ''}` : 'najsłabsze karty' });
     }
   }
   const bSkills = digest.modules.batchim.skills.filter((s) => s.unlocked);
@@ -83,6 +86,9 @@ function localSuggestion(digest) {
       newBlocks.push({ module: deck, focus: ids, count: ids.length, why: 'nowe karty', new: true });
     }
   }
+  // nowe zdania mają własny limit, niezależny od „nowych rzeczy”
+  const freshSentences = digest.modules.zdania.unseen_sample.map((x) => x.split('=')[0]).slice(0, tuning.get('new_sentences'));
+  if (freshSentences.length) newBlocks.push({ module: 'zdania', focus: freshSentences, count: freshSentences.length, why: 'posłuchaj i sprawdź, czy rozumiesz', new: true });
   const newTotal = newBlocks.reduce((s, b) => s + b.focus.length, 0); // ile nowych rzeczy
   const rest = Math.max(S - newBlocks.reduce((s, b) => s + b.count, 0), 8);
   const needSum = picks.reduce((s, c) => s + c.need, 0) || 1;
@@ -99,7 +105,7 @@ function localSuggestion(digest) {
   }
   picks.forEach((c, i) => blocks.push({ module: c.module, focus: c.focus, count: counts[i], why: c.why, new: false }));
   blocks.push(...newBlocks);
-  if (!blocks.length) blocks.push({ module: 'samogloski', focus: [], count: S, why: 'na start', new: true });
+  if (!blocks.some((b) => b.module !== 'zdania')) blocks.unshift({ module: 'samogloski', focus: [], count: S, why: 'na start', new: true });
 
   const weakLabels = picks.flatMap((c) => c.labels).slice(0, 4);
   const headline = weakLabels.length
@@ -111,7 +117,7 @@ function localSuggestion(digest) {
   const notes = [];
   if (due) notes.push(`${due} kart czeka na powtórkę — najpierw te, które czekają najdłużej.`);
   if (bWeak.length) notes.push(`Batchim do domknięcia: ${bWeak.slice(0, 5).map((s) => s.label).join(', ')}.`);
-  if (newTotal) notes.push(`Nowe w tej rundzie: ${newBlocks.map((b) => `${C.MODULE_LABELS[b.module]} — ${b.focus.map((k) => brain.focusItem(b.module, k).label).join(' ')}`).join('; ')}.`);
+  if (newTotal) notes.push(`Nowe w tej rundzie: ${newBlocks.map((b) => `${C.MODULE_LABELS[b.module]} — ${blockLabels(b)}`).join('; ')}.`);
   const hasBatchim = blocks.some((b) => b.module === 'batchim');
   return {
     source: 'local',
@@ -149,7 +155,7 @@ function coachInput(now = Date.now(), local = localSuggestion(brain.buildDigest(
   return {
     now: brain.localHuman(now),
     patterns: P.scanStore(now),
-    plan: local.blocks.map((b) => `${C.MODULE_LABELS[b.module] || b.module}${b.new ? ' (nowe)' : ''}: ${b.focus.slice(0, 6).map((k) => brain.focusItem(b.module, k).label).join(' ')}`),
+    plan: local.blocks.map((b) => `${C.MODULE_LABELS[b.module] || b.module}${b.new ? ' (nowe)' : ''}: ${blockLabels({ ...b, focus: b.focus.slice(0, 6) })}`),
   };
 }
 
@@ -280,7 +286,7 @@ function decorate(s) {
   return {
     ...s,
     usage: undefined,
-    blocks: s.blocks.map((b) => ({ ...b, label: C.MODULE_LABELS[b.module] || b.module, focus_items: b.focus.map((k) => brain.focusItem(b.module, k)) })),
+    blocks: s.blocks.map((b) => ({ ...b, label: C.MODULE_LABELS[b.module] || b.module, focus_items: b.module === 'zdania' ? [] : b.focus.map((k) => brain.focusItem(b.module, k)) })),
     lesson_info: s.lesson ? lessonInfo(s.lesson) : null,
     answers_since: attemptsSince(s.ts),
   };

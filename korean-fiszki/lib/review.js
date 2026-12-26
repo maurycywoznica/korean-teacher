@@ -37,6 +37,7 @@ const sec = (ms) => (ms == null ? null : Math.round(ms / 100) / 10);
 const APP_FEATURES = [
   'Z zajęć: datowane lekcje z kursu, krótkie zasady i przykłady; czytanie i rozpoznawanie słuchowe tylko z danej lekcji; sprawdzanie na serwerze, zapis po każdej odpowiedzi i wznowienie po odświeżeniu, powtórka samych błędów, osobne oznaczanie przeczytania i wykonania pracy domowej. Dostępne niezależnie od egzaminów ogólnej ścieżki.',
   'Fiszki: samogłoski, spółgłoski, połączenia, słówka — przycisk „zapamiętane / nie wiem”, audio ElevenLabs',
+  'Zdania ze słuchu (talia „zdania”): przód karty to sam dźwięk całego zdania, tył to tekst, tłumaczenie, słowa do odsłuchania i uwaga; samoocena „rozumiem / nie rozumiem” po odwróceniu; najpierw zdania z zajęć; osobny limit nowych (new_sentences) także w „Na teraz”',
   'Powtórki rozłożone w czasie (pudełka Leitnera + średnia ważona); 7× zapamiętane → karta znika na 24 h',
   'Batchim: 3 typy ćwiczeń (jak brzmi końcówka — odpowiedzi k/n/t/l/m/p/ng; jak to brzmi na głos — odpowiedzi łacinką; czy dwie sylaby brzmią tak samo), 5 poziomów odblokowywanych progiem',
   'Wiedza: 7 lekcji batchimu (poziomy 0–5 + ściąga) z klikanymi przykładami i przyciskiem „Ćwicz ten poziom”; przy błędzie przycisk „Zasada” otwiera lekcję',
