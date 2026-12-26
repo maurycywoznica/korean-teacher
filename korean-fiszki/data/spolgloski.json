@@ -1,0 +1,142 @@
+[
+  {
+    "id": "c-giyeok",
+    "char": "ㄱ",
+    "name_en": "giyeok",
+    "name_pl": "giyeok",
+    "reading_pl": "g / k",
+    "ipa": "/k/",
+    "note": "Na początku sylaby: 'g' (miękkie). Na końcu: 'k' bez wydechu.",
+    "tts": "기역"
+  },
+  {
+    "id": "c-nieun",
+    "char": "ㄴ",
+    "name_en": "nieun",
+    "name_pl": "nieun",
+    "reading_pl": "n",
+    "ipa": "/n/",
+    "note": "Jak polskie 'n'.",
+    "tts": "니은"
+  },
+  {
+    "id": "c-digeut",
+    "char": "ㄷ",
+    "name_en": "digeut",
+    "name_pl": "digeut",
+    "reading_pl": "d / t",
+    "ipa": "/t/",
+    "note": "Na początku: 'd'. Na końcu: 't'.",
+    "tts": "디귿"
+  },
+  {
+    "id": "c-rieul",
+    "char": "ㄹ",
+    "name_en": "rieul",
+    "name_pl": "rieul",
+    "reading_pl": "r / l",
+    "ipa": "/ɾ, l/",
+    "note": "Między samogłoskami: lekkie 'r'. Na końcu sylaby: 'l'.",
+    "tts": "리을"
+  },
+  {
+    "id": "c-mieum",
+    "char": "ㅁ",
+    "name_en": "mieum",
+    "name_pl": "mieum",
+    "reading_pl": "m",
+    "ipa": "/m/",
+    "note": "Jak polskie 'm'.",
+    "tts": "미음"
+  },
+  {
+    "id": "c-bieup",
+    "char": "ㅂ",
+    "name_en": "bieup",
+    "name_pl": "bieup",
+    "reading_pl": "b / p",
+    "ipa": "/p/",
+    "note": "Na początku: 'b'. Na końcu: 'p'.",
+    "tts": "비읍"
+  },
+  {
+    "id": "c-siot",
+    "char": "ㅅ",
+    "name_en": "siot",
+    "name_pl": "siot",
+    "reading_pl": "s / ś",
+    "ipa": "/s/",
+    "note": "Jak polskie 's'. Przed 'i' zmiękcza się do 'ś'.",
+    "tts": "시옷"
+  },
+  {
+    "id": "c-ieung",
+    "char": "ㅇ",
+    "name_en": "ieung",
+    "name_pl": "ieung",
+    "reading_pl": "- (ciche) / ng",
+    "ipa": "/∅, ŋ/",
+    "note": "Na początku sylaby: niewymawiane (trzyma samogłoskę). Na końcu: 'ng'.",
+    "tts": "이응"
+  },
+  {
+    "id": "c-jieut",
+    "char": "ㅈ",
+    "name_en": "jieut",
+    "name_pl": "jieut",
+    "reading_pl": "dż",
+    "ipa": "/tɕ/",
+    "note": "Jak polskie 'dz' w 'dżem'.",
+    "tts": "지읒"
+  },
+  {
+    "id": "c-chieut",
+    "char": "ㅊ",
+    "name_en": "chieut",
+    "name_pl": "chieut",
+    "reading_pl": "cz (z oddechem)",
+    "ipa": "/tɕʰ/",
+    "note": "Jak 'cz' z lekkim wydechem.",
+    "tts": "치읓"
+  },
+  {
+    "id": "c-kieuk",
+    "char": "ㅋ",
+    "name_en": "kieuk",
+    "name_pl": "kieuk",
+    "reading_pl": "k (z oddechem)",
+    "ipa": "/kʰ/",
+    "note": "Jak 'k' z wydechem — aspirata.",
+    "tts": "키읔"
+  },
+  {
+    "id": "c-tieut",
+    "char": "ㅌ",
+    "name_en": "tieut",
+    "name_pl": "tieut",
+    "reading_pl": "t (z oddechem)",
+    "ipa": "/tʰ/",
+    "note": "Jak 't' z wydechem.",
+    "tts": "티읕"
+  },
+  {
+    "id": "c-pieup",
+    "char": "ㅍ",
+    "name_en": "pieup",
+    "name_pl": "pieup",
+    "reading_pl": "p (z oddechem)",
+    "ipa": "/pʰ/",
+    "note": "Jak 'p' z wydechem.",
+    "tts": "피읖"
+  },
+  {
+    "id": "c-hieut",
+    "char": "ㅎ",
+    "name_en": "hieut",
+    "name_pl": "hieut",
+    "reading_pl": "h",
+    "ipa": "/h/",
+    "note": "Jak polskie 'h'. Na końcu sylaby często ciche.",
+    "tts": "히읗"
+  }
+]

@@ -1,0 +1,359 @@
+[
+  {
+    "id": "g-sov",
+    "title": "Szyk zdania: SOV",
+    "rule": "Koreański ma szyk Podmiot–Dopełnienie–Orzeczenie (SOV). Czasownik ZAWSZE stoi na końcu zdania.",
+    "why": "To różnica względem polskiego (SVO). Ucho koreańskie czeka na czasownik — dopiero on domyka sens wypowiedzi. Dlatego można dodać partykuły i okoliczniki przed czasownikiem, a zdanie i tak jest zrozumiałe.",
+    "examples": [
+      {
+        "ko": "저는 밥을 먹어요.",
+        "pl": "Ja jem posiłek.",
+        "note": "저(ja) 밥(posiłek) 먹(jeść) — czasownik na końcu"
+      },
+      {
+        "ko": "고양이가 우유를 마셔요.",
+        "pl": "Kot pije mleko.",
+        "note": "kto → co → robi"
+      },
+      {
+        "ko": "한국어를 공부해요.",
+        "pl": "Uczę się koreańskiego.",
+        "note": "przedmiot + czasownik"
+      }
+    ],
+    "tts": "저는 밥을 먹어요."
+  },
+  {
+    "id": "g-topic",
+    "title": "Partykuły tematu: 은 / 는",
+    "rule": "은 (po spółgłosce) / 는 (po samogłosce) oznaczają TEMAT zdania — „co do X, to…”. Odpowiadają w przybliżeniu na „a co do…?”",
+    "why": "Koreański nie ma rodzajników, ale ma partykuły. 은/는 wprowadza to, o czym mówimy (kontrast, ogólne stwierdzenia). Przeciwieństwo: 이/ga oznacza KONKRETNY podmiot.",
+    "examples": [
+      {
+        "ko": "저는 학생이에요.",
+        "pl": "Ja jestem uczniem. (co do mnie)",
+        "note": "저는 = ja + partykuła tematu"
+      },
+      {
+        "ko": "한국어는 어려워요.",
+        "pl": "Koreański jest trudny. (co do koreańskiego)",
+        "note": "은 po ㅇ? — 는, bo po samogłosce 어"
+      },
+      {
+        "ko": "오늘은 바빠요.",
+        "pl": "Dziś jestem zajęty.",
+        "note": "temat: „dziś”"
+      }
+    ],
+    "tts": "저는 학생이에요."
+  },
+  {
+    "id": "g-subject",
+    "title": "Partykuły podmiotu: 이 / 가",
+    "rule": "이 (po spółgłosce) / 가 (po samogłosce) wskazują KONKRETNY podmiot — kto/co wykonuje czynność. Często w odpowiedzi „kto?”.",
+    "why": "은/는 = temat (szeroko), 이/가 = podmiot (wąsko, nowa informacja). Pytanie „Kto przyszedł?” → odpowiedź używa 이/가, nie 은/는.",
+    "examples": [
+      {
+        "ko": "누가 왔어요?",
+        "pl": "Kto przyszedł?",
+        "note": "가 po samogłosce"
+      },
+      {
+        "ko": "친구가 왔어요.",
+        "pl": "Przyjaciel przyszedł.",
+        "note": "nowa informacja: kto"
+      },
+      {
+        "ko": "고양이가 귀여워요.",
+        "pl": "Kot jest słodki.",
+        "note": "konkretny kot"
+      }
+    ],
+    "tts": "누가 왔어요?"
+  },
+  {
+    "id": "g-object",
+    "title": "Partykuły dopełnienia: 을 / 를",
+    "rule": "을 (po spółgłosce) / 를 (po samogłosce) oznaczają dopełnienie bliższe — CO jest robione.",
+    "why": "Bez partykuły słowo może być mylące. 을/를 pokazuje, co „dostaje” czynność od czasownika. W mowie potocznej bywa pomijane, ale w nauce warto je dodawać.",
+    "examples": [
+      {
+        "ko": "밥을 먹어요.",
+        "pl": "Jem posiłek.",
+        "note": "을 po ㅂ (spółgłoska)"
+      },
+      {
+        "ko": "물을 마셔요.",
+        "pl": "Piję wodę.",
+        "note": "를 po ㄹ? — 를, bo 물 kończy się na ㄹ… w praktyce 을/를 zależy od dźwięku; po ㄹ bywa 을"
+      },
+      {
+        "ko": "책을 읽어요.",
+        "pl": "Czytam książkę.",
+        "note": "을 po ㄱ"
+      }
+    ],
+    "tts": "밥을 먹어요."
+  },
+  {
+    "id": "g-eo",
+    "title": "Miejsce i czas: 에 / 에서",
+    "rule": "에 = kierunek / miejsce spoczynku / czas (do, w, o). 에서 = miejsce, w którym coś się dzieje (w, z, od) albo punkt wyjścia.",
+    "why": "에 odpowiada na „dokąd / kiedy”, a 에서 na „gdzie (coś robię) / skąd”. Mieszanie ich to częsty błąd początkujących.",
+    "examples": [
+      {
+        "ko": "학교에 가요.",
+        "pl": "Idę do szkoły.",
+        "note": "kierunek → 에"
+      },
+      {
+        "ko": "학교에서 공부해요.",
+        "pl": "Uczę się w szkole.",
+        "note": "miejsce czynności → 에서"
+      },
+      {
+        "ko": "집에서 왔어요.",
+        "pl": "Przyszedłem z domu.",
+        "note": "punkt wyjścia → 에서"
+      },
+      {
+        "ko": "3시에 만나요.",
+        "pl": "Spotykamy się o 3.",
+        "note": "czas → 에"
+      }
+    ],
+    "tts": "학교에 가요."
+  },
+  {
+    "id": "g-tense",
+    "title": "Czasy: teraźniejszy, przeszły, przyszły",
+    "rule": "Sto czasownika + końcówka:\n• teraźniejszy: -아요 / -어요\n• przeszły: -았어요 / -였어요\n• przyszły: -을 거예요 / -ㄹ게요",
+    "why": "Czas tworzysz końcówką, nie osobnym słowem (jak polskie „wczoraj”). Słowa czasu (오늘, 어제) są opcjonalne — kontekst wynika z końcówki.",
+    "examples": [
+      {
+        "ko": "밥을 먹어요.",
+        "pl": "Jem posiłek.",
+        "note": "-어요 po 먹 (przegłos)"
+      },
+      {
+        "ko": "밥을 먹었어요.",
+        "pl": "Zjadłem posiłek.",
+        "note": "-었어요 = przeszły"
+      },
+      {
+        "ko": "밥을 먹을 거예요.",
+        "pl": "Zjem posiłek.",
+        "note": "-을 거예요 = przyszły"
+      },
+      {
+        "ko": "가요.",
+        "pl": "Idę.",
+        "note": "가 + 아요 = 가요 (uproszczenie)"
+      }
+    ],
+    "tts": "밥을 먹어요."
+  },
+  {
+    "id": "g-neg",
+    "title": "Przeczenie: 안 / -지 않다",
+    "rule": "안 przed czasownikiem albo -지 않다 zamiast zwykłej końcówki. 안 = mocne „nie”, -지 않다 = łagodniejsze.",
+    "why": "안 wstawiasz PRZED rdzeń czasownika, a partykuły zostają na swoich miejscach. Dlatego: 밥을 안 먹어요, a nie *안 밥을 먹어요.",
+    "examples": [
+      {
+        "ko": "안 가요.",
+        "pl": "Nie idę.",
+        "note": "안 + rdzeń"
+      },
+      {
+        "ko": "밥을 안 먹어요.",
+        "pl": "Nie jem posiłku.",
+        "note": "partykuła zostaje przed 안"
+      },
+      {
+        "ko": "가지 않아요.",
+        "pl": "Nie idę (łagodniej).",
+        "note": "-지 않다"
+      },
+      {
+        "ko": "아니에요.",
+        "pl": "To nie jest…",
+        "note": "przeczenie czasownika 아니다 (być) — wyjątkowy"
+      }
+    ],
+    "tts": "안 가요."
+  },
+  {
+    "id": "g-ida",
+    "title": "Czasownik „być”: 이다 / 아니다",
+    "rule": "이다 = „jest (kimś/czymś)” łączy rzeczownik z orzecznikiem. 아니다 = „nie jest”.",
+    "why": "W koreańskim „być” jako łącznik to nie jest zwykły czasownik czasu — łączy się bezpośrednio z rzeczownikiem: 학생이에요 (jestem uczniem), a nie *학생을 해요.",
+    "examples": [
+      {
+        "ko": "저는 학생이에요.",
+        "pl": "Jestem uczniem.",
+        "note": "rzeczownik + 이에요 (po spółgłosce)"
+      },
+      {
+        "ko": "선생님이에요.",
+        "pl": "Jest nauczycielem.",
+        "note": "이에요 po ㅁ"
+      },
+      {
+        "ko": "의사예요.",
+        "pl": "Jest lekarzem.",
+        "note": "예요 po samogłosce"
+      },
+      {
+        "ko": "학생이 아니에요.",
+        "pl": "Nie jestem uczniem.",
+        "note": "아니다 przeczące"
+      }
+    ],
+    "tts": "저는 학생이에요."
+  },
+  {
+    "id": "g-polite",
+    "title": "Stopnie grzeczności",
+    "rule": "Trzy główne rejestry:\n• -습니다 / -ㅂ니다 — formalny (oficjalnie)\n• -아요 / -어요 — grzeczny (na co dzień)\n• -아 / -어 — potoczny (do znajomych)",
+    "why": "W koreańskim grzeczność jest wbudowana w gramatykę. Zły rejestr może brzmieć zbyt sztywno albo zbyt poufale. Na start używaj -아요/-어요.",
+    "examples": [
+      {
+        "ko": "감사합니다.",
+        "pl": "Dziękuję (formalnie).",
+        "note": "-ㅂ니다"
+      },
+      {
+        "ko": "고마워요.",
+        "pl": "Dziękuję (grzecznie).",
+        "note": "-아요"
+      },
+      {
+        "ko": "고마워.",
+        "pl": "Dzięki (do kumpla).",
+        "note": "rejestr potoczny"
+      },
+      {
+        "ko": "안녕하세요.",
+        "pl": "Dzień dobry / cześć.",
+        "note": "typowy -아요 + 요"
+      }
+    ],
+    "tts": "감사합니다."
+  },
+  {
+    "id": "g-numbers",
+    "title": "Dwa systemy liczbowe",
+    "rule": "• Sino-koreańskie (z chińskiego): 일 이 삼 사 오 육 칠 팔 구 십 — godziny, minuty, liczby, pieniądze, miesiące, numery.\n• Koreańskie natywne: 하나 둘 셋 넷 다섯 — liczenie przedmiotów, wiek, godziny w mowie potocznej.",
+    "why": "Historia: Chiny wpłynęły na kulturę, więc liczby zapożyczone są „oficjalne”. Liczby koreańskie przetrwały w codziennym liczeniu. Używasz niewłaściwego systemu → brzmi obco, ale zrozumiale.",
+    "examples": [
+      {
+        "ko": "세 시",
+        "pl": "godzina 3 (natywna)",
+        "note": "godziny = natywne"
+      },
+      {
+        "ko": "3월",
+        "pl": "marzec (miesiąc 3)",
+        "note": "miesiące = sino"
+      },
+      {
+        "ko": "사과 두 개",
+        "pl": "dwa jabłka (przedmioty)",
+        "note": "개 = licznik, liczenie natywne"
+      },
+      {
+        "ko": "100원",
+        "pl": "100 wonów",
+        "note": "pieniądze = sino"
+      }
+    ],
+    "tts": "세 시"
+  },
+  {
+    "id": "g-batchim",
+    "title": "Batchim (받침) — spółgłoska na końcu sylaby",
+    "rule": "Batchim to spółgłoska „pod” samogłoską w bloku sylabowym. Może być jedna (종성) albo złożona z dwóch (겹받침). Zmienia wymowę sylaby i czasem następnej.",
+    "why": "Hangul to blok: 초성 (góra) + 중성 (L-ka) + 종성 (dół). Bez batchimu sylaba jest otwarta (CV), z batchimem zamknięta (CVC). To, jak wymawiasz batchim, zależy od tego, co przychodzi po nim.",
+    "examples": [
+      {
+        "ko": "한",
+        "pl": "han — ㄴ na końcu",
+        "note": "zamknięta sylaba"
+      },
+      {
+        "ko": "닭",
+        "pl": "dak — ㄺ wymawiane jak ㄱ",
+        "note": "겹받침 upraszcza się"
+      },
+      {
+        "ko": "않다",
+        "pl": "anta — ㄶ wymawiane jak ㄴ przed ㄷ",
+        "note": "uproszczenie przed następną sylabą"
+      },
+      {
+        "ko": "없어요",
+        "pl": "eopseoyo — ㅄ jak ㅂ",
+        "note": "druga spółgłoska cicha"
+      }
+    ],
+    "tts": "한"
+  },
+  {
+    "id": "g-batchim-when",
+    "title": "Kiedy wymawiasz batchim?",
+    "rule": "1. Na końcu sylaby/przed spółgłoską — wymawiasz tylko pierwszą spółgłoskę z złożonego batchimu (zbliżenie, bez wydechu).\n2. Przed samogłoską — batchim „przechodzi” do następnej sylaby (liaison / resyllabification).\n3. Wyjątki: ㄹ, ㅎ, niektóre złożone (ㄺ, ㄻ…) mają swoje zasady.",
+    "why": "Koreański dąży do łatwego połączenia sylab. Zamiast zatrzymywać dźwięk, „przenosi” go do następnej samogłoski. Dlatego 많다 brzmi jak [만타], a nie jak [만-다] z twardym ㅎ.",
+    "examples": [
+      {
+        "ko": "밥",
+        "pl": "bap — ㅂ zatrzymany",
+        "note": "koniec wyrazu → bez wydechu"
+      },
+      {
+        "ko": "밥이",
+        "pl": "babi — ㅂ przechodzi do 이",
+        "note": "przed samogłoską → liaison"
+      },
+      {
+        "ko": "닭",
+        "pl": "dak — ㄺ → ㄱ",
+        "note": "złożony batchim: pierwsza spółgłoska"
+      },
+      {
+        "ko": "물",
+        "pl": "mul — ㄹ jak l",
+        "note": "na końcu ㄹ brzmi jak l"
+      },
+      {
+        "ko": "물이",
+        "pl": "muri — ㄹ przechodzi jak r",
+        "note": "przed samogłoską ㄹ → r"
+      }
+    ],
+    "tts": "밥"
+  },
+  {
+    "id": "g-goyo",
+    "title": "Pytania i -아요/-어요",
+    "rule": "Pytanie w rejestrze -아요 robisz intonacją (wzrost na końcu) albo doklejając 요 z pytającą intonacją. Nie ma osobnego słowa „czy”.",
+    "why": "Koreański nie używa partykuły pytającej jak polskie „czy”. Forma czasownika jest ta sama — zmienia się melodia zdania (w piśmie znak zapytania).",
+    "examples": [
+      {
+        "ko": "학생이에요?",
+        "pl": "Jesteś uczniem?",
+        "note": "ta sama forma + intonacja pytająca"
+      },
+      {
+        "ko": "밥을 먹었어요?",
+        "pl": "Jadłeś?",
+        "note": "przeszłe + pytanie"
+      },
+      {
+        "ko": "어디에 가요?",
+        "pl": "Dokąd idziesz?",
+        "note": "어디 = gdzie"
+      }
+    ],
+    "tts": "학생이에요?"
+  }
+]

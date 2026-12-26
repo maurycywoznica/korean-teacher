@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="pl" class="has-navbar-fixed-top">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Korean Teacher — Hangul</title>
+  <script>
+    // motyw przed renderem (bez mignięcia): domyślnie jasny, ciemny tylko z wyboru w Ustawieniach
+    document.documentElement.setAttribute('data-theme', localStorage.getItem('kt-theme') === 'dark' ? 'dark' : 'light');
+  </script>
+  <link rel="stylesheet" href="/vendor/bulma.min.css" />
+  <link rel="stylesheet" href="/app.css?v=20261215z" />
+  <link rel="stylesheet" href="/courses.css?v=20261215z" />
+</head>
+<body>
+  <!-- ikony: <svg class="ico"><use href="#i-…"/></svg> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="M3.5 9.5v5h3.8l4.7 4.2V5.3L7.3 9.5z" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M15.6 8.6a4.8 4.8 0 0 1 0 6.8M18.6 5.6a9 9 0 0 1 0 12.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-mute" viewBox="0 0 24 24"><path d="M3.5 9.5v5h3.8l4.7 4.2V5.3L7.3 9.5z" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 9.5l5 5M21 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-again" viewBox="0 0 24 24"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3M19.5 4.5v4.6h-4.6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+  <nav class="navbar is-fixed-top" role="navigation" aria-label="menu główne">
+    <div class="container">
+      <div class="navbar-brand">
+        <a class="navbar-item brand" href="#home"><span class="brand-mark">한</span><strong>Korean Teacher</strong></a>
+        <a role="button" class="navbar-burger" id="burger" aria-label="menu" aria-expanded="false">
+          <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+        </a>
+      </div>
+      <div class="navbar-menu" id="nav-menu">
+        <div class="navbar-end">
+          <a class="navbar-item" href="#home" data-nav="home">Start</a>
+          <a class="navbar-item" href="#zajecia" data-nav="zajecia">Z zajęć</a>
+          <a class="navbar-item" href="#sciezka" data-nav="sciezka">Ścieżka</a>
+          <a class="navbar-item" href="#wiedza" data-nav="wiedza">Wiedza</a>
+          <a class="navbar-item" href="#mimo" data-nav="mimo">Obserwacje <span class="tag is-warning is-rounded ml-1" id="nav-mimo-badge" hidden></span></a>
+          <a class="navbar-item" href="#stats" data-nav="stats">Postępy</a>
+          <a class="navbar-item" href="#chart" data-nav="chart">Tablica</a>
+          <a class="navbar-item" href="#settings" data-nav="settings">Ustawienia</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="section" id="app">
+    <div class="container is-max-desktop">
+
+    <!-- ===== HOME ===== -->
+    <section id="view-home" class="view">
+      <!-- DZIŚ: lekcje z zajęć — praca domowa i lekcje do przerobienia (courses.js → renderToday) -->
+      <section class="card today-card mb-4" id="today-card" aria-labelledby="today-title">
+        <div class="card-content" id="today-body"><p class="muted">Sprawdzam zajęcia…</p></div>
+      </section>
+      <!-- NA TERAZ: skrypt + mózg podsuwają, co warto przećwiczyć w tej chwili (bez grafiku) -->
+      <div class="card now-card mt-4" id="now-card">
+        <div class="card-content">
+          <div class="now-head">
+            <span class="now-kicker">Na teraz</span>
+            <span class="tag" id="now-source">…</span>
+          </div>
+          <div id="now-body"><p class="muted">Sprawdzam, co warto teraz przećwiczyć…</p></div>
+          <div class="now-actions">
+            <button class="button is-primary is-medium now-go" id="btn-now" disabled>Zaczynamy <kbd>Enter</kbd></button>
+            <button class="button is-text" id="btn-now-refresh">Zapytaj mózg jeszcze raz</button>
+          </div>
+          <p class="now-meta" id="now-meta"></p>
+        </div>
+      </div>
+      <!-- reszta: diagnoza, obserwacje i wszystkie moduły — schowane, żeby start miał jedną drogę -->
+      <details class="home-more mt-5" id="home-more">
+        <summary>Diagnoza, obserwacje i wszystkie moduły</summary>
+      <!-- DIAGNOZA: co powinieneś znać, co Ci idzie źle i co aplikacja zaprojektowała do ćwiczenia -->
+      <div class="card diag-card mt-4" id="diag-card">
+        <div class="card-content">
+          <div class="now-head">
+            <span class="now-kicker">Diagnoza</span>
+            <span class="tag" id="diag-scope">…</span>
+          </div>
+          <div id="diag-body"><p class="muted">Liczę, co Ci idzie źle…</p></div>
+          <div class="now-actions">
+            <button class="button is-primary" id="btn-naprawa">🎯 Nadrabiam słabości</button>
+            <button class="button" id="btn-sprawdzian">🧠 Sprawdzian pamięci</button>
+            <a class="button is-text" href="#sciezka">Ścieżka rozdziałów →</a>
+          </div>
+        </div>
+      </div>
+
+      <a class="box obs-teaser mt-4" href="#mimo" id="obs-teaser" hidden></a>
+
+      <h2 class="title is-5 mt-5 mb-3">Albo wybierz sam</h2>
+      <div class="columns is-multiline deck-grid">
+        <div class="column is-half-tablet is-one-third-desktop">
+          <div class="card mode-card is-split">
+            <div class="card-content" data-start-deck="batchim" tabindex="0" role="button">
+              <div class="mode-head"><div class="mode-icon is-warning">값</div><p class="title is-5">Batchim <span class="tag is-warning">nowe</span></p></div>
+              <p class="mode-desc">Końcówki sylab: 7 dźwięków, przeniesienie, podwójne batchimy. Ćwiczenia dobierane do Twoich błędów.</p>
+              <span class="tag is-rounded mode-count" id="count-batchim">—</span>
+              <p class="is-size-7 has-text-weight-semibold mt-2 batchim-hint" id="batchim-hint" hidden>Zacznij od zasad — 5 minut czytania, potem ćwiczenia.</p>
+            </div>
+            <footer class="card-footer">
+              <a class="card-footer-item" href="#wiedza/batchim" id="batchim-rules-link">Zasady</a>
+              <a class="card-footer-item" href="#" data-start-deck="batchim">Ćwicz →</a>
+            </footer>
+          </div>
+        </div>
+        <div class="column is-half-tablet is-one-third-desktop">
+          <div class="card mode-card" tabindex="0" data-mode="samogloski">
+            <div class="card-content">
+              <div class="mode-head"><div class="mode-icon">ㅏ</div><p class="title is-5">Samogłoski</p></div>
+              <p class="mode-desc">Podstawowe samogłoski koreańskie.</p>
+              <span class="tag is-rounded mode-count" id="count-samogloski">—</span>
+            </div>
+          </div>
+        </div>
+        <div class="column is-half-tablet is-one-third-desktop">
+          <div class="card mode-card" tabindex="0" data-mode="spolgloski">
+            <div class="card-content">
+              <div class="mode-head"><div class="mode-icon">ㄱ</div><p class="title is-5">Spółgłoski</p></div>
+              <p class="mode-desc">Podstawowe spółgłoski koreańskie.</p>
+              <span class="tag is-rounded mode-count" id="count-spolgloski">—</span>
+            </div>
+          </div>
+        </div>
+        <div class="column is-half-tablet is-one-third-desktop">
+          <div class="card mode-card is-split">
+            <div class="card-content">
+              <div class="mode-head"><div class="mode-icon">ㅘ</div><p class="title is-5">Dwuznaki</p></div>
+              <p class="mode-desc">Samogłoski złożone: ㅐ ㅔ ㅘ ㅝ. Ucz się na przykładach albo sprawdź, czy znasz — bez słówek.</p>
+              <span class="tag is-rounded mode-count" id="count-polaczenia">—</span>
+            </div>
+            <footer class="card-footer">
+              <a class="card-footer-item" href="#litery/zlozone">Ucz się</a>
+              <a class="card-footer-item" href="#" data-letter-test="vowel">Sprawdź</a>
+            </footer>
+          </div>
+        </div>
+        <div class="column is-half-tablet is-one-third-desktop">
+          <div class="card mode-card" tabindex="0" data-mode="slowa">
+            <div class="card-content">
+              <div class="mode-head"><div class="mode-icon">한</div><p class="title is-5">Słówka</p></div>
+              <p class="mode-desc">100+ prostych słów — klikaj po sylabach.</p>
+              <span class="tag is-rounded mode-count" id="count-slowa">—</span>
+            </div>
+          </div>
+        </div>
+        <div class="column is-half-tablet is-one-third-desktop">
+          <div class="card mode-card" tabindex="0" data-go="grammar">
+            <div class="card-content">
+              <div class="mode-head"><div class="mode-icon is-link">은</div><p class="title is-5">Gramatyka</p></div>
+              <p class="mode-desc">Zasady, dlaczego tak jest, przykłady z audio.</p>
+              <span class="tag is-rounded mode-count">13 tematów</span>
+            </div>
+          </div>
+        </div>
+        <div class="column is-half-tablet is-one-third-desktop">
+          <div class="card mode-card" tabindex="0" data-go="builder">
+            <div class="card-content">
+              <div class="mode-head"><div class="mode-icon is-link">가</div><p class="title is-5">Budowniczy sylab</p></div>
+              <p class="mode-desc">Składaj literki z 초성 · 중성 · 종성 (drag &amp; drop).</p>
+              <span class="tag is-rounded mode-count">interaktywnie</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="has-text-centered is-size-7 muted mt-3">
+        Wchodź, kiedy masz wenę — „Na teraz” liczy się od nowa z całej Twojej historii: zaległe, najsłabsze i porcja nowego.<br />
+        „Nie wiem” wraca szybciej · zapamiętane wielokrotnie → karta odpoczywa 24 h.
+      </p>
+      </details>
+    </section>
+
+    <section id="view-zajecia" class="view" hidden><div id="course-content"></div></section>
+
+    <!-- ===== SESJA / TRENING ===== -->
+    <section id="view-session" class="view" hidden>
+      <div class="session-header">
+        <button class="button is-icon" id="btn-back" title="Wyjdź (Esc)" aria-label="Wyjdź"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+        <progress class="progress session-progress" id="progress" value="0" max="1"></progress>
+        <div class="session-tools">
+          <span class="combo" id="combo" hidden></span>
+          <span class="session-count" id="progress-text">0 / 0</span>
+          <button class="button is-small" id="btn-autoplay" title="Automatyczny dźwięk (A)"><svg class="ico" aria-hidden="true"><use href="#i-sound"/></svg> auto</button>
+          <button class="button is-small is-icon" id="btn-shuffle" title="Przetasuj od nowa" aria-label="Przetasuj od nowa"><svg class="ico" aria-hidden="true"><use href="#i-again"/></svg></button>
+        </div>
+      </div>
+      <div class="session-title">
+        <h2 class="title" id="session-title">Sesja</h2>
+        <p class="block-info" id="block-info"></p>
+      </div>
+
+      <!-- fiszka -->
+      <div id="flash-zone" hidden>
+        <div class="flashcard-wrap">
+          <div class="flashcard" id="flashcard">
+            <div class="flashcard-inner" id="flashcard-inner">
+              <div class="flashcard-front">
+                <span class="tag is-warning card-badge" id="front-badge" hidden>nowe ✨</span>
+                <div class="char-main ko" id="front-char">?</div>
+                <div class="syllable-row" id="front-syllables"></div>
+                <div class="char-hint muted">kliknij, aby odwrócić</div>
+              </div>
+              <div class="flashcard-back">
+                <button class="speaker" data-speak title="Odtwórz wymowę" aria-label="Odtwórz wymowę"><svg class="ico" aria-hidden="true"><use href="#i-sound"/></svg></button>
+                <div class="char-main ko" id="back-char">?</div>
+                <div class="syllable-row" id="back-syllables"></div>
+                <div class="back-details" id="back-details"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="sticky-actions">
+          <div class="buttons is-centered" id="flash-actions">
+            <button class="button is-danger is-medium" id="btn-forget">Nie wiem <kbd>1</kbd></button>
+            <button class="button is-medium" id="btn-flip">Odwróć <kbd>spacja</kbd></button>
+            <button class="button is-success is-medium" id="btn-remember">Zapamiętane <kbd>2</kbd></button>
+          </div>
+          <div class="buttons is-centered" id="flash-next-actions" hidden>
+            <button class="button is-primary is-medium" id="btn-flash-next">Dalej <kbd>Enter</kbd></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ćwiczenie z wyborem -->
+      <div class="exercise" id="choice-zone" hidden>
+        <p class="ex-prompt"><span class="tag" id="ex-type">…</span><span id="ex-prompt"></span></p>
+        <div class="ex-display">
+          <div class="ex-word ko" id="ex-word"></div>
+          <div class="ex-sub muted" id="ex-sub"></div>
+          <button type="button" class="button is-primary is-speaker mt-3" id="btn-ex-hear" title="Posłuchaj pytania" aria-label="Posłuchaj pytania" hidden><svg class="ico" aria-hidden="true"><use href="#i-sound"/></svg></button>
+        </div>
+        <div class="ex-options" id="ex-options"></div>
+        <div class="ex-feedback" id="ex-feedback" hidden>
+          <p class="ex-verdict" id="ex-verdict"></p>
+          <p class="ex-reveal ko" id="ex-reveal"></p>
+          <p class="ex-explain" id="ex-explain"></p>
+          <div class="buttons ex-feedback-actions">
+            <button class="button is-text" id="btn-ex-lesson" hidden>Zasada</button>
+            <button class="button" id="btn-ex-audio"><svg class="ico" aria-hidden="true"><use href="#i-sound"/></svg> Posłuchaj</button>
+            <button class="button is-primary" id="btn-ex-next">Dalej <kbd>Enter</kbd></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- koniec sesji -->
+      <div id="done-zone" hidden></div>
+
+      <p class="has-text-centered is-size-7 muted mt-3" id="session-meta"></p>
+    </section>
+
+    <!-- ===== ŚCIEŻKA ROZDZIAŁÓW ===== -->
+    <section id="view-sciezka" class="view" hidden>
+      <div class="level is-mobile page-head">
+        <div class="level-left"><h1 class="title is-4">Ścieżka</h1></div>
+        <div class="level-right"><span class="muted is-size-7">zalicz rozdział egzaminem (≥80%) → odblokowuje się następny</span></div>
+      </div>
+      <div id="sciezka-body"><p class="muted">Ładuję…</p></div>
+    </section>
+
+    <!-- ===== EGZAMIN Z ROZDZIAŁU ===== -->
+    <section id="view-exam" class="view" hidden>
+      <div class="session-header">
+        <button class="button is-icon" id="btn-exam-quit" title="Wyjdź (Esc)" aria-label="Wyjdź"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+        <progress class="progress session-progress" id="exam-progress" value="0" max="1"></progress>
+        <span class="session-count" id="exam-progress-text">0 / 0</span>
+      </div>
+      <div class="session-title">
+        <h2 class="title" id="exam-title">Egzamin</h2>
+        <p class="block-info" id="exam-sub">Bez podpowiedzi — liczy się to, co pamiętasz.</p>
+      </div>
+      <div class="exercise" id="exam-zone">
+        <p class="ex-prompt"><span class="tag is-primary" id="exam-type">Egzamin</span><span id="exam-prompt"></span></p>
+        <div class="ex-display">
+          <div class="ex-word ko" id="exam-word"></div>
+          <div class="ex-sub muted" id="exam-exsub"></div>
+        </div>
+        <div class="ex-options" id="exam-options"></div>
+        <div class="ex-feedback" id="exam-feedback" hidden>
+          <p class="ex-verdict" id="exam-verdict"></p>
+          <p class="ex-reveal ko" id="exam-reveal"></p>
+          <p class="ex-explain" id="exam-explain"></p>
+          <div class="buttons ex-feedback-actions">
+            <button class="button is-text" id="btn-exam-audio" hidden><svg class="ico" aria-hidden="true"><use href="#i-sound"/></svg> Posłuchaj</button>
+            <button class="button is-primary" id="btn-exam-next">Dalej <kbd>Enter</kbd></button>
+          </div>
+        </div>
+      </div>
+      <div id="exam-done" hidden></div>
+      <p class="has-text-centered is-size-7 muted mt-3" id="exam-meta"></p>
+    </section>
+
+    <!-- ===== OBSERWACJE (mózg) ===== -->
+    <section id="view-mimo" class="view" hidden>
+      <div class="level is-mobile page-head">
+        <div class="level-left"><h1 class="title is-4">Obserwacje</h1></div>
+        <div class="level-right"><button class="button is-primary" id="btn-review">Zrób przegląd teraz</button></div>
+      </div>
+      <p class="subtitle is-6 muted">Mózg patrzy, jak się uczysz, sam dostraja aplikację i mówi, co w niej zbudować. Cel: jak najszybciej nauczyć Cię koreańskiego.</p>
+      <div id="review-status"></div>
+      <div id="mimo-body"><p class="muted">Ładuję…</p></div>
+      <details class="digest-details">
+        <summary>Co dokładnie widzi mózg przy „Na teraz”? (cały skrót wysyłany do modelu)</summary>
+        <pre id="digest-pre">…</pre>
+      </details>
+    </section>
+
+    <!-- ===== WIEDZA ===== -->
+    <section id="view-wiedza" class="view" hidden>
+      <div id="wiedza-body"><p class="muted">Ładuję…</p></div>
+    </section>
+
+    <!-- ===== POSTĘPY ===== -->
+    <section id="view-stats" class="view" hidden>
+      <h1 class="title is-4">Postępy</h1>
+      <div id="stats-body"><p class="muted">Ładuję…</p></div>
+    </section>
+
+    <!-- ===== USTAWIENIA ===== -->
+    <section id="view-settings" class="view" hidden>
+      <h1 class="title is-4">Ustawienia</h1>
+
+      <div class="card mb-4">
+        <header class="card-header"><p class="card-header-title">Mózg (AI)</p></header>
+        <div class="card-content">
+          <p class="muted mb-4">
+            Klucz weźmiesz z <a id="brain-key-url" href="https://platform.deepseek.com/api_keys" target="_blank" rel="noopener">platform.deepseek.com → API Keys</a>.
+            Zostaje tylko na tym komputerze (plik <code>db/settings.json</code>, nie trafia do gita). Zamiast wklejać, możesz ustawić zmienną <code id="brain-key-env">DEEPSEEK_API_KEY</code> (DeepSeek czyta ją też z <code>~/.config/deepseek/.env</code>).
+          </p>
+          <div class="field">
+            <label class="label" for="brain-provider">Dostawca</label>
+            <div class="control"><div class="select is-fullwidth"><select id="brain-provider"></select></div></div>
+          </div>
+          <div class="field">
+            <label class="label" for="mimo-key">Klucz API</label>
+            <div class="control">
+              <input class="input" type="password" id="mimo-key" placeholder="wklej klucz API" autocomplete="off" spellcheck="false" />
+            </div>
+            <p class="help" id="mimo-key-state"></p>
+          </div>
+          <div class="field">
+            <label class="label" for="mimo-base">Adres API</label>
+            <div class="control"><div class="select is-fullwidth"><select id="mimo-base"></select></div></div>
+          </div>
+          <div class="field" id="mimo-base-custom-wrap" hidden>
+            <label class="label" for="mimo-base-custom">Własny adres</label>
+            <div class="control"><input class="input" id="mimo-base-custom" placeholder="https://…/v1" spellcheck="false" /></div>
+          </div>
+          <div class="field">
+            <label class="label" for="mimo-model">Model</label>
+            <div class="control"><div class="select is-fullwidth"><select id="mimo-model"></select></div></div>
+          </div>
+          <div class="field" id="mimo-model-custom-wrap" hidden>
+            <label class="label" for="mimo-model-custom">Własna nazwa modelu</label>
+            <div class="control"><input class="input" id="mimo-model-custom" placeholder="np. deepseek-flash" spellcheck="false" /></div>
+          </div>
+          <div class="field">
+            <label class="checkbox"><input type="checkbox" id="mimo-thinking" /> Tryb myślenia — model dłużej się zastanawia i zużywa więcej tokenów (przy wzorcach ze skryptu zwykle zbędny)</label>
+          </div>
+          <div class="field">
+            <label class="checkbox"><input type="checkbox" id="mimo-auto" /> Mózg działa sam: po każdej sesji przygotowuje „Na teraz” na następne wejście, a co kilka sesji robi przegląd i dostraja aplikację</label>
+          </div>
+          <div class="buttons mt-4">
+            <button class="button is-primary" id="btn-save-settings">Zapisz</button>
+            <button class="button" id="btn-test-mimo">Testuj połączenie</button>
+            <button class="button is-danger is-soft" id="btn-clear-key">Usuń klucz</button>
+          </div>
+          <div id="settings-msg"></div>
+        </div>
+      </div>
+
+      <div class="card mb-4">
+        <header class="card-header"><p class="card-header-title">Nauka — ile ćwiczysz</p></header>
+        <div class="card-content">
+          <p class="muted mb-4">Tu dyktujesz wielkość porcji — wpisana liczba to zadań <strong>razem z orzechem</strong> (np. 20 = do 5 słów rozbiegu + reszta odpytywania). Mózg może co najwyżej zaproponować zmianę w „Obserwacjach” — sam tego nie przepisze.</p>
+          <div id="tuning-fields"></div>
+        </div>
+      </div>
+
+      <div class="card mb-4">
+        <header class="card-header"><p class="card-header-title">Wygląd</p></header>
+        <div class="card-content">
+          <div class="field">
+            <label class="label" for="theme-select">Motyw</label>
+            <div class="control">
+              <div class="select">
+                <select id="theme-select">
+                  <option value="light">Jasny</option>
+                  <option value="dark">Ciemny</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card mb-4">
+        <header class="card-header"><p class="card-header-title">Wymowa — ElevenLabs</p></header>
+        <div class="card-content muted" id="eleven-info">…</div>
+      </div>
+
+      <div class="card mb-4 danger-card">
+        <header class="card-header"><p class="card-header-title">Reset</p></header>
+        <div class="card-content">
+          <p class="muted mb-3">Czyści postępy, historię odpowiedzi, podpowiedzi i przeglądy mózgu. Kopia zapasowa ląduje w <code>db/backup-…</code>. Ustawienia i klucz zostają.</p>
+          <button class="button is-danger" id="btn-reset">Reset postępów</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TABLICA ===== -->
+    <section id="view-chart" class="view" hidden>
+      <div class="level is-mobile page-head">
+        <div class="level-left"><h1 class="title is-4">Tablica alfabetu</h1></div>
+        <div class="level-right"><span class="muted is-size-7">kliknij znak → usłyszysz wymowę</span></div>
+      </div>
+      <div class="box">
+        <h3 class="title is-6">Samogłoski</h3><div class="chart-grid mb-5" id="chart-vowels"></div>
+        <h3 class="title is-6">Spółgłoski</h3><div class="chart-grid mb-5" id="chart-consonants"></div>
+        <h3 class="title is-6">Dwuznaki i połączenia</h3><div class="chart-grid mb-5" id="chart-digraphs"></div>
+        <h3 class="title is-6">Batchimy (końcówki sylab)</h3><div class="chart-grid" id="chart-batchim"></div>
+      </div>
+      <div class="box">
+        <h3 class="title is-6">Macierz sylab — spółgłoska + samogłoska</h3>
+        <div class="table-container"><div id="chart-matrix"></div></div>
+      </div>
+    </section>
+
+    <!-- ===== GRAMATYKA ===== -->
+    <section id="view-litery" class="view" hidden>
+      <div id="litery-body"></div>
+    </section>
+
+    <section id="view-grammar" class="view" hidden>
+      <div class="level is-mobile page-head">
+        <div class="level-left"><h1 class="title is-4">Gramatyka</h1></div>
+        <div class="level-right"><span class="muted is-size-7">kliknij temat · przykłady z audio</span></div>
+      </div>
+      <div id="grammar-list" class="grammar-list"></div>
+    </section>
+
+    <!-- ===== BUDOWNICZY ===== -->
+    <section id="view-builder" class="view" hidden>
+      <div class="level is-mobile page-head">
+        <div class="level-left"><h1 class="title is-4">Budowniczy sylab</h1></div>
+        <div class="level-right"><span class="muted is-size-7">klikaj lub przeciągaj jamo na miejsca</span></div>
+      </div>
+      <div class="box">
+        <div class="builder-canvas">
+          <div class="syl-frame" id="syl-frame">
+            <div class="syl-slot syl-initial" id="slot-initial" data-slot="initial" title="초성 — spółgłoska">
+              <span class="syl-slot-label">초성</span>
+              <span class="syl-slot-char ko" id="slot-initial-char">?</span>
+            </div>
+            <div class="syl-slot syl-medial" id="slot-medial" data-slot="medial" title="중성 — samogłoska">
+              <span class="syl-slot-label">중성</span>
+              <span class="syl-slot-char ko" id="slot-medial-char">?</span>
+            </div>
+            <div class="syl-slot syl-final" id="slot-final" data-slot="final" title="종성 — batchim">
+              <span class="syl-slot-label">종성</span>
+              <span class="syl-slot-char ko" id="slot-final-char">+</span>
+            </div>
+            <div class="syl-result ko" id="syl-result">?</div>
+          </div>
+          <div class="builder-info">
+            <div class="syl-preview ko" id="syl-preview" title="Złożona sylaba">?</div>
+            <div class="notification is-info is-light builder-formula mb-0" id="builder-formula">Wybierz 초성 (spółgłoskę) i 중성 (samogłoskę)</div>
+            <p class="muted" id="builder-why"></p>
+            <div class="buttons">
+              <button class="button is-primary" id="btn-builder-speak"><svg class="ico" aria-hidden="true"><use href="#i-sound"/></svg> Wymowa</button>
+              <button class="button" id="btn-builder-clear">Wyczyść</button>
+              <button class="button" id="btn-builder-random">Losuj</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="box builder-palette">
+        <h4 class="title is-6">초성 — spółgłoski</h4><div class="palette-row mb-4" id="palette-initial"></div>
+        <h4 class="title is-6">중성 — samogłoski</h4><div class="palette-row mb-4" id="palette-medial"></div>
+        <h4 class="title is-6">종성 — batchimy</h4><div class="palette-row" id="palette-final"></div>
+      </div>
+    </section>
+
+    </div>
+  </main>
+
+  <!-- lekcja w okienku (w trakcie ćwiczeń, bez przerywania sesji) -->
+  <div class="modal" id="lesson-modal">
+    <div class="modal-background" data-close-modal></div>
+    <div class="modal-card">
+      <header class="modal-card-head">
+        <p class="modal-card-title" id="lesson-modal-title">Zasada</p>
+        <button class="delete" aria-label="zamknij" data-close-modal></button>
+      </header>
+      <section class="modal-card-body kb-lesson" id="lesson-modal-body"></section>
+      <footer class="modal-card-foot">
+        <div class="buttons">
+          <button class="button is-primary" data-close-modal>Wracam do ćwiczeń</button>
+          <a class="button" id="lesson-modal-full" target="_blank" rel="noopener">Otwórz całą lekcję</a>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <div class="notification is-dark toast" id="toast" hidden></div>
+  <script src="/courses.js?v=20261215z"></script>
+  <script src="/app.js?v=20261215z"></script>
+</body>
+</html>

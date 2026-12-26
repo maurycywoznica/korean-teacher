@@ -1,0 +1,853 @@
+{
+  "_info": "Baza wiedzy (zakładka Wiedza). Bloki: p, h, tip, warn, table {head, rows}, examples [[ko, wymowa, znaczenie]]. **pogrubienie** działa w tekstach i komórkach. 'practice' = klucze umiejętności z data/batchim.json, z których powstaje sesja „Ćwicz ten poziom”.",
+  "topics": [
+    {
+      "id": "batchim",
+      "title": "Batchim (받침)",
+      "icon": "값",
+      "subtitle": "Jak czytać spółgłoskę na dole sylaby — od 7 dźwięków do zmian na styku sylab.",
+      "lessons": [
+        {
+          "id": "l0",
+          "tier": 0,
+          "title": "Co to jest batchim?",
+          "minutes": 3,
+          "practice": [
+            "ㄱ",
+            "ㄴ",
+            "ㄷ",
+            "ㄹ",
+            "ㅁ",
+            "ㅂ",
+            "ㅇ"
+          ],
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Każda koreańska sylaba to „klocek” z 2–3 liter: spółgłoska na początku (초성), samogłoska (중성) i — czasem — jeszcze jedna spółgłoska na samym dole. Ta dolna to właśnie **batchim** (받침, dosłownie „podpórka”; fachowo 종성)."
+            },
+            {
+              "t": "examples",
+              "items": [
+                [
+                  "가",
+                  "가",
+                  "bez batchimu"
+                ],
+                [
+                  "각",
+                  "각",
+                  "+ ㄱ"
+                ],
+                [
+                  "간",
+                  "간",
+                  "+ ㄴ"
+                ],
+                [
+                  "갈",
+                  "갈",
+                  "+ ㄹ"
+                ],
+                [
+                  "감",
+                  "감",
+                  "+ ㅁ"
+                ],
+                [
+                  "갑",
+                  "갑",
+                  "+ ㅂ"
+                ],
+                [
+                  "강",
+                  "강",
+                  "+ ㅇ"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": "Najważniejsza rzecz w całym temacie: **liter, które mogą stać na dole, jest 27, ale dźwięków słychać tylko 7** — [k] [n] [t] [l] [m] [p] [ng]. Cała nauka batchimu sprowadza się do pytania: który z tych 7 dźwięków tu usłyszę?"
+            },
+            {
+              "t": "tip",
+              "text": "Batchim na końcu jest **urwany**: ustawiasz usta albo język jak do dźwięku i zatrzymujesz — bez wypuszczania powietrza. 밥 to nie „bap-h”, tylko „ba(p)” i cisza."
+            },
+            {
+              "t": "p",
+              "text": "Druga ważna rzecz: batchim zachowuje się inaczej, gdy **po nim jest samogłoska** (następna sylaba zaczyna się od niemego ㅇ). Wtedy przeskakuje do kolejnej sylaby — to Poziom 3."
+            },
+            {
+              "t": "h",
+              "text": "Kolejność nauki"
+            },
+            {
+              "t": "table",
+              "head": [
+                "Poziom",
+                "Czego się uczysz",
+                "Przykład"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "7 liter, które brzmią wprost",
+                  "밥 → [밥]"
+                ],
+                [
+                  "2",
+                  "litery, które udają inne",
+                  "옷 → [옫]"
+                ],
+                [
+                  "3",
+                  "przeskakiwanie batchimu (연음)",
+                  "음악 → [으막]"
+                ],
+                [
+                  "4",
+                  "podwójne batchimy i ㅎ",
+                  "닭 → [닥] · 좋아요 → [조아요]"
+                ],
+                [
+                  "5",
+                  "zmiany na styku sylab",
+                  "합니다 → [함니다]"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": "Ćwiczenia odblokowują kolejne poziomy same, gdy poprzedni idzie Ci w ~70%. Przeczytaj lekcję, kliknij „Ćwicz ten poziom” — i dopiero wtedy idź dalej."
+            }
+          ]
+        },
+        {
+          "id": "l1",
+          "tier": 1,
+          "title": "Poziom 1 — 7 dźwięków",
+          "minutes": 3,
+          "practice": [
+            "ㄱ",
+            "ㄴ",
+            "ㄷ",
+            "ㄹ",
+            "ㅁ",
+            "ㅂ",
+            "ㅇ"
+          ],
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Zacznij od 7 liter, które na końcu sylaby brzmią **dokładnie po swojemu**. Każda to jeden z 7 dźwięków."
+            },
+            {
+              "t": "table",
+              "head": [
+                "Batchim",
+                "Dźwięk",
+                "Jak to zrobić",
+                "Przykład"
+              ],
+              "rows": [
+                [
+                  "ㄱ",
+                  "[k]",
+                  "tył języka dotyka podniebienia — i stop, bez wydechu",
+                  "국 [국] zupa"
+                ],
+                [
+                  "ㄴ",
+                  "[n]",
+                  "jak polskie n",
+                  "산 [산] góra"
+                ],
+                [
+                  "ㄷ",
+                  "[t]",
+                  "czubek języka za zębami — i stop",
+                  "곧 [곧] wkrótce"
+                ],
+                [
+                  "ㄹ",
+                  "[l]",
+                  "jak polskie l, język zostaje przy podniebieniu",
+                  "물 [물] woda"
+                ],
+                [
+                  "ㅁ",
+                  "[m]",
+                  "usta zamknięte: mmm",
+                  "밤 [밤] noc"
+                ],
+                [
+                  "ㅂ",
+                  "[p]",
+                  "usta się zamykają — i stop, bez wydechu",
+                  "밥 [밥] ryż"
+                ],
+                [
+                  "ㅇ",
+                  "[ng]",
+                  "jak „ng” w słowie „gong”, bez „g” na końcu",
+                  "방 [방] pokój"
+                ]
+              ]
+            },
+            {
+              "t": "warn",
+              "text": "ㅇ ma dwie role. Na **początku** sylaby jest nieme (아 = „a”), na **dole** brzmi [ng] (앙 = „ang”). W 강 słyszysz „ng”, w 아 — nic."
+            },
+            {
+              "t": "tip",
+              "text": "[k] [t] [p] na końcu są „ciche na wydechu”. Polskiemu uchu 국 brzmi jak urwane w pół „guk” — i tak ma być."
+            },
+            {
+              "t": "examples",
+              "items": [
+                [
+                  "책",
+                  "책",
+                  "książka"
+                ],
+                [
+                  "돈",
+                  "돈",
+                  "pieniądze"
+                ],
+                [
+                  "말",
+                  "말",
+                  "koń / mowa"
+                ],
+                [
+                  "몸",
+                  "몸",
+                  "ciało"
+                ],
+                [
+                  "집",
+                  "집",
+                  "dom"
+                ],
+                [
+                  "강",
+                  "강",
+                  "rzeka"
+                ],
+                [
+                  "사랑",
+                  "사랑",
+                  "miłość"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "l2",
+          "tier": 2,
+          "title": "Poziom 2 — litery, które udają inne",
+          "minutes": 4,
+          "practice": [
+            "ㅋ",
+            "ㄲ",
+            "ㅅ",
+            "ㅆ",
+            "ㅈ",
+            "ㅊ",
+            "ㅌ",
+            "ㅎ",
+            "ㅍ"
+          ],
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Pozostałe pojedyncze spółgłoski na końcu sylaby **tracą swój dźwięk** i zamieniają się w jeden z 7 dźwięków z Poziomu 1. Wystarczą 3 „szuflady”:"
+            },
+            {
+              "t": "table",
+              "head": [
+                "Brzmi jak",
+                "Te litery",
+                "Przykłady"
+              ],
+              "rows": [
+                [
+                  "**[k]** jak ㄱ",
+                  "ㄱ ㅋ ㄲ",
+                  "부엌 [부억] kuchnia · 밖 [박] na zewnątrz"
+                ],
+                [
+                  "**[t]** jak ㄷ",
+                  "ㄷ ㅅ ㅆ ㅈ ㅊ ㅌ ㅎ",
+                  "옷 [옫] · 낮 [낟] · 꽃 [꼳] · 밭 [받] · 히읗 [히읃]"
+                ],
+                [
+                  "**[p]** jak ㅂ",
+                  "ㅂ ㅍ",
+                  "앞 [압] przód · 숲 [숩] las"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": "Ściąga: **wszystko, co syczy albo dmucha (ㅅ ㅆ ㅈ ㅊ ㅌ ㅎ), na końcu robi się [t]**. Szuflada [t] jest największa — aż 7 liter."
+            },
+            {
+              "t": "warn",
+              "text": "Największa pułapka dla Polaka: **ㅅ na końcu nie brzmi jak „s”**. 옷 to nie „os”, tylko [옫] „ot”. Tak samo 맛 → [맏] „mat”."
+            },
+            {
+              "t": "p",
+              "text": "Dlatego te słowa brzmią **identycznie**, choć pisze się je inaczej — różnicę widać tylko w piśmie (i w znaczeniu):"
+            },
+            {
+              "t": "examples",
+              "items": [
+                [
+                  "낫",
+                  "낟",
+                  "sierp"
+                ],
+                [
+                  "낮",
+                  "낟",
+                  "dzień"
+                ],
+                [
+                  "낯",
+                  "낟",
+                  "twarz"
+                ],
+                [
+                  "빗",
+                  "빋",
+                  "grzebień"
+                ],
+                [
+                  "빛",
+                  "빋",
+                  "światło"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": "Litera „wraca do siebie”, gdy po niej jest samogłoska: 옷 → [옫], ale 옷이 → [오시] — tu znów słychać „s”. To już Poziom 3."
+            }
+          ]
+        },
+        {
+          "id": "l3",
+          "tier": 3,
+          "title": "Poziom 3 — przeskakiwanie (연음)",
+          "minutes": 4,
+          "practice": [
+            "rule:yeoneum"
+          ],
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Gdy po batchimie stoi sylaba zaczynająca się od **niemego ㅇ**, batchim przeskakuje na jej początek i zajmuje miejsce tego ㅇ. Czytasz tak, jakby był zapisany w następnej sylabie."
+            },
+            {
+              "t": "examples",
+              "items": [
+                [
+                  "음악",
+                  "으막",
+                  "muzyka"
+                ],
+                [
+                  "한국어",
+                  "한구거",
+                  "język koreański"
+                ],
+                [
+                  "단어",
+                  "다너",
+                  "słowo"
+                ],
+                [
+                  "직업",
+                  "지겁",
+                  "zawód"
+                ],
+                [
+                  "먹어요",
+                  "머거요",
+                  "jem"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": "**Po przeskoku litera odzyskuje swój prawdziwy dźwięk** — szuflady z Poziomu 2 przestają działać:"
+            },
+            {
+              "t": "examples",
+              "items": [
+                [
+                  "옷이",
+                  "오시",
+                  "ㅅ znów jako „s”"
+                ],
+                [
+                  "꽃이",
+                  "꼬치",
+                  "ㅊ wraca"
+                ],
+                [
+                  "앞에",
+                  "아페",
+                  "ㅍ wraca"
+                ],
+                [
+                  "밖에",
+                  "바께",
+                  "ㄲ wraca"
+                ],
+                [
+                  "낮에",
+                  "나제",
+                  "ㅈ wraca"
+                ],
+                [
+                  "있어요",
+                  "이써요",
+                  "ㅆ wraca"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": "ㄹ po przeskoku brzmi jak **[r]** (bo stoi między samogłoskami): 발음 → [바름] wymowa, 일요일 → [이료일] niedziela."
+            },
+            {
+              "t": "warn",
+              "text": "Dwa wyjątki: **ㅇ** na dole nie przeskakuje — 고양이 → [고양이] kot. **ㅎ** nie przeskakuje, tylko znika — 좋아요 → [조아요] (Poziom 4)."
+            },
+            {
+              "t": "p",
+              "text": "W praktyce zawsze patrz na **następną sylabę**. Zaczyna się od ㅇ → batchim przeskakuje. Zaczyna się od innej spółgłoski albo to koniec słowa → batchim zostaje i brzmi jak jeden z 7 dźwięków."
+            }
+          ]
+        },
+        {
+          "id": "l4",
+          "tier": 4,
+          "title": "Poziom 4 — podwójne batchimy i ㅎ",
+          "minutes": 6,
+          "practice": [
+            "ㄳ",
+            "ㄵ",
+            "ㄶ",
+            "ㄺ",
+            "ㄻ",
+            "ㄼ",
+            "ㄽ",
+            "ㄾ",
+            "ㄿ",
+            "ㅀ",
+            "ㅄ",
+            "rule:h",
+            "rule:aspir"
+          ],
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Czasem na dole siedzą **dwie różne spółgłoski** (겹받침). Na końcu słowa albo przed spółgłoską czytasz **tylko jedną** z nich."
+            },
+            {
+              "t": "tip",
+              "text": "Reguła na skróty: **zwykle czytasz pierwszą literę. Wyjątki to ㄺ ㄻ ㄿ — tam czytasz drugą.**"
+            },
+            {
+              "t": "table",
+              "head": [
+                "Batchim",
+                "Czytasz",
+                "Przykład"
+              ],
+              "rows": [
+                [
+                  "ㄳ",
+                  "ㄱ [k]",
+                  "몫 [목] udział"
+                ],
+                [
+                  "ㄵ",
+                  "ㄴ [n]",
+                  "앉다 [안따] siadać"
+                ],
+                [
+                  "ㄶ",
+                  "ㄴ [n]",
+                  "많다 [만타] dużo"
+                ],
+                [
+                  "ㄼ",
+                  "ㄹ [l]",
+                  "여덟 [여덜] osiem · 넓다 [널따] szeroki"
+                ],
+                [
+                  "ㄽ",
+                  "ㄹ [l]",
+                  "곬 [골] (rzadkie)"
+                ],
+                [
+                  "ㄾ",
+                  "ㄹ [l]",
+                  "핥다 [할따] lizać"
+                ],
+                [
+                  "ㅀ",
+                  "ㄹ [l]",
+                  "싫다 [실타] nie lubić"
+                ],
+                [
+                  "ㅄ",
+                  "ㅂ [p]",
+                  "값 [갑] cena · 없다 [업따] nie ma"
+                ],
+                [
+                  "ㄺ",
+                  "ㄱ [k] — **druga!**",
+                  "닭 [닥] kurczak · 읽다 [익따] czytać"
+                ],
+                [
+                  "ㄻ",
+                  "ㅁ [m] — **druga!**",
+                  "삶 [삼] życie · 젊다 [점따] być młodym"
+                ],
+                [
+                  "ㄿ",
+                  "ㅂ [p] — **druga!**",
+                  "읊다 [읍따] recytować"
+                ]
+              ]
+            },
+            {
+              "t": "warn",
+              "text": "Dwa wyjątki do zapamiętania na pamięć: **밟다 → [밥따]** (tu ㄼ czytasz jako [p]) i **읽고 → [일꼬]** (ㄺ przed ㄱ czytasz jako [l])."
+            },
+            {
+              "t": "p",
+              "text": "**Przed samogłoską słychać obie litery**: pierwsza zostaje na miejscu, druga przeskakuje (jak w Poziomie 3):"
+            },
+            {
+              "t": "examples",
+              "items": [
+                [
+                  "닭이",
+                  "달기",
+                  "kurczak (podmiot)"
+                ],
+                [
+                  "읽어요",
+                  "일거요",
+                  "czytam"
+                ],
+                [
+                  "앉아요",
+                  "안자요",
+                  "siadam"
+                ],
+                [
+                  "젊어요",
+                  "절머요",
+                  "jest młody"
+                ],
+                [
+                  "없어요",
+                  "업써요",
+                  "nie ma"
+                ],
+                [
+                  "값이",
+                  "갑씨",
+                  "cena (podmiot)"
+                ]
+              ]
+            },
+            {
+              "t": "h",
+              "text": "ㅎ w batchimie"
+            },
+            {
+              "t": "p",
+              "text": "ㅎ na dole (także w ㄶ i ㅀ) zachowuje się nietypowo — nigdy nie brzmi jak zwykłe „h”:"
+            },
+            {
+              "t": "table",
+              "head": [
+                "Co stoi dalej",
+                "Co się dzieje",
+                "Przykład"
+              ],
+              "rows": [
+                [
+                  "samogłoska (ㅇ)",
+                  "ㅎ znika",
+                  "좋아요 [조아요] · 많아요 [마나요] · 싫어요 [시러요]"
+                ],
+                [
+                  "ㄱ ㄷ ㅈ",
+                  "łączy się w ㅋ ㅌ ㅊ",
+                  "좋다 [조타] · 많다 [만타] · 싫다 [실타]"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": "Działa to też w drugą stronę: batchim ㄱ ㄷ ㅂ ㅈ + sylaba zaczynająca się od ㅎ → ㅋ ㅌ ㅍ ㅊ."
+            },
+            {
+              "t": "examples",
+              "items": [
+                [
+                  "축하",
+                  "추카",
+                  "gratulacje"
+                ],
+                [
+                  "입학",
+                  "이팍",
+                  "przyjęcie do szkoły"
+                ],
+                [
+                  "백화점",
+                  "배콰점",
+                  "dom towarowy"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "l5",
+          "tier": 5,
+          "title": "Poziom 5 — zmiany na styku sylab",
+          "minutes": 5,
+          "practice": [
+            "rule:nasal",
+            "rule:tense",
+            "rule:palatal",
+            "rule:liquid"
+          ],
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Na koniec cztery zjawiska, które dzieją się, gdy batchim spotyka konkretną spółgłoskę. Na start nie są konieczne — ale bez nich nie przeczytasz poprawnie nawet 감사합니다."
+            },
+            {
+              "t": "h",
+              "text": "1. Unosowienie (비음화)"
+            },
+            {
+              "t": "p",
+              "text": "[k] [t] [p] przed ㄴ albo ㅁ stają się nosowe: **[k] → [ng], [t] → [n], [p] → [m]**."
+            },
+            {
+              "t": "examples",
+              "items": [
+                [
+                  "합니다",
+                  "함니다",
+                  "robię (grzecznie)"
+                ],
+                [
+                  "감사합니다",
+                  "감사함니다",
+                  "dziękuję"
+                ],
+                [
+                  "입니다",
+                  "임니다",
+                  "jest (grzecznie)"
+                ],
+                [
+                  "국물",
+                  "궁물",
+                  "bulion"
+                ],
+                [
+                  "작년",
+                  "장년",
+                  "zeszły rok"
+                ],
+                [
+                  "거짓말",
+                  "거진말",
+                  "kłamstwo"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": "Każde **-ㅂ니다** czytasz **[-ㅁ니다]**. To najczęstsza zmiana w całym koreańskim."
+            },
+            {
+              "t": "h",
+              "text": "2. Usztywnienie (경음화)"
+            },
+            {
+              "t": "p",
+              "text": "Po [k] [t] [p] następne ㄱ ㄷ ㅂ ㅅ ㅈ brzmią mocno, jak ㄲ ㄸ ㅃ ㅆ ㅉ."
+            },
+            {
+              "t": "examples",
+              "items": [
+                [
+                  "학교",
+                  "학꾜",
+                  "szkoła"
+                ],
+                [
+                  "식당",
+                  "식땅",
+                  "restauracja"
+                ],
+                [
+                  "학생",
+                  "학쌩",
+                  "uczeń"
+                ],
+                [
+                  "숟가락",
+                  "숟까락",
+                  "łyżka"
+                ],
+                [
+                  "있다",
+                  "읻따",
+                  "być / mieć"
+                ],
+                [
+                  "없다",
+                  "업따",
+                  "nie mieć"
+                ]
+              ]
+            },
+            {
+              "t": "h",
+              "text": "3. Palatalizacja (구개음화)"
+            },
+            {
+              "t": "p",
+              "text": "ㄷ albo ㅌ + 이 → [지] / [치]. **Tylko przed 이** — przed innymi samogłoskami nic się nie dzieje."
+            },
+            {
+              "t": "examples",
+              "items": [
+                [
+                  "같이",
+                  "가치",
+                  "razem"
+                ],
+                [
+                  "굳이",
+                  "구지",
+                  "koniecznie"
+                ],
+                [
+                  "끝이",
+                  "끄치",
+                  "koniec (podmiot)"
+                ],
+                [
+                  "밭에",
+                  "바테",
+                  "na polu — bez zmiany"
+                ]
+              ]
+            },
+            {
+              "t": "h",
+              "text": "4. Upłynnienie (유음화)"
+            },
+            {
+              "t": "p",
+              "text": "ㄴ obok ㄹ (przed albo po nim) zmienia się w ㄹ — słychać podwójne [ll]."
+            },
+            {
+              "t": "examples",
+              "items": [
+                [
+                  "연락",
+                  "열락",
+                  "kontakt"
+                ],
+                [
+                  "설날",
+                  "설랄",
+                  "Nowy Rok księżycowy"
+                ],
+                [
+                  "신라",
+                  "실라",
+                  "Silla"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sciaga",
+          "tier": null,
+          "title": "Ściąga — jak przeczytać każdy batchim",
+          "minutes": 2,
+          "practice": [],
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Pięć kroków, w tej kolejności. Z tą listą przeczytasz każde słowo z aplikacji:"
+            },
+            {
+              "t": "table",
+              "head": [
+                "Krok",
+                "Pytanie",
+                "Co robisz"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "Następna sylaba zaczyna się od ㅇ?",
+                  "Tak → batchim **przeskakuje** i brzmi po swojemu (z podwójnego przeskakuje druga litera; ㅎ znika, ㅇ zostaje). Koniec."
+                ],
+                [
+                  "2",
+                  "Batchim jest podwójny?",
+                  "Wybierz jedną literę: **zwykle pierwszą, w ㄺ ㄻ ㄿ drugą**."
+                ],
+                [
+                  "3",
+                  "Która szuflada?",
+                  "ㄱㅋㄲ → [k] · ㅅㅆㅈㅊㅌㅎㄷ → [t] · ㅂㅍ → [p] · ㄴ ㄹ ㅁ ㅇ zostają."
+                ],
+                [
+                  "4",
+                  "Dalej jest ㄴ lub ㅁ?",
+                  "[k] [t] [p] → [ng] [n] [m] (합니다 → [함니다])."
+                ],
+                [
+                  "5",
+                  "Dalej ㄱ ㄷ ㅂ ㅅ ㅈ / ㅎ / 이 / ㄹ?",
+                  "po [k t p] mocne ㄲㄸㅃㅆㅉ · z ㅎ przydech ㅋㅌㅍㅊ · ㄷ/ㅌ+이 → 지/치 · ㄴ+ㄹ → ㄹㄹ."
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": "Nie musisz tego recytować. Wróć tu, kiedy ćwiczenie Cię zaskoczy — przy każdym błędzie w ćwiczeniach jest link prosto do właściwej lekcji."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

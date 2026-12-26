@@ -1,0 +1,102 @@
+[
+  {
+    "id": "v-a",
+    "char": "ㅏ",
+    "name_en": "a",
+    "name_pl": "a",
+    "reading_pl": "a",
+    "ipa": "/a/",
+    "note": "Jak polskie 'a' w 'tata'.",
+    "tts": "아"
+  },
+  {
+    "id": "v-ya",
+    "char": "ㅑ",
+    "name_en": "ya",
+    "name_pl": "ja",
+    "reading_pl": "ja",
+    "ipa": "/ja/",
+    "note": "Jak polskie 'ja'.",
+    "tts": "야"
+  },
+  {
+    "id": "v-eo",
+    "char": "ㅓ",
+    "name_en": "eo",
+    "name_pl": "eo",
+    "reading_pl": "o jak w angielskim 'up'",
+    "ipa": "/ʌ/",
+    "note": "Między polskim 'o' a 'a'. Ust nie zaokrąglasz.",
+    "tts": "어"
+  },
+  {
+    "id": "v-yeo",
+    "char": "ㅕ",
+    "name_en": "yeo",
+    "name_pl": "yeo",
+    "reading_pl": "jo (jak w 'yup')",
+    "ipa": "/jʌ/",
+    "note": "'j' + ㅓ.",
+    "tts": "여"
+  },
+  {
+    "id": "v-o",
+    "char": "ㅗ",
+    "name_en": "o",
+    "name_pl": "o",
+    "reading_pl": "o",
+    "ipa": "/o/",
+    "note": "Jak polskie 'o' w 'dom'.",
+    "tts": "오"
+  },
+  {
+    "id": "v-yo",
+    "char": "ㅛ",
+    "name_en": "yo",
+    "name_pl": "yo",
+    "reading_pl": "jo",
+    "ipa": "/jo/",
+    "note": "Jak polskie 'jo'.",
+    "tts": "요"
+  },
+  {
+    "id": "v-u",
+    "char": "ㅜ",
+    "name_en": "u",
+    "name_pl": "u",
+    "reading_pl": "u",
+    "ipa": "/u/",
+    "note": "Jak polskie 'u'.",
+    "tts": "우"
+  },
+  {
+    "id": "v-yu",
+    "char": "ㅠ",
+    "name_en": "yu",
+    "name_pl": "yu",
+    "reading_pl": "ju",
+    "ipa": "/ju/",
+    "note": "Jak polskie 'ju'.",
+    "tts": "유"
+  },
+  {
+    "id": "v-eu",
+    "char": "ㅡ",
+    "name_en": "eu",
+    "name_pl": "eu",
+    "reading_pl": "y (jak polskie 'y')",
+    "ipa": "/ɯ/",
+    "note": "Jak polskie 'y' w 'ty'. Ust mocno wyciągnięte na boki.",
+    "tts": "으"
+  },
+  {
+    "id": "v-i",
+    "char": "ㅣ",
+    "name_en": "i",
+    "name_pl": "i",
+    "reading_pl": "i",
+    "ipa": "/i/",
+    "note": "Jak polskie 'i'.",
+    "tts": "이"
+  }
+]

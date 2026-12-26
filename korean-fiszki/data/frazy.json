@@ -1,0 +1,194 @@
+[
+  {
+    "id": "f-01",
+    "ko": "네",
+    "pl": "tak",
+    "rom": "ne",
+    "level": 1,
+    "tts": "네"
+  },
+  {
+    "id": "f-02",
+    "ko": "아니요",
+    "pl": "nie",
+    "rom": "aniyo",
+    "level": 1,
+    "tts": "아니요"
+  },
+  {
+    "id": "f-03",
+    "ko": "안녕하세요",
+    "pl": "dzień dobry / cześć",
+    "rom": "annyeonghaseyo",
+    "level": 1,
+    "tts": "안녕하세요"
+  },
+  {
+    "id": "f-04",
+    "ko": "안녕히 가세요",
+    "pl": "do widzenia (do osoby, która odchodzi)",
+    "rom": "annyeonghi gaseyo",
+    "level": 1,
+    "tts": "안녕히 가세요"
+  },
+  {
+    "id": "f-05",
+    "ko": "안녕히 계세요",
+    "pl": "do widzenia (gdy zostajesz)",
+    "rom": "annyeonghi gyeseyo",
+    "level": 1,
+    "tts": "안녕히 계세요"
+  },
+  {
+    "id": "f-06",
+    "ko": "감사합니다",
+    "pl": "dziękuję",
+    "rom": "gamsahamnida",
+    "level": 1,
+    "tts": "감사합니다"
+  },
+  {
+    "id": "f-07",
+    "ko": "죄송합니다",
+    "pl": "przepraszam",
+    "rom": "joesonghamnida",
+    "level": 1,
+    "tts": "죄송합니다"
+  },
+  {
+    "id": "f-08",
+    "ko": "괜찮아요",
+    "pl": "w porządku / nic się nie stało",
+    "rom": "gwaenchanayo",
+    "level": 1,
+    "tts": "괜찮아요"
+  },
+  {
+    "id": "f-09",
+    "ko": "주세요",
+    "pl": "proszę (niech pan/pani da…)",
+    "rom": "juseyo",
+    "level": 1,
+    "tts": "주세요"
+  },
+  {
+    "id": "f-10",
+    "ko": "도와주세요",
+    "pl": "proszę o pomoc",
+    "rom": "dowajuseyo",
+    "level": 1,
+    "tts": "도와주세요"
+  },
+  {
+    "id": "f-11",
+    "ko": "잠깐만요",
+    "pl": "chwileczkę",
+    "rom": "jamkkanmanyo",
+    "level": 1,
+    "tts": "잠깐만요"
+  },
+  {
+    "id": "f-12",
+    "ko": "선생님",
+    "pl": "pan / pani (grzecznościowo)",
+    "rom": "seonsaengnim",
+    "level": 1,
+    "tts": "선생님"
+  },
+  {
+    "id": "f-13",
+    "ko": "남자",
+    "pl": "chłopak / mężczyzna",
+    "rom": "namja",
+    "level": 1,
+    "tts": "남자"
+  },
+  {
+    "id": "f-14",
+    "ko": "여자",
+    "pl": "dziewczyna / kobieta",
+    "rom": "yeoja",
+    "level": 1,
+    "tts": "여자"
+  },
+  {
+    "id": "f-15",
+    "ko": "사람",
+    "pl": "człowiek",
+    "rom": "saram",
+    "level": 1,
+    "tts": "사람"
+  },
+  {
+    "id": "f-16",
+    "ko": "자동차",
+    "pl": "samochód",
+    "rom": "jadongcha",
+    "level": 1,
+    "tts": "자동차"
+  },
+  {
+    "id": "f-17",
+    "ko": "비행기",
+    "pl": "samolot",
+    "rom": "bihaenggi",
+    "level": 1,
+    "tts": "비행기"
+  },
+  {
+    "id": "f-18",
+    "ko": "공항",
+    "pl": "lotnisko",
+    "rom": "gonghang",
+    "level": 1,
+    "tts": "공항"
+  },
+  {
+    "id": "f-19",
+    "ko": "집",
+    "pl": "dom",
+    "rom": "jip",
+    "level": 1,
+    "tts": "집"
+  },
+  {
+    "id": "f-20",
+    "ko": "가게",
+    "pl": "sklep",
+    "rom": "gage",
+    "level": 1,
+    "tts": "가게"
+  },
+  {
+    "id": "f-21",
+    "ko": "학교",
+    "pl": "szkoła",
+    "rom": "hakgyo",
+    "level": 1,
+    "tts": "학교"
+  },
+  {
+    "id": "f-22",
+    "ko": "화장실",
+    "pl": "toaleta",
+    "rom": "hwajangsil",
+    "level": 1,
+    "tts": "화장실"
+  },
+  {
+    "id": "f-23",
+    "ko": "이름이 뭐예요?",
+    "pl": "Jak masz na imię?",
+    "rom": "ireumi mwoyeyo",
+    "level": 1,
+    "tts": "이름이 뭐예요?"
+  },
+  {
+    "id": "f-24",
+    "ko": "저는 학생입니다",
+    "pl": "Jestem uczniem.",
+    "rom": "jeoneun haksaengimnida",
+    "level": 1,
+    "tts": "저는 학생입니다"
+  }
+]

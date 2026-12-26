@@ -1,0 +1,64 @@
+{
+  "lessons": [
+    {
+      "id": "2026-01-05",
+      "date": "2026-01-05",
+      "title": "05.01 — przykładowa lekcja: przeniesienie i 을/를",
+      "intro": "Przykład, który pokazuje wszystkie rodzaje ćwiczeń w lekcji: czytanie, słówka, wstawianie i pisanie. Własne lekcje dodasz w data/private/course-lessons.json — wtedy zastąpią ten przykład.",
+      "sections": [
+        {
+          "id": "przeniesienie",
+          "title": "Końcówka przechodzi dalej",
+          "explanation": "Gdy sylaba kończy się spółgłoską, a następna zaczyna się od niemego ㅇ, spółgłoska przeskakuje na początek następnej sylaby: 얼음 czytasz [어름].",
+          "words": [
+            { "ko": "얼음", "pron": "어름", "pl": "lód", "wrong": ["얼음", "어음"], "skills": ["ㄹ", "rule:yeoneum"], "why": "ㄹ przechodzi do 음 → [름]." },
+            { "ko": "웃음", "pron": "우슴", "pl": "śmiech", "wrong": ["욷음", "우음"], "skills": ["ㅅ", "rule:yeoneum"], "why": "ㅅ przechodzi do 음 i znowu brzmi jak s → [슴]." },
+            { "ko": "높이", "pron": "노피", "pl": "wysokość", "wrong": ["놉이", "노이"], "skills": ["ㅍ", "rule:yeoneum"], "why": "ㅍ przechodzi do 이 → [피]." }
+          ]
+        },
+        {
+          "id": "slowka",
+          "title": "Słówka",
+          "practice": "choice",
+          "explanation": "Cztery rzeczowniki, których użyjesz w następnych częściach.",
+          "words": [
+            { "ko": "책", "pl": "książka" },
+            { "ko": "물", "pl": "woda" },
+            { "ko": "커피", "pl": "kawa" },
+            { "ko": "사과", "pl": "jabłko" }
+          ]
+        },
+        {
+          "id": "eul-reul",
+          "title": "Dopełnienie: 을 albo 를",
+          "practice": "choice",
+          "prompt": "Wstaw 을 albo 를",
+          "explanation": "Rzecz, z którą coś robisz, dostaje partykułę: 을 po spółgłosce, 를 po samogłosce.",
+          "tip": "Patrz tylko na ostatnią sylabę: ma końcówkę na dole → 을, nie ma → 를.",
+          "words": [
+            { "q": "책___", "answer": "을", "wrong": ["를"], "ko": "책을", "pl": "książkę", "why": "책 kończy się na ㄱ → 을." },
+            { "q": "물___", "answer": "을", "wrong": ["를"], "ko": "물을", "pl": "wodę", "why": "물 kończy się na ㄹ → 을." },
+            { "q": "커피___", "answer": "를", "wrong": ["을"], "ko": "커피를", "pl": "kawę", "why": "피 kończy się samogłoską → 를." },
+            { "q": "사과___", "answer": "를", "wrong": ["을"], "ko": "사과를", "pl": "jabłko (kogo? co?)", "why": "과 kończy się samogłoską → 를." }
+          ]
+        },
+        {
+          "id": "zdania",
+          "title": "Napisz zdania",
+          "practice": "write",
+          "explanation": "Dopełnienie stoi przed czasownikiem, a czasownik zawsze na końcu.",
+          "words": [
+            { "q": "Piję kawę.", "ko": "커피를 마십니다.", "pl": "Piję kawę.", "why": "마시다 → 마십니다. „Ja” można pominąć." },
+            { "q": "Czytam książkę.", "ko": "책을 읽습니다.", "pl": "Czytam książkę.", "why": "읽다 → 읽습니다, bo temat 읽 kończy się spółgłoską." }
+          ]
+        }
+      ],
+      "homework": { "date": "05.01.2026", "due": "2026-01-12", "instructions": "Ułóż dwa własne zdania z 을 albo 를 i powiedz je na głos." },
+      "related": [
+        { "type": "chapter", "id": "batchim-3", "label": "Batchim 3 — przeskakiwanie (연음)", "why": "więcej słów z przeniesieniem" },
+        { "type": "wiedza", "id": "batchim/l3", "label": "Poziom 3 — przeskakiwanie (연음)", "why": "zasada z przykładami" },
+        { "type": "grammar", "id": "g-object", "label": "Partykuły dopełnienia: 을 / 를", "why": "teoria do części trzeciej" }
+      ]
+    }
+  ]
+}

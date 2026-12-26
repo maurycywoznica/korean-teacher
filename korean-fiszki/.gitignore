@@ -1,0 +1,14 @@
+.DS_Store
+node_modules/
+
+# dane użytkownika i klucze
+db/
+.env
+.env.local
+
+# nagrania z ElevenLabs (generują się same)
+public/audio/
+
+# prywatne materiały z kursu: lekcje, słówka, pliki PDF/PPTX
+data/private/
+public/materials/

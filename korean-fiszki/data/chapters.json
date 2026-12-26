@@ -1,0 +1,281 @@
+{
+  "_info": "Ścieżka rozdziałów: każdy rozdział ma zakres materiału (scope), egzamin zaliczeniowy i wymagania (requires). Statusy liczy lib/chapters.js. always_open = dostępny od pierwszego dnia równolegle z resztą. scope: {deck, topic?} albo {module:'batchim', tier}.",
+  "tracks": [
+    {
+      "id": "czytanie",
+      "title": "Czytanie",
+      "desc": "Alfabet, składanie sylab i batchimy — wszystko, co pozwala przeczytać słowo."
+    },
+    {
+      "id": "slowa",
+      "title": "Słowa i zwroty",
+      "desc": "Praktyczne zwroty i słówka tematyczne. Najpierw „Przetrwanie”, potem tematy."
+    }
+  ],
+  "chapters": [
+    {
+      "id": "przetrwanie",
+      "track": "slowa",
+      "order": 1,
+      "title": "Przetrwanie — podstawowe zwroty",
+      "icon": "💬",
+      "desc": "Tak, nie, dzień dobry, do widzenia, proszę, pan, pani, samochód, lotnisko… Uczysz się z audio, czytanie niepotrzebne.",
+      "always_open": true,
+      "scope": {
+        "deck": "frazy"
+      },
+      "exam": {
+        "size": 12,
+        "pass": 0.8
+      }
+    },
+    {
+      "id": "alfabet-1",
+      "track": "czytanie",
+      "order": 1,
+      "title": "Alfabet 1 — samogłoski",
+      "icon": "ㅏ",
+      "desc": "Podstawowe i zmiękczone samogłoski: ㅏ ㅓ ㅣ ㅗ ㅜ ㅡ i spółka.",
+      "requires": [],
+      "scope": {
+        "deck": "samogloski"
+      },
+      "exam": {
+        "size": 10,
+        "pass": 0.8
+      }
+    },
+    {
+      "id": "alfabet-2",
+      "track": "czytanie",
+      "order": 2,
+      "title": "Alfabet 2 — spółgłoski",
+      "icon": "ㄱ",
+      "desc": "Spółgłoski podstawowe, przydechowe i podwójne.",
+      "requires": [
+        "alfabet-1"
+      ],
+      "scope": {
+        "deck": "spolgloski"
+      },
+      "exam": {
+        "size": 12,
+        "pass": 0.8
+      }
+    },
+    {
+      "id": "alfabet-3",
+      "track": "czytanie",
+      "order": 3,
+      "title": "Alfabet 3 — samogłoski złożone",
+      "icon": "ㅘ",
+      "desc": "Samogłoski złożone: ㅐ ㅔ ㅘ ㅝ i spółka. Mocne spółgłoski i podwójne batchimy są gdzie indziej.",
+      "requires": [
+        "alfabet-2"
+      ],
+      "scope": {
+        "deck": "polaczenia",
+        "kind": "samogłoska złożona"
+      },
+      "exam": {
+        "size": 12,
+        "pass": 0.8
+      }
+    },
+    {
+      "id": "batchim-1",
+      "track": "czytanie",
+      "order": 4,
+      "title": "Batchim 1 — 7 dźwięków",
+      "icon": "값",
+      "desc": "Końcówki sylab czytane wprost: ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ.",
+      "requires": [
+        "alfabet-3"
+      ],
+      "scope": {
+        "module": "batchim",
+        "tier": 1
+      },
+      "knowledge": "batchim/l1",
+      "exam": {
+        "size": 12,
+        "pass": 0.8
+      }
+    },
+    {
+      "id": "batchim-2",
+      "track": "czytanie",
+      "order": 5,
+      "title": "Batchim 2 — litery, które udają inne",
+      "icon": "읽",
+      "desc": "Końcówki czytane inaczej niż piszesz: ㅅ→t, ㅈ→t, ㅎ→k…",
+      "requires": [
+        "batchim-1"
+      ],
+      "scope": {
+        "module": "batchim",
+        "tier": 2
+      },
+      "knowledge": "batchim/l2",
+      "exam": {
+        "size": 12,
+        "pass": 0.8
+      }
+    },
+    {
+      "id": "batchim-3",
+      "track": "czytanie",
+      "order": 6,
+      "title": "Batchim 3 — przeskakiwanie (연음)",
+      "icon": "국가",
+      "desc": "Końcówka przeskakuje do następnej sylaby: 좋아 → 조아.",
+      "requires": [
+        "batchim-2"
+      ],
+      "scope": {
+        "module": "batchim",
+        "tier": 3
+      },
+      "knowledge": "batchim/l3",
+      "exam": {
+        "size": 12,
+        "pass": 0.8
+      }
+    },
+    {
+      "id": "batchim-4",
+      "track": "czytanie",
+      "order": 7,
+      "title": "Batchim 4 — podwójne batchimy i ㅎ",
+      "icon": "닭",
+      "desc": "Dwie spółgłoski na dole sylaby i specjalne zachowanie ㅎ.",
+      "requires": [
+        "batchim-3"
+      ],
+      "scope": {
+        "module": "batchim",
+        "tier": 4
+      },
+      "knowledge": "batchim/l4",
+      "exam": {
+        "size": 12,
+        "pass": 0.8
+      }
+    },
+    {
+      "id": "batchim-5",
+      "track": "czytanie",
+      "order": 8,
+      "title": "Batchim 5 — zmiany na styku sylab",
+      "icon": "한국말",
+      "desc": "Nosówki, wzmocnienia, spalatalizowania — czyli co się dzieje na granicy sylab.",
+      "requires": [
+        "batchim-4"
+      ],
+      "scope": {
+        "module": "batchim",
+        "tier": 5
+      },
+      "knowledge": "batchim/l5",
+      "exam": {
+        "size": 12,
+        "pass": 0.8
+      }
+    },
+    {
+      "id": "slowa-baza",
+      "track": "slowa",
+      "order": 3,
+      "title": "Słówka — słowa z poznanych liter",
+      "icon": "한",
+      "desc": "Słowa zbudowane tylko z liter, które masz za sobą. Karty po zaliczeniu zostają jako powtórki.",
+      "requires": [
+        "alfabet-3"
+      ],
+      "scope": {
+        "deck": "slowa",
+        "topic": null
+      },
+      "exam": {
+        "size": 15,
+        "pass": 0.8
+      }
+    },
+    {
+      "id": "temat-kolory",
+      "track": "slowa",
+      "order": 4,
+      "title": "Temat — kolory",
+      "icon": "🎨",
+      "desc": "빨간색, 파란색, 노란색… wszystkie kolory.",
+      "requires": [
+        "slowa-baza"
+      ],
+      "scope": {
+        "deck": "slowa",
+        "topic": "kolory"
+      },
+      "exam": {
+        "size": 10,
+        "pass": 0.8
+      }
+    },
+    {
+      "id": "temat-liczby",
+      "track": "slowa",
+      "order": 5,
+      "title": "Temat — liczby",
+      "icon": "🔢",
+      "desc": "하나, 둘, 셋… liczby koreańskie od 1 do 10 000.",
+      "requires": [
+        "temat-kolory"
+      ],
+      "scope": {
+        "deck": "slowa",
+        "topic": "liczby"
+      },
+      "exam": {
+        "size": 10,
+        "pass": 0.8
+      }
+    },
+    {
+      "id": "temat-rodzina",
+      "track": "slowa",
+      "order": 6,
+      "title": "Temat — rodzina",
+      "icon": "👨‍👩‍👧",
+      "desc": "엄마, 아빠, 오빠, 언니… kto jest kim w koreańskiej rodzinie.",
+      "requires": [
+        "temat-liczby"
+      ],
+      "scope": {
+        "deck": "slowa",
+        "topic": "rodzina"
+      },
+      "exam": {
+        "size": 10,
+        "pass": 0.8
+      }
+    },
+    {
+      "id": "temat-jedzenie",
+      "track": "slowa",
+      "order": 7,
+      "title": "Temat — jedzenie",
+      "icon": "🍚",
+      "desc": "밥, 김치, 불고기… słowa, które usłyszysz przy stole.",
+      "requires": [
+        "temat-rodzina"
+      ],
+      "scope": {
+        "deck": "slowa",
+        "topic": "jedzenie"
+      },
+      "exam": {
+        "size": 12,
+        "pass": 0.8
+      }
+    }
+  ]
+}

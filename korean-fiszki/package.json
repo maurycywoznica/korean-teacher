@@ -1,0 +1,15 @@
+{
+  "name": "korean-fiszki",
+  "version": "1.0.0",
+  "description": "Fiszki do nauki alfabetu koreańskiego (Hangul)",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "mimo": "node scripts/mimo.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

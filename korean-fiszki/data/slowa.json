@@ -1,0 +1,3660 @@
+[
+  {
+    "id": "w-hanguk",
+    "ko": "한국",
+    "pl": "Korea",
+    "rom": "hanguk",
+    "level": 1,
+    "tts": "한국",
+    "syllables": [
+      {
+        "char": "한",
+        "cho": "ㅎ",
+        "jung": "ㅏ",
+        "jong": "ㄴ",
+        "rom": "han"
+      },
+      {
+        "char": "국",
+        "cho": "ㄱ",
+        "jung": "ㅜ",
+        "jong": "ㄱ",
+        "rom": "guk"
+      }
+    ]
+  },
+  {
+    "id": "w-miguk",
+    "ko": "미국",
+    "pl": "USA",
+    "rom": "miguk",
+    "level": 1,
+    "tts": "미국",
+    "syllables": [
+      {
+        "char": "미",
+        "cho": "ㅁ",
+        "jung": "ㅣ",
+        "jong": null,
+        "rom": "mi"
+      },
+      {
+        "char": "국",
+        "cho": "ㄱ",
+        "jung": "ㅜ",
+        "jong": "ㄱ",
+        "rom": "guk"
+      }
+    ]
+  },
+  {
+    "id": "w-hangugeo",
+    "ko": "한국어",
+    "pl": "język koreański",
+    "rom": "hangugeo",
+    "level": 2,
+    "tts": "한국어",
+    "syllables": [
+      {
+        "char": "한",
+        "cho": "ㅎ",
+        "jung": "ㅏ",
+        "jong": "ㄴ",
+        "rom": "han"
+      },
+      {
+        "char": "국",
+        "cho": "ㄱ",
+        "jung": "ㅜ",
+        "jong": "ㄱ",
+        "rom": "guk"
+      },
+      {
+        "char": "어",
+        "cho": "ㅇ",
+        "jung": "ㅓ",
+        "jong": null,
+        "rom": "eo"
+      }
+    ]
+  },
+  {
+    "id": "w-seoul",
+    "ko": "서울",
+    "pl": "Seul",
+    "rom": "seoul",
+    "level": 1,
+    "tts": "서울",
+    "syllables": [
+      {
+        "char": "서",
+        "cho": "ㅅ",
+        "jung": "ㅓ",
+        "jong": null,
+        "rom": "seo"
+      },
+      {
+        "char": "울",
+        "cho": "ㅇ",
+        "jung": "ㅜ",
+        "jong": "ㄹ",
+        "rom": "ul"
+      }
+    ]
+  },
+  {
+    "id": "w-hakgyo",
+    "ko": "학교",
+    "pl": "szkoła",
+    "rom": "hakgyo",
+    "level": 1,
+    "tts": "학교",
+    "syllables": [
+      {
+        "char": "학",
+        "cho": "ㅎ",
+        "jung": "ㅏ",
+        "jong": "ㄱ",
+        "rom": "hak"
+      },
+      {
+        "char": "교",
+        "cho": "ㄱ",
+        "jung": "ㅛ",
+        "jong": null,
+        "rom": "gyo"
+      }
+    ]
+  },
+  {
+    "id": "w-jip",
+    "ko": "집",
+    "pl": "dom",
+    "rom": "jip",
+    "level": 1,
+    "tts": "집",
+    "syllables": [
+      {
+        "char": "집",
+        "cho": "ㅈ",
+        "jung": "ㅣ",
+        "jong": "ㅂ",
+        "rom": "jip"
+      }
+    ]
+  },
+  {
+    "id": "w-gil",
+    "ko": "길",
+    "pl": "droga",
+    "rom": "gil",
+    "level": 1,
+    "tts": "길",
+    "syllables": [
+      {
+        "char": "길",
+        "cho": "ㄱ",
+        "jung": "ㅣ",
+        "jong": "ㄹ",
+        "rom": "gil"
+      }
+    ]
+  },
+  {
+    "id": "w-sigan",
+    "ko": "시간",
+    "pl": "czas",
+    "rom": "sigan",
+    "level": 1,
+    "tts": "시간",
+    "syllables": [
+      {
+        "char": "시",
+        "cho": "ㅅ",
+        "jung": "ㅣ",
+        "jong": null,
+        "rom": "si"
+      },
+      {
+        "char": "간",
+        "cho": "ㄱ",
+        "jung": "ㅏ",
+        "jong": "ㄴ",
+        "rom": "gan"
+      }
+    ]
+  },
+  {
+    "id": "w-nal",
+    "ko": "날",
+    "pl": " dzień",
+    "rom": "nal",
+    "level": 1,
+    "tts": "날",
+    "syllables": [
+      {
+        "char": "날",
+        "cho": "ㄴ",
+        "jung": "ㅏ",
+        "jong": "ㄹ",
+        "rom": "nal"
+      }
+    ]
+  },
+  {
+    "id": "w-bam",
+    "ko": "밤",
+    "pl": "noc",
+    "rom": "bam",
+    "level": 1,
+    "tts": "밤",
+    "syllables": [
+      {
+        "char": "밤",
+        "cho": "ㅂ",
+        "jung": "ㅏ",
+        "jong": "ㅁ",
+        "rom": "bam"
+      }
+    ]
+  },
+  {
+    "id": "w-eomma",
+    "ko": "엄마",
+    "pl": "mama",
+    "rom": "eomma",
+    "level": 1,
+    "tts": "엄마",
+    "syllables": [
+      {
+        "char": "엄",
+        "cho": "ㅇ",
+        "jung": "ㅓ",
+        "jong": "ㅁ",
+        "rom": "eom"
+      },
+      {
+        "char": "마",
+        "cho": "ㅁ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "ma"
+      }
+    ],
+    "topic": "rodzina"
+  },
+  {
+    "id": "w-appa",
+    "ko": "아빠",
+    "pl": "tata",
+    "rom": "appa",
+    "level": 1,
+    "tts": "아빠",
+    "syllables": [
+      {
+        "char": "아",
+        "cho": "ㅇ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "a"
+      },
+      {
+        "char": "빠",
+        "cho": "ㅃ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "ppa"
+      }
+    ],
+    "topic": "rodzina"
+  },
+  {
+    "id": "w-ajumma",
+    "ko": "아줌마",
+    "pl": "pani (w sklepie)",
+    "rom": "ajumma",
+    "level": 3,
+    "tts": "아줌마",
+    "syllables": [
+      {
+        "char": "아",
+        "cho": "ㅇ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "a"
+      },
+      {
+        "char": "줌",
+        "cho": "ㅈ",
+        "jung": "ㅜ",
+        "jong": "ㅁ",
+        "rom": "jum"
+      },
+      {
+        "char": "마",
+        "cho": "ㅁ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "ma"
+      }
+    ]
+  },
+  {
+    "id": "w-halmeoni",
+    "ko": "할머니",
+    "pl": "babcia",
+    "rom": "halmeoni",
+    "level": 2,
+    "tts": "할머니",
+    "syllables": [
+      {
+        "char": "할",
+        "cho": "ㅎ",
+        "jung": "ㅏ",
+        "jong": "ㄹ",
+        "rom": "hal"
+      },
+      {
+        "char": "머",
+        "cho": "ㅁ",
+        "jung": "ㅓ",
+        "jong": null,
+        "rom": "meo"
+      },
+      {
+        "char": "니",
+        "cho": "ㄴ",
+        "jung": "ㅣ",
+        "jong": null,
+        "rom": "ni"
+      }
+    ]
+  },
+  {
+    "id": "w-harabeoji",
+    "ko": "할아버지",
+    "pl": "dziadek",
+    "rom": "harabeoji",
+    "level": 3,
+    "tts": "할아버지",
+    "syllables": [
+      {
+        "char": "할",
+        "cho": "ㅎ",
+        "jung": "ㅏ",
+        "jong": "ㄹ",
+        "rom": "hal"
+      },
+      {
+        "char": "아",
+        "cho": "ㅇ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "a"
+      },
+      {
+        "char": "버",
+        "cho": "ㅂ",
+        "jung": "ㅓ",
+        "jong": null,
+        "rom": "beo"
+      },
+      {
+        "char": "지",
+        "cho": "ㅈ",
+        "jung": "ㅣ",
+        "jong": null,
+        "rom": "ji"
+      }
+    ]
+  },
+  {
+    "id": "w-adeul",
+    "ko": "아들",
+    "pl": "syn",
+    "rom": "adeul",
+    "level": 2,
+    "tts": "아들",
+    "syllables": [
+      {
+        "char": "아",
+        "cho": "ㅇ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "a"
+      },
+      {
+        "char": "들",
+        "cho": "ㄷ",
+        "jung": "ㅡ",
+        "jong": "ㄹ",
+        "rom": "deul"
+      }
+    ],
+    "topic": "rodzina"
+  },
+  {
+    "id": "w-ttal",
+    "ko": "딸",
+    "pl": "córka",
+    "rom": "ttal",
+    "level": 1,
+    "tts": "딸",
+    "syllables": [
+      {
+        "char": "딸",
+        "cho": "ㄸ",
+        "jung": "ㅏ",
+        "jong": "ㄹ",
+        "rom": "ttal"
+      }
+    ],
+    "topic": "rodzina"
+  },
+  {
+    "id": "w-yeoja",
+    "ko": "여자",
+    "pl": "kobieta",
+    "rom": "yeoja",
+    "level": 1,
+    "tts": "여자",
+    "syllables": [
+      {
+        "char": "여",
+        "cho": "ㅇ",
+        "jung": "ㅕ",
+        "jong": null,
+        "rom": "yeo"
+      },
+      {
+        "char": "자",
+        "cho": "ㅈ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "ja"
+      }
+    ]
+  },
+  {
+    "id": "w-namja",
+    "ko": "남자",
+    "pl": "mężczyzna",
+    "rom": "namja",
+    "level": 1,
+    "tts": "남자",
+    "syllables": [
+      {
+        "char": "남",
+        "cho": "ㄴ",
+        "jung": "ㅏ",
+        "jong": "ㅁ",
+        "rom": "nam"
+      },
+      {
+        "char": "자",
+        "cho": "ㅈ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "ja"
+      }
+    ]
+  },
+  {
+    "id": "w-saram",
+    "ko": "사람",
+    "pl": "człowiek",
+    "rom": "saram",
+    "level": 1,
+    "tts": "사람",
+    "syllables": [
+      {
+        "char": "사",
+        "cho": "ㅅ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "sa"
+      },
+      {
+        "char": "람",
+        "cho": "ㄹ",
+        "jung": "ㅏ",
+        "jong": "ㅁ",
+        "rom": "ram"
+      }
+    ]
+  },
+  {
+    "id": "w-banana",
+    "ko": "바나나",
+    "pl": "banan",
+    "rom": "banana",
+    "level": 1,
+    "tts": "바나나",
+    "syllables": [
+      {
+        "char": "바",
+        "cho": "ㅂ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "ba"
+      },
+      {
+        "char": "나",
+        "cho": "ㄴ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "na"
+      },
+      {
+        "char": "나",
+        "cho": "ㄴ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "na"
+      }
+    ],
+    "topic": "jedzenie"
+  },
+  {
+    "id": "w-sagwa",
+    "ko": "사과",
+    "pl": "jabłko",
+    "rom": "sagwa",
+    "level": 1,
+    "tts": "사과",
+    "syllables": [
+      {
+        "char": "사",
+        "cho": "ㅅ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "sa"
+      },
+      {
+        "char": "과",
+        "cho": "ㄱ",
+        "jung": "ㅘ",
+        "jong": null,
+        "rom": "gwa"
+      }
+    ],
+    "topic": "jedzenie"
+  },
+  {
+    "id": "w-bap",
+    "ko": "밥",
+    "pl": "ryż / posiłek",
+    "rom": "bap",
+    "level": 1,
+    "tts": "밥",
+    "syllables": [
+      {
+        "char": "밥",
+        "cho": "ㅂ",
+        "jung": "ㅏ",
+        "jong": "ㅂ",
+        "rom": "bap"
+      }
+    ],
+    "topic": "jedzenie"
+  },
+  {
+    "id": "w-mul",
+    "ko": "물",
+    "pl": "woda",
+    "rom": "mul",
+    "level": 1,
+    "tts": "물",
+    "syllables": [
+      {
+        "char": "물",
+        "cho": "ㅁ",
+        "jung": "ㅜ",
+        "jong": "ㄹ",
+        "rom": "mul"
+      }
+    ],
+    "topic": "jedzenie"
+  },
+  {
+    "id": "w-uyu",
+    "ko": "우유",
+    "pl": "mleko",
+    "rom": "uyu",
+    "level": 1,
+    "tts": "우유",
+    "syllables": [
+      {
+        "char": "우",
+        "cho": "ㅇ",
+        "jung": "ㅜ",
+        "jong": null,
+        "rom": "u"
+      },
+      {
+        "char": "유",
+        "cho": "ㅇ",
+        "jung": "ㅠ",
+        "jong": null,
+        "rom": "yu"
+      }
+    ],
+    "topic": "jedzenie"
+  },
+  {
+    "id": "w-gogi",
+    "ko": "고기",
+    "pl": "mięso",
+    "rom": "gogi",
+    "level": 1,
+    "tts": "고기",
+    "syllables": [
+      {
+        "char": "고",
+        "cho": "ㄱ",
+        "jung": "ㅗ",
+        "jong": null,
+        "rom": "go"
+      },
+      {
+        "char": "기",
+        "cho": "ㄱ",
+        "jung": "ㅣ",
+        "jong": null,
+        "rom": "gi"
+      }
+    ],
+    "topic": "jedzenie"
+  },
+  {
+    "id": "w-gaeul",
+    "ko": "과일",
+    "pl": "owoc",
+    "rom": "gwail",
+    "level": 2,
+    "tts": "과일",
+    "syllables": [
+      {
+        "char": "과",
+        "cho": "ㄱ",
+        "jung": "ㅘ",
+        "jong": null,
+        "rom": "gwa"
+      },
+      {
+        "char": "일",
+        "cho": "ㅇ",
+        "jung": "ㅣ",
+        "jong": "ㄹ",
+        "rom": "il"
+      }
+    ],
+    "topic": "jedzenie"
+  },
+  {
+    "id": "w-kkeop",
+    "ko": "차",
+    "pl": "herbata (liściasta)",
+    "rom": "cha",
+    "level": 1,
+    "tts": "차",
+    "syllables": [
+      {
+        "char": "차",
+        "cho": "ㅊ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "cha"
+      }
+    ]
+  },
+  {
+    "id": "w-keopi",
+    "ko": "커피",
+    "pl": "kawa",
+    "rom": "keopi",
+    "level": 1,
+    "tts": "커피",
+    "syllables": [
+      {
+        "char": "커",
+        "cho": "ㅋ",
+        "jung": "ㅓ",
+        "jong": null,
+        "rom": "keo"
+      },
+      {
+        "char": "피",
+        "cho": "ㅍ",
+        "jung": "ㅣ",
+        "jong": null,
+        "rom": "pi"
+      }
+    ]
+  },
+  {
+    "id": "w-hyangsik",
+    "ko": "음식",
+    "pl": "jedzenie",
+    "rom": "eumsik",
+    "level": 2,
+    "tts": "음식",
+    "syllables": [
+      {
+        "char": "음",
+        "cho": "ㅇ",
+        "jung": "ㅡ",
+        "jong": "ㅁ",
+        "rom": "eum"
+      },
+      {
+        "char": "식",
+        "cho": "ㅅ",
+        "jung": "ㅣ",
+        "jong": "ㄱ",
+        "rom": "sik"
+      }
+    ]
+  },
+  {
+    "id": "w-goyangikot",
+    "ko": "고양이",
+    "pl": "kot",
+    "rom": "goyangi",
+    "level": 1,
+    "tts": "고양이",
+    "syllables": [
+      {
+        "char": "고",
+        "cho": "ㄱ",
+        "jung": "ㅗ",
+        "jong": null,
+        "rom": "go"
+      },
+      {
+        "char": "양",
+        "cho": "ㅇ",
+        "jung": "ㅑ",
+        "jong": "ㅇ",
+        "rom": "yang"
+      },
+      {
+        "char": "이",
+        "cho": "ㅇ",
+        "jung": "ㅣ",
+        "jong": null,
+        "rom": "i"
+      }
+    ]
+  },
+  {
+    "id": "w-gae",
+    "ko": "개",
+    "pl": "pies",
+    "rom": "gae",
+    "level": 1,
+    "tts": "개",
+    "syllables": [
+      {
+        "char": "개",
+        "cho": "ㄱ",
+        "jung": "ㅐ",
+        "jong": null,
+        "rom": "gae"
+      }
+    ]
+  },
+  {
+    "id": "w-sae",
+    "ko": "새",
+    "pl": "ptak",
+    "rom": "sae",
+    "level": 1,
+    "tts": "새",
+    "syllables": [
+      {
+        "char": "새",
+        "cho": "ㅅ",
+        "jung": "ㅐ",
+        "jong": null,
+        "rom": "sae"
+      }
+    ]
+  },
+  {
+    "id": "w-dal",
+    "ko": "말",
+    "pl": "koń",
+    "rom": "mal",
+    "level": 1,
+    "tts": "말",
+    "syllables": [
+      {
+        "char": "말",
+        "cho": "ㅁ",
+        "jung": "ㅏ",
+        "jong": "ㄹ",
+        "rom": "mal"
+      }
+    ]
+  },
+  {
+    "id": "w-saja",
+    "ko": "사자",
+    "pl": "lew",
+    "rom": "saja",
+    "level": 1,
+    "tts": "사자",
+    "syllables": [
+      {
+        "char": "사",
+        "cho": "ㅅ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "sa"
+      },
+      {
+        "char": "자",
+        "cho": "ㅈ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "ja"
+      }
+    ]
+  },
+  {
+    "id": "w-tokki",
+    "ko": "토끼",
+    "pl": "królik",
+    "rom": "tokki",
+    "level": 1,
+    "tts": "토끼",
+    "syllables": [
+      {
+        "char": "토",
+        "cho": "ㅌ",
+        "jung": "ㅗ",
+        "jong": null,
+        "rom": "to"
+      },
+      {
+        "char": "끼",
+        "cho": "ㄲ",
+        "jung": "ㅣ",
+        "jong": null,
+        "rom": "kki"
+      }
+    ]
+  },
+  {
+    "id": "w-ppalgan",
+    "ko": "빨간색",
+    "pl": "czerwony",
+    "rom": "ppalgansaek",
+    "level": 2,
+    "tts": "빨간색",
+    "syllables": [
+      {
+        "char": "빨",
+        "cho": "ㅃ",
+        "jung": "ㅏ",
+        "jong": "ㄹ",
+        "rom": "ppal"
+      },
+      {
+        "char": "간",
+        "cho": "ㄱ",
+        "jung": "ㅏ",
+        "jong": "ㄴ",
+        "rom": "gan"
+      },
+      {
+        "char": "색",
+        "cho": "ㅅ",
+        "jung": "ㅐ",
+        "jong": "ㄱ",
+        "rom": "saek"
+      }
+    ],
+    "topic": "kolory"
+  },
+  {
+    "id": "w-parang",
+    "ko": "파랑색",
+    "pl": "niebieski",
+    "rom": "parangsaek",
+    "level": 2,
+    "tts": "파랑색",
+    "syllables": [
+      {
+        "char": "파",
+        "cho": "ㅍ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "pa"
+      },
+      {
+        "char": "랑",
+        "cho": "ㄹ",
+        "jung": "ㅏ",
+        "jong": "ㅇ",
+        "rom": "rang"
+      },
+      {
+        "char": "색",
+        "cho": "ㅅ",
+        "jung": "ㅐ",
+        "jong": "ㄱ",
+        "rom": "saek"
+      }
+    ]
+  },
+  {
+    "id": "w-norang",
+    "ko": "노랑색",
+    "pl": "żółty",
+    "rom": "norangsaek",
+    "level": 2,
+    "tts": "노랑색",
+    "syllables": [
+      {
+        "char": "노",
+        "cho": "ㄴ",
+        "jung": "ㅗ",
+        "jong": null,
+        "rom": "no"
+      },
+      {
+        "char": "랑",
+        "cho": "ㄹ",
+        "jung": "ㅏ",
+        "jong": "ㅇ",
+        "rom": "rang"
+      },
+      {
+        "char": "색",
+        "cho": "ㅅ",
+        "jung": "ㅐ",
+        "jong": "ㄱ",
+        "rom": "saek"
+      }
+    ]
+  },
+  {
+    "id": "w-gora",
+    "ko": "초록색",
+    "pl": "zielony",
+    "rom": "choroksaek",
+    "level": 2,
+    "tts": "초록색",
+    "syllables": [
+      {
+        "char": "초",
+        "cho": "ㅊ",
+        "jung": "ㅗ",
+        "jong": null,
+        "rom": "cho"
+      },
+      {
+        "char": "록",
+        "cho": "ㄹ",
+        "jung": "ㅗ",
+        "jong": "ㄱ",
+        "rom": "rok"
+      },
+      {
+        "char": "색",
+        "cho": "ㅅ",
+        "jung": "ㅐ",
+        "jong": "ㄱ",
+        "rom": "saek"
+      }
+    ],
+    "topic": "kolory"
+  },
+  {
+    "id": "w-geomjeong",
+    "ko": "검정색",
+    "pl": "czarny",
+    "rom": "geomjeongsaek",
+    "level": 2,
+    "tts": "검정색",
+    "syllables": [
+      {
+        "char": "검",
+        "cho": "ㄱ",
+        "jung": "ㅓ",
+        "jong": "ㅁ",
+        "rom": "geom"
+      },
+      {
+        "char": "정",
+        "cho": "ㅈ",
+        "jung": "ㅓ",
+        "jong": "ㅇ",
+        "rom": "jeong"
+      },
+      {
+        "char": "색",
+        "cho": "ㅅ",
+        "jung": "ㅐ",
+        "jong": "ㄱ",
+        "rom": "saek"
+      }
+    ]
+  },
+  {
+    "id": "w-huin",
+    "ko": "하얀색",
+    "pl": "biały",
+    "rom": "hayansaek",
+    "level": 2,
+    "tts": "하얀색",
+    "syllables": [
+      {
+        "char": "하",
+        "cho": "ㅎ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "ha"
+      },
+      {
+        "char": "얀",
+        "cho": "ㅇ",
+        "jung": "ㅑ",
+        "jong": "ㄴ",
+        "rom": "yan"
+      },
+      {
+        "char": "색",
+        "cho": "ㅅ",
+        "jung": "ㅐ",
+        "jong": "ㄱ",
+        "rom": "saek"
+      }
+    ]
+  },
+  {
+    "id": "w-il",
+    "ko": "일",
+    "pl": "jeden (sino)",
+    "rom": "il",
+    "level": 1,
+    "tts": "일",
+    "syllables": [
+      {
+        "char": "일",
+        "cho": "ㅇ",
+        "jung": "ㅣ",
+        "jong": "ㄹ",
+        "rom": "il"
+      }
+    ]
+  },
+  {
+    "id": "w-i",
+    "ko": "이",
+    "pl": "dwa (sino)",
+    "rom": "i",
+    "level": 1,
+    "tts": "이",
+    "syllables": [
+      {
+        "char": "이",
+        "cho": "ㅇ",
+        "jung": "ㅣ",
+        "jong": null,
+        "rom": "i"
+      }
+    ]
+  },
+  {
+    "id": "w-sam",
+    "ko": "삼",
+    "pl": "trzy (sino)",
+    "rom": "sam",
+    "level": 1,
+    "tts": "삼",
+    "syllables": [
+      {
+        "char": "삼",
+        "cho": "ㅅ",
+        "jung": "ㅏ",
+        "jong": "ㅁ",
+        "rom": "sam"
+      }
+    ]
+  },
+  {
+    "id": "w-sa",
+    "ko": "사",
+    "pl": "cztery (sino)",
+    "rom": "sa",
+    "level": 1,
+    "tts": "사",
+    "syllables": [
+      {
+        "char": "사",
+        "cho": "ㅅ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "sa"
+      }
+    ]
+  },
+  {
+    "id": "w-o",
+    "ko": "오",
+    "pl": "pięć (sino)",
+    "rom": "o",
+    "level": 1,
+    "tts": "오",
+    "syllables": [
+      {
+        "char": "오",
+        "cho": "ㅇ",
+        "jung": "ㅗ",
+        "jong": null,
+        "rom": "o"
+      }
+    ]
+  },
+  {
+    "id": "w-yuk",
+    "ko": "육",
+    "pl": "sześć (sino)",
+    "rom": "yuk",
+    "level": 1,
+    "tts": "육",
+    "syllables": [
+      {
+        "char": "육",
+        "cho": "ㅇ",
+        "jung": "ㅠ",
+        "jong": "ㄱ",
+        "rom": "yuk"
+      }
+    ]
+  },
+  {
+    "id": "w-chil",
+    "ko": "칠",
+    "pl": "siedem (sino)",
+    "rom": "chil",
+    "level": 1,
+    "tts": "칠",
+    "syllables": [
+      {
+        "char": "칠",
+        "cho": "ㅊ",
+        "jung": "ㅣ",
+        "jong": "ㄹ",
+        "rom": "chil"
+      }
+    ]
+  },
+  {
+    "id": "w-pal",
+    "ko": "팔",
+    "pl": "osiem (sino)",
+    "rom": "pal",
+    "level": 1,
+    "tts": "팔",
+    "syllables": [
+      {
+        "char": "팔",
+        "cho": "ㅍ",
+        "jung": "ㅏ",
+        "jong": "ㄹ",
+        "rom": "pal"
+      }
+    ]
+  },
+  {
+    "id": "w-gu",
+    "ko": "구",
+    "pl": "dziewięć (sino)",
+    "rom": "gu",
+    "level": 1,
+    "tts": "구",
+    "syllables": [
+      {
+        "char": "구",
+        "cho": "ㄱ",
+        "jung": "ㅜ",
+        "jong": null,
+        "rom": "gu"
+      }
+    ]
+  },
+  {
+    "id": "w-sip",
+    "ko": "십",
+    "pl": "dziesięć (sino)",
+    "rom": "sip",
+    "level": 1,
+    "tts": "십",
+    "syllables": [
+      {
+        "char": "십",
+        "cho": "ㅅ",
+        "jung": "ㅣ",
+        "jong": "ㅂ",
+        "rom": "sip"
+      }
+    ]
+  },
+  {
+    "id": "w-hana",
+    "ko": "하나",
+    "pl": "jeden (kor.)",
+    "rom": "hana",
+    "level": 1,
+    "tts": "하나",
+    "syllables": [
+      {
+        "char": "하",
+        "cho": "ㅎ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "ha"
+      },
+      {
+        "char": "나",
+        "cho": "ㄴ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "na"
+      }
+    ],
+    "topic": "liczby"
+  },
+  {
+    "id": "w-dul",
+    "ko": "둘",
+    "pl": "dwa (kor.)",
+    "rom": "dul",
+    "level": 1,
+    "tts": "둘",
+    "syllables": [
+      {
+        "char": "둘",
+        "cho": "ㄷ",
+        "jung": "ㅜ",
+        "jong": "ㄹ",
+        "rom": "dul"
+      }
+    ],
+    "topic": "liczby"
+  },
+  {
+    "id": "w-set",
+    "ko": "셋",
+    "pl": "trzy (kor.)",
+    "rom": "set",
+    "level": 1,
+    "tts": "셋",
+    "syllables": [
+      {
+        "char": "셋",
+        "cho": "ㅅ",
+        "jung": "ㅔ",
+        "jong": "ㅅ",
+        "rom": "set"
+      }
+    ],
+    "topic": "liczby"
+  },
+  {
+    "id": "w-net",
+    "ko": "넷",
+    "pl": "cztery (kor.)",
+    "rom": "net",
+    "level": 1,
+    "tts": "넷",
+    "syllables": [
+      {
+        "char": "넷",
+        "cho": "ㄴ",
+        "jung": "ㅔ",
+        "jong": "ㅅ",
+        "rom": "net"
+      }
+    ],
+    "topic": "liczby"
+  },
+  {
+    "id": "w-daseot",
+    "ko": "다섯",
+    "pl": "pięć (kor.)",
+    "rom": "daseot",
+    "level": 2,
+    "tts": "다섯",
+    "syllables": [
+      {
+        "char": "다",
+        "cho": "ㄷ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "da"
+      },
+      {
+        "char": "섯",
+        "cho": "ㅅ",
+        "jung": "ㅓ",
+        "jong": "ㅅ",
+        "rom": "seot"
+      }
+    ],
+    "topic": "liczby"
+  },
+  {
+    "id": "w-gada",
+    "ko": "가다",
+    "pl": "iść",
+    "rom": "gada",
+    "level": 1,
+    "tts": "가다",
+    "syllables": [
+      {
+        "char": "가",
+        "cho": "ㄱ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "ga"
+      },
+      {
+        "char": "다",
+        "cho": "ㄷ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "da"
+      }
+    ]
+  },
+  {
+    "id": "w-oda",
+    "ko": "오다",
+    "pl": "przychodzić",
+    "rom": "oda",
+    "level": 1,
+    "tts": "오다",
+    "syllables": [
+      {
+        "char": "오",
+        "cho": "ㅇ",
+        "jung": "ㅗ",
+        "jong": null,
+        "rom": "o"
+      },
+      {
+        "char": "다",
+        "cho": "ㄷ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "da"
+      }
+    ]
+  },
+  {
+    "id": "w-boda",
+    "ko": "보다",
+    "pl": "widzieć",
+    "rom": "boda",
+    "level": 1,
+    "tts": "보다",
+    "syllables": [
+      {
+        "char": "보",
+        "cho": "ㅂ",
+        "jung": "ㅗ",
+        "jong": null,
+        "rom": "bo"
+      },
+      {
+        "char": "다",
+        "cho": "ㄷ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "da"
+      }
+    ]
+  },
+  {
+    "id": "w-meokda",
+    "ko": "먹다",
+    "pl": "jeść",
+    "rom": "meokda",
+    "level": 1,
+    "tts": "먹다",
+    "syllables": [
+      {
+        "char": "먹",
+        "cho": "ㅁ",
+        "jung": "ㅓ",
+        "jong": "ㄱ",
+        "rom": "meok"
+      },
+      {
+        "char": "다",
+        "cho": "ㄷ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "da"
+      }
+    ]
+  },
+  {
+    "id": "w-majda",
+    "ko": "마시다",
+    "pl": "pić",
+    "rom": "masida",
+    "level": 1,
+    "tts": "마시다",
+    "syllables": [
+      {
+        "char": "마",
+        "cho": "ㅁ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "ma"
+      },
+      {
+        "char": "시",
+        "cho": "ㅅ",
+        "jung": "ㅣ",
+        "jong": null,
+        "rom": "si"
+      },
+      {
+        "char": "다",
+        "cho": "ㄷ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "da"
+      }
+    ]
+  },
+  {
+    "id": "w-jajda",
+    "ko": "자다",
+    "pl": "spać",
+    "rom": "jada",
+    "level": 1,
+    "tts": "자다",
+    "syllables": [
+      {
+        "char": "자",
+        "cho": "ㅈ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "ja"
+      },
+      {
+        "char": "다",
+        "cho": "ㄷ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "da"
+      }
+    ]
+  },
+  {
+    "id": "w-hada",
+    "ko": "하다",
+    "pl": "robić",
+    "rom": "hada",
+    "level": 1,
+    "tts": "하다",
+    "syllables": [
+      {
+        "char": "하",
+        "cho": "ㅎ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "ha"
+      },
+      {
+        "char": "다",
+        "cho": "ㄷ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "da"
+      }
+    ]
+  },
+  {
+    "id": "w-issda",
+    "ko": "있다",
+    "pl": "być / istnieć",
+    "rom": "itda",
+    "level": 1,
+    "tts": "있다",
+    "syllables": [
+      {
+        "char": "있",
+        "cho": "ㅇ",
+        "jung": "ㅣ",
+        "jong": "ㅆ",
+        "rom": "it"
+      },
+      {
+        "char": "다",
+        "cho": "ㄷ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "da"
+      }
+    ]
+  },
+  {
+    "id": "w-eopda",
+    "ko": "없다",
+    "pl": "nie mieć",
+    "rom": "eopda",
+    "level": 1,
+    "tts": "없다",
+    "syllables": [
+      {
+        "char": "없",
+        "cho": "ㅇ",
+        "jung": "ㅓ",
+        "jong": "ㅄ",
+        "rom": "eop"
+      },
+      {
+        "char": "다",
+        "cho": "ㄷ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "da"
+      }
+    ]
+  },
+  {
+    "id": "w-joahada",
+    "ko": "좋아하다",
+    "pl": "lubić",
+    "rom": "joahada",
+    "level": 2,
+    "tts": "좋아하다",
+    "syllables": [
+      {
+        "char": "좋",
+        "cho": "ㅈ",
+        "jung": "ㅗ",
+        "jong": "ㅎ",
+        "rom": "jo"
+      },
+      {
+        "char": "아",
+        "cho": "ㅇ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "a"
+      },
+      {
+        "char": "하",
+        "cho": "ㅎ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "ha"
+      },
+      {
+        "char": "다",
+        "cho": "ㄷ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "da"
+      }
+    ]
+  },
+  {
+    "id": "w-keuda",
+    "ko": "크다",
+    "pl": "duży",
+    "rom": "keuda",
+    "level": 1,
+    "tts": "크다",
+    "syllables": [
+      {
+        "char": "크",
+        "cho": "ㅋ",
+        "jung": "ㅡ",
+        "jong": null,
+        "rom": "keu"
+      },
+      {
+        "char": "다",
+        "cho": "ㄷ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "da"
+      }
+    ]
+  },
+  {
+    "id": "w-jakda",
+    "ko": "작다",
+    "pl": "mały",
+    "rom": "jakda",
+    "level": 1,
+    "tts": "작다",
+    "syllables": [
+      {
+        "char": "작",
+        "cho": "ㅈ",
+        "jung": "ㅏ",
+        "jong": "ㄱ",
+        "rom": "jak"
+      },
+      {
+        "char": "다",
+        "cho": "ㄷ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "da"
+      }
+    ]
+  },
+  {
+    "id": "w-choda",
+    "ko": "춥다",
+    "pl": "zimno",
+    "rom": "chupda",
+    "level": 1,
+    "tts": "춥다",
+    "syllables": [
+      {
+        "char": "춥",
+        "cho": "ㅊ",
+        "jung": "ㅜ",
+        "jong": "ㅂ",
+        "rom": "chup"
+      },
+      {
+        "char": "다",
+        "cho": "ㄷ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "da"
+      }
+    ]
+  },
+  {
+    "id": "w-deopda",
+    "ko": "덥다",
+    "pl": "gorąco",
+    "rom": "deopda",
+    "level": 1,
+    "tts": "덥다",
+    "syllables": [
+      {
+        "char": "덥",
+        "cho": "ㄷ",
+        "jung": "ㅓ",
+        "jong": "ㅂ",
+        "rom": "deop"
+      },
+      {
+        "char": "다",
+        "cho": "ㄷ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "da"
+      }
+    ]
+  },
+  {
+    "id": "w-yepda",
+    "ko": "예쁘다",
+    "pl": "piękny",
+    "rom": "yeppeuda",
+    "level": 2,
+    "tts": "예쁘다",
+    "syllables": [
+      {
+        "char": "예",
+        "cho": "ㅇ",
+        "jung": "ㅖ",
+        "jong": null,
+        "rom": "ye"
+      },
+      {
+        "char": "쁘",
+        "cho": "ㅃ",
+        "jung": "ㅡ",
+        "jong": null,
+        "rom": "ppeu"
+      },
+      {
+        "char": "다",
+        "cho": "ㄷ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "da"
+      }
+    ]
+  },
+  {
+    "id": "w-johda",
+    "ko": "좋다",
+    "pl": "dobry",
+    "rom": "jota",
+    "level": 1,
+    "tts": "좋다",
+    "syllables": [
+      {
+        "char": "좋",
+        "cho": "ㅈ",
+        "jung": "ㅗ",
+        "jong": "ㅎ",
+        "rom": "jo"
+      },
+      {
+        "char": "다",
+        "cho": "ㄷ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "da"
+      }
+    ]
+  },
+  {
+    "id": "w-ani",
+    "ko": "아니",
+    "pl": "nie (anida)",
+    "rom": "ani",
+    "level": 1,
+    "tts": "아니",
+    "syllables": [
+      {
+        "char": "아",
+        "cho": "ㅇ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "a"
+      },
+      {
+        "char": "니",
+        "cho": "ㄴ",
+        "jung": "ㅣ",
+        "jong": null,
+        "rom": "ni"
+      }
+    ]
+  },
+  {
+    "id": "w-annyeong",
+    "ko": "안녕",
+    "pl": "cześć",
+    "rom": "annyeong",
+    "level": 1,
+    "tts": "안녕",
+    "syllables": [
+      {
+        "char": "안",
+        "cho": "ㅇ",
+        "jung": "ㅏ",
+        "jong": "ㄴ",
+        "rom": "an"
+      },
+      {
+        "char": "녕",
+        "cho": "ㄴ",
+        "jung": "ㅕ",
+        "jong": "ㅇ",
+        "rom": "nyeong"
+      }
+    ]
+  },
+  {
+    "id": "w-gamsahamnida",
+    "ko": "감사합니다",
+    "pl": "dziękuję",
+    "rom": "gamsahamnida",
+    "level": 2,
+    "tts": "감사합니다",
+    "syllables": [
+      {
+        "char": "감",
+        "cho": "ㄱ",
+        "jung": "ㅏ",
+        "jong": "ㅁ",
+        "rom": "gam"
+      },
+      {
+        "char": "사",
+        "cho": "ㅅ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "sa"
+      },
+      {
+        "char": "합",
+        "cho": "ㅎ",
+        "jung": "ㅏ",
+        "jong": "ㅂ",
+        "rom": "hap"
+      },
+      {
+        "char": "니",
+        "cho": "ㄴ",
+        "jung": "ㅣ",
+        "jong": null,
+        "rom": "ni"
+      },
+      {
+        "char": "다",
+        "cho": "ㄷ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "da"
+      }
+    ]
+  },
+  {
+    "id": "w-mianhamnida",
+    "ko": "미안합니다",
+    "pl": "przepraszam",
+    "rom": "mianhamnida",
+    "level": 2,
+    "tts": "미안합니다",
+    "syllables": [
+      {
+        "char": "미",
+        "cho": "ㅁ",
+        "jung": "ㅣ",
+        "jong": null,
+        "rom": "mi"
+      },
+      {
+        "char": "안",
+        "cho": "ㅇ",
+        "jung": "ㅏ",
+        "jong": "ㄴ",
+        "rom": "an"
+      },
+      {
+        "char": "합",
+        "cho": "ㅎ",
+        "jung": "ㅏ",
+        "jong": "ㅂ",
+        "rom": "hap"
+      },
+      {
+        "char": "니",
+        "cho": "ㄴ",
+        "jung": "ㅣ",
+        "jong": null,
+        "rom": "ni"
+      },
+      {
+        "char": "다",
+        "cho": "ㄷ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "da"
+      }
+    ]
+  },
+  {
+    "id": "w-ye",
+    "ko": "예",
+    "pl": "tak / tak jest",
+    "rom": "ye",
+    "level": 1,
+    "tts": "예",
+    "syllables": [
+      {
+        "char": "예",
+        "cho": "ㅇ",
+        "jung": "ㅖ",
+        "jong": null,
+        "rom": "ye"
+      }
+    ]
+  },
+  {
+    "id": "w-aniyo",
+    "ko": "아니요",
+    "pl": "nie",
+    "rom": "aniyo",
+    "level": 1,
+    "tts": "아니요",
+    "syllables": [
+      {
+        "char": "아",
+        "cho": "ㅇ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "a"
+      },
+      {
+        "char": "니",
+        "cho": "ㄴ",
+        "jung": "ㅣ",
+        "jong": null,
+        "rom": "ni"
+      },
+      {
+        "char": "요",
+        "cho": "ㅇ",
+        "jung": "ㅛ",
+        "jong": null,
+        "rom": "yo"
+      }
+    ]
+  },
+  {
+    "id": "w-cha",
+    "ko": "차",
+    "pl": "samochód",
+    "rom": "cha",
+    "level": 1,
+    "tts": "차",
+    "syllables": [
+      {
+        "char": "차",
+        "cho": "ㅊ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "cha"
+      }
+    ]
+  },
+  {
+    "id": "w-gonmun",
+    "ko": "편지",
+    "pl": "dokument / list",
+    "rom": "pyeonji",
+    "level": 2,
+    "tts": "편지",
+    "syllables": [
+      {
+        "char": "편",
+        "cho": "ㅍ",
+        "jung": "ㅕ",
+        "jong": "ㄴ",
+        "rom": "pyeon"
+      },
+      {
+        "char": "지",
+        "cho": "ㅈ",
+        "jung": "ㅣ",
+        "jong": null,
+        "rom": "ji"
+      }
+    ]
+  },
+  {
+    "id": "w-chaek",
+    "ko": "책",
+    "pl": "książka",
+    "rom": "chaek",
+    "level": 1,
+    "tts": "책",
+    "syllables": [
+      {
+        "char": "책",
+        "cho": "ㅊ",
+        "jung": "ㅐ",
+        "jong": "ㄱ",
+        "rom": "chaek"
+      }
+    ]
+  },
+  {
+    "id": "w-uija",
+    "ko": "의자",
+    "pl": "krzesło",
+    "rom": "uija",
+    "level": 1,
+    "tts": "의자",
+    "syllables": [
+      {
+        "char": "의",
+        "cho": "ㅇ",
+        "jung": "ㅢ",
+        "jong": null,
+        "rom": "ui"
+      },
+      {
+        "char": "자",
+        "cho": "ㅈ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "ja"
+      }
+    ]
+  },
+  {
+    "id": "w-sang",
+    "ko": "상",
+    "pl": "stół",
+    "rom": "sang",
+    "level": 1,
+    "tts": "상",
+    "syllables": [
+      {
+        "char": "상",
+        "cho": "ㅅ",
+        "jung": "ㅏ",
+        "jong": "ㅇ",
+        "rom": "sang"
+      }
+    ]
+  },
+  {
+    "id": "w-mun",
+    "ko": "문",
+    "pl": "drzwi",
+    "rom": "mun",
+    "level": 1,
+    "tts": "문",
+    "syllables": [
+      {
+        "char": "문",
+        "cho": "ㅁ",
+        "jung": "ㅜ",
+        "jong": "ㄴ",
+        "rom": "mun"
+      }
+    ]
+  },
+  {
+    "id": "w-jib",
+    "ko": "신발",
+    "pl": "but / buty",
+    "rom": "sinbal",
+    "level": 1,
+    "tts": "신발",
+    "syllables": [
+      {
+        "char": "신",
+        "cho": "ㅅ",
+        "jung": "ㅣ",
+        "jong": "ㄴ",
+        "rom": "sin"
+      },
+      {
+        "char": "발",
+        "cho": "ㅂ",
+        "jung": "ㅏ",
+        "jong": "ㄹ",
+        "rom": "bal"
+      }
+    ]
+  },
+  {
+    "id": "w-ot",
+    "ko": "옷",
+    "pl": "ubranie",
+    "rom": "ot",
+    "level": 1,
+    "tts": "옷",
+    "syllables": [
+      {
+        "char": "옷",
+        "cho": "ㅇ",
+        "jung": "ㅗ",
+        "jong": "ㅅ",
+        "rom": "ot"
+      }
+    ]
+  },
+  {
+    "id": "w-ji",
+    "ko": "지구",
+    "pl": "ziemia / grunt",
+    "rom": "jigu",
+    "level": 2,
+    "tts": "지구",
+    "syllables": [
+      {
+        "char": "지",
+        "cho": "ㅈ",
+        "jung": "ㅣ",
+        "jong": null,
+        "rom": "ji"
+      },
+      {
+        "char": "구",
+        "cho": "ㄱ",
+        "jung": "ㅜ",
+        "jong": null,
+        "rom": "gu"
+      }
+    ]
+  },
+  {
+    "id": "w-haenaru",
+    "ko": "해",
+    "pl": "słońce",
+    "rom": "hae",
+    "level": 1,
+    "tts": "해",
+    "syllables": [
+      {
+        "char": "해",
+        "cho": "ㅎ",
+        "jung": "ㅐ",
+        "jong": null,
+        "rom": "hae"
+      }
+    ]
+  },
+  {
+    "id": "w-byeol",
+    "ko": "별",
+    "pl": "gwiazda",
+    "rom": "byeol",
+    "level": 1,
+    "tts": "별",
+    "syllables": [
+      {
+        "char": "별",
+        "cho": "ㅂ",
+        "jung": "ㅕ",
+        "jong": "ㄹ",
+        "rom": "byeol"
+      }
+    ]
+  },
+  {
+    "id": "w-baram",
+    "ko": "바람",
+    "pl": "wiatr",
+    "rom": "baram",
+    "level": 1,
+    "tts": "바람",
+    "syllables": [
+      {
+        "char": "바",
+        "cho": "ㅂ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "ba"
+      },
+      {
+        "char": "람",
+        "cho": "ㄹ",
+        "jung": "ㅏ",
+        "jong": "ㅁ",
+        "rom": "ram"
+      }
+    ]
+  },
+  {
+    "id": "w-bi",
+    "ko": "비",
+    "pl": "deszcz",
+    "rom": "bi",
+    "level": 1,
+    "tts": "비",
+    "syllables": [
+      {
+        "char": "비",
+        "cho": "ㅂ",
+        "jung": "ㅣ",
+        "jong": null,
+        "rom": "bi"
+      }
+    ]
+  },
+  {
+    "id": "w-nun",
+    "ko": "눈",
+    "pl": "śnieg / oko",
+    "rom": "nun",
+    "level": 1,
+    "tts": "눈",
+    "syllables": [
+      {
+        "char": "눈",
+        "cho": "ㄴ",
+        "jung": "ㅜ",
+        "jong": "ㄴ",
+        "rom": "nun"
+      }
+    ]
+  },
+  {
+    "id": "w-gureul",
+    "ko": "구름",
+    "pl": "chmura",
+    "rom": "gureum",
+    "level": 1,
+    "tts": "구름",
+    "syllables": [
+      {
+        "char": "구",
+        "cho": "ㄱ",
+        "jung": "ㅜ",
+        "jong": null,
+        "rom": "gu"
+      },
+      {
+        "char": "름",
+        "cho": "ㄹ",
+        "jung": "ㅡ",
+        "jong": "ㅁ",
+        "rom": "reum"
+      }
+    ]
+  },
+  {
+    "id": "w-sarang",
+    "ko": "사랑",
+    "pl": "miłość",
+    "rom": "sarang",
+    "level": 1,
+    "tts": "사랑",
+    "syllables": [
+      {
+        "char": "사",
+        "cho": "ㅅ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "sa"
+      },
+      {
+        "char": "랑",
+        "cho": "ㄹ",
+        "jung": "ㅏ",
+        "jong": "ㅇ",
+        "rom": "rang"
+      }
+    ]
+  },
+  {
+    "id": "w-chingu",
+    "ko": "친구",
+    "pl": "przyjaciel",
+    "rom": "chingu",
+    "level": 1,
+    "tts": "친구",
+    "syllables": [
+      {
+        "char": "친",
+        "cho": "ㅊ",
+        "jung": "ㅣ",
+        "jong": "ㄴ",
+        "rom": "chin"
+      },
+      {
+        "char": "구",
+        "cho": "ㄱ",
+        "jung": "ㅜ",
+        "jong": null,
+        "rom": "gu"
+      }
+    ]
+  },
+  {
+    "id": "w-gibun",
+    "ko": "기분",
+    "pl": "nastrój / humor",
+    "rom": "gibun",
+    "level": 1,
+    "tts": "기분",
+    "syllables": [
+      {
+        "char": "기",
+        "cho": "ㄱ",
+        "jung": "ㅣ",
+        "jong": null,
+        "rom": "gi"
+      },
+      {
+        "char": "분",
+        "cho": "ㅂ",
+        "jung": "ㅜ",
+        "jong": "ㄴ",
+        "rom": "bun"
+      }
+    ]
+  },
+  {
+    "id": "w-aseo",
+    "ko": "에서",
+    "pl": "od / z (miejsca)",
+    "rom": "eseo",
+    "level": 1,
+    "tts": "에서",
+    "syllables": [
+      {
+        "char": "에",
+        "cho": "ㅇ",
+        "jung": "ㅔ",
+        "jong": null,
+        "rom": "e"
+      },
+      {
+        "char": "서",
+        "cho": "ㅅ",
+        "jung": "ㅓ",
+        "jong": null,
+        "rom": "seo"
+      }
+    ]
+  },
+  {
+    "id": "w-ande",
+    "ko": "안돼",
+    "pl": "nie wolno / nie działa",
+    "rom": "andwae",
+    "level": 1,
+    "tts": "안돼",
+    "syllables": [
+      {
+        "char": "안",
+        "cho": "ㅇ",
+        "jung": "ㅏ",
+        "jong": "ㄴ",
+        "rom": "an"
+      },
+      {
+        "char": "돼",
+        "cho": "ㄷ",
+        "jung": "ㅙ",
+        "jong": null,
+        "rom": "dwae"
+      }
+    ]
+  },
+  {
+    "id": "w-joeun",
+    "ko": "좋은",
+    "pl": "dobry (określenie)",
+    "rom": "joeun",
+    "level": 1,
+    "tts": "좋은",
+    "syllables": [
+      {
+        "char": "좋",
+        "cho": "ㅈ",
+        "jung": "ㅗ",
+        "jong": "ㅎ",
+        "rom": "jo"
+      },
+      {
+        "char": "은",
+        "cho": "ㅇ",
+        "jung": "ㅡ",
+        "jong": "ㄴ",
+        "rom": "eun"
+      }
+    ]
+  },
+  {
+    "id": "w-gonghang",
+    "ko": "공항",
+    "pl": "lotnisko",
+    "rom": "gonghang",
+    "level": 2,
+    "tts": "공항",
+    "syllables": [
+      {
+        "char": "공",
+        "cho": "ㄱ",
+        "jung": "ㅗ",
+        "jong": "ㅇ",
+        "rom": "gong"
+      },
+      {
+        "char": "항",
+        "cho": "ㅎ",
+        "jung": "ㅏ",
+        "jong": "ㅇ",
+        "rom": "hang"
+      }
+    ]
+  },
+  {
+    "id": "w-yeok",
+    "ko": "역",
+    "pl": "stacja",
+    "rom": "yeok",
+    "level": 1,
+    "tts": "역",
+    "syllables": [
+      {
+        "char": "역",
+        "cho": "ㅇ",
+        "jung": "ㅕ",
+        "jong": "ㄱ",
+        "rom": "yeok"
+      }
+    ]
+  },
+  {
+    "id": "w-hotel",
+    "ko": "호텔",
+    "pl": "hotel",
+    "rom": "hotel",
+    "level": 1,
+    "tts": "호텔",
+    "syllables": [
+      {
+        "char": "호",
+        "cho": "ㅎ",
+        "jung": "ㅗ",
+        "jong": null,
+        "rom": "ho"
+      },
+      {
+        "char": "텔",
+        "cho": "ㅌ",
+        "jung": "ㅔ",
+        "jong": "ㄹ",
+        "rom": "tel"
+      }
+    ]
+  },
+  {
+    "id": "w-gage",
+    "ko": "가게",
+    "pl": "sklep",
+    "rom": "gage",
+    "level": 1,
+    "tts": "가게",
+    "syllables": [
+      {
+        "char": "가",
+        "cho": "ㄱ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "ga"
+      },
+      {
+        "char": "게",
+        "cho": "ㄱ",
+        "jung": "ㅔ",
+        "jong": null,
+        "rom": "ge"
+      }
+    ]
+  },
+  {
+    "id": "w-sijang",
+    "ko": "시장",
+    "pl": "targ",
+    "rom": "sijang",
+    "level": 1,
+    "tts": "시장",
+    "syllables": [
+      {
+        "char": "시",
+        "cho": "ㅅ",
+        "jung": "ㅣ",
+        "jong": null,
+        "rom": "si"
+      },
+      {
+        "char": "장",
+        "cho": "ㅈ",
+        "jung": "ㅏ",
+        "jong": "ㅇ",
+        "rom": "jang"
+      }
+    ]
+  },
+  {
+    "id": "w-oneul",
+    "ko": "오늘",
+    "pl": "dziś",
+    "rom": "oneul",
+    "level": 1,
+    "tts": "오늘",
+    "syllables": [
+      {
+        "char": "오",
+        "cho": "ㅇ",
+        "jung": "ㅗ",
+        "jong": null,
+        "rom": "o"
+      },
+      {
+        "char": "늘",
+        "cho": "ㄴ",
+        "jung": "ㅡ",
+        "jong": "ㄹ",
+        "rom": "neul"
+      }
+    ]
+  },
+  {
+    "id": "w-naeil",
+    "ko": "내일",
+    "pl": "jutro",
+    "rom": "naeil",
+    "level": 1,
+    "tts": "내일",
+    "syllables": [
+      {
+        "char": "내",
+        "cho": "ㄴ",
+        "jung": "ㅐ",
+        "jong": null,
+        "rom": "nae"
+      },
+      {
+        "char": "일",
+        "cho": "ㅇ",
+        "jung": "ㅣ",
+        "jong": "ㄹ",
+        "rom": "il"
+      }
+    ]
+  },
+  {
+    "id": "w-eoje",
+    "ko": "어제",
+    "pl": "wczoraj",
+    "rom": "eoje",
+    "level": 1,
+    "tts": "어제",
+    "syllables": [
+      {
+        "char": "어",
+        "cho": "ㅇ",
+        "jung": "ㅓ",
+        "jong": null,
+        "rom": "eo"
+      },
+      {
+        "char": "제",
+        "cho": "ㅈ",
+        "jung": "ㅔ",
+        "jong": null,
+        "rom": "je"
+      }
+    ]
+  },
+  {
+    "id": "w-jigeum",
+    "ko": "지금",
+    "pl": "teraz",
+    "rom": "jigeum",
+    "level": 1,
+    "tts": "지금",
+    "syllables": [
+      {
+        "char": "지",
+        "cho": "ㅈ",
+        "jung": "ㅣ",
+        "jong": null,
+        "rom": "ji"
+      },
+      {
+        "char": "금",
+        "cho": "ㄱ",
+        "jung": "ㅡ",
+        "jong": "ㅁ",
+        "rom": "geum"
+      }
+    ]
+  },
+  {
+    "id": "w-ju",
+    "ko": "주",
+    "pl": "tydzień",
+    "rom": "ju",
+    "level": 1,
+    "tts": "주",
+    "syllables": [
+      {
+        "char": "주",
+        "cho": "ㅈ",
+        "jung": "ㅜ",
+        "jong": null,
+        "rom": "ju"
+      }
+    ]
+  },
+  {
+    "id": "w-wol",
+    "ko": "월",
+    "pl": "miesiąc",
+    "rom": "wol",
+    "level": 1,
+    "tts": "월",
+    "syllables": [
+      {
+        "char": "월",
+        "cho": "ㅇ",
+        "jung": "ㅝ",
+        "jong": "ㄹ",
+        "rom": "wol"
+      }
+    ]
+  },
+  {
+    "id": "w-nyeon",
+    "ko": "년",
+    "pl": "rok",
+    "rom": "nyeon",
+    "level": 1,
+    "tts": "년",
+    "syllables": [
+      {
+        "char": "년",
+        "cho": "ㄴ",
+        "jung": "ㅕ",
+        "jong": "ㄴ",
+        "rom": "nyeon"
+      }
+    ]
+  },
+  {
+    "id": "w-sigan2",
+    "ko": "시",
+    "pl": "godzina",
+    "rom": "si",
+    "level": 1,
+    "tts": "시",
+    "syllables": [
+      {
+        "char": "시",
+        "cho": "ㅅ",
+        "jung": "ㅣ",
+        "jong": null,
+        "rom": "si"
+      }
+    ]
+  },
+  {
+    "id": "w-eun",
+    "ko": "은",
+    "pl": "partykuła tematu",
+    "rom": "eun",
+    "level": 1,
+    "tts": "은",
+    "syllables": [
+      {
+        "char": "은",
+        "cho": "ㅇ",
+        "jung": "ㅡ",
+        "jong": "ㄴ",
+        "rom": "eun"
+      }
+    ]
+  },
+  {
+    "id": "w-neun",
+    "ko": "는",
+    "pl": "partykuła tematu",
+    "rom": "neun",
+    "level": 1,
+    "tts": "는",
+    "syllables": [
+      {
+        "char": "는",
+        "cho": "ㄴ",
+        "jung": "ㅡ",
+        "jong": "ㄴ",
+        "rom": "neun"
+      }
+    ]
+  },
+  {
+    "id": "w-i-ga",
+    "ko": "이가",
+    "pl": "partykuła podmiotu",
+    "rom": "iga",
+    "level": 1,
+    "tts": "이가",
+    "syllables": [
+      {
+        "char": "이",
+        "cho": "ㅇ",
+        "jung": "ㅣ",
+        "jong": null,
+        "rom": "i"
+      },
+      {
+        "char": "가",
+        "cho": "ㄱ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "ga"
+      }
+    ]
+  },
+  {
+    "id": "w-eul",
+    "ko": "을",
+    "pl": "partykuła dopełnienia",
+    "rom": "eul",
+    "level": 1,
+    "tts": "을",
+    "syllables": [
+      {
+        "char": "을",
+        "cho": "ㅇ",
+        "jung": "ㅡ",
+        "jong": "ㄹ",
+        "rom": "eul"
+      }
+    ]
+  },
+  {
+    "id": "w-reul",
+    "ko": "를",
+    "pl": "partykuła dopełnienia",
+    "rom": "reul",
+    "level": 1,
+    "tts": "를",
+    "syllables": [
+      {
+        "char": "를",
+        "cho": "ㄹ",
+        "jung": "ㅡ",
+        "jong": "ㄹ",
+        "rom": "reul"
+      }
+    ]
+  },
+  {
+    "id": "w-ida",
+    "ko": "이다",
+    "pl": "być (jest)",
+    "rom": "ida",
+    "level": 1,
+    "tts": "이다",
+    "syllables": [
+      {
+        "char": "이",
+        "cho": "ㅇ",
+        "jung": "ㅣ",
+        "jong": null,
+        "rom": "i"
+      },
+      {
+        "char": "다",
+        "cho": "ㄷ",
+        "jung": "ㅏ",
+        "jong": null,
+        "rom": "da"
+      }
+    ]
+  },
+  {
+    "id": "w-kolo-ed8c8ceb",
+    "ko": "파란색",
+    "pl": "niebieski (kolor)",
+    "rom": "paransaek",
+    "level": 1,
+    "tts": "파란색",
+    "topic": "kolory",
+    "syllables": [
+      {
+        "char": "파",
+        "cho": "ㅍ",
+        "jung": "ㅏ",
+        "jong": "",
+        "rom": "pa"
+      },
+      {
+        "char": "란",
+        "cho": "ㄹ",
+        "jung": "ㅏ",
+        "jong": "ㄴ",
+        "rom": "ran"
+      },
+      {
+        "char": "색",
+        "cho": "ㅅ",
+        "jung": "ㅐ",
+        "jong": "ㄱ",
+        "rom": "saek"
+      }
+    ]
+  },
+  {
+    "id": "w-kolo-eb85b8eb",
+    "ko": "노란색",
+    "pl": "żółty (kolor)",
+    "rom": "noransaek",
+    "level": 1,
+    "tts": "노란색",
+    "topic": "kolory",
+    "syllables": [
+      {
+        "char": "노",
+        "cho": "ㄴ",
+        "jung": "ㅗ",
+        "jong": "",
+        "rom": "no"
+      },
+      {
+        "char": "란",
+        "cho": "ㄹ",
+        "jung": "ㅏ",
+        "jong": "ㄴ",
+        "rom": "ran"
+      },
+      {
+        "char": "색",
+        "cho": "ㅅ",
+        "jung": "ㅐ",
+        "jong": "ㄱ",
+        "rom": "saek"
+      }
+    ]
+  },
+  {
+    "id": "w-kolo-eab280ec",
+    "ko": "검은색",
+    "pl": "czarny (kolor)",
+    "rom": "geomeunsaek",
+    "level": 1,
+    "tts": "검은색",
+    "topic": "kolory",
+    "syllables": [
+      {
+        "char": "검",
+        "cho": "ㄱ",
+        "jung": "ㅓ",
+        "jong": "ㅁ",
+        "rom": "geom"
+      },
+      {
+        "char": "은",
+        "cho": "ㅇ",
+        "jung": "ㅡ",
+        "jong": "ㄴ",
+        "rom": "eun"
+      },
+      {
+        "char": "색",
+        "cho": "ㅅ",
+        "jung": "ㅐ",
+        "jong": "ㄱ",
+        "rom": "saek"
+      }
+    ]
+  },
+  {
+    "id": "w-kolo-ed9db0ec",
+    "ko": "흰색",
+    "pl": "biały (kolor)",
+    "rom": "huinsaek",
+    "level": 1,
+    "tts": "흰색",
+    "topic": "kolory",
+    "syllables": [
+      {
+        "char": "흰",
+        "cho": "ㅎ",
+        "jung": "ㅢ",
+        "jong": "ㄴ",
+        "rom": "huin"
+      },
+      {
+        "char": "색",
+        "cho": "ㅅ",
+        "jung": "ㅐ",
+        "jong": "ㄱ",
+        "rom": "saek"
+      }
+    ]
+  },
+  {
+    "id": "w-kolo-eab088ec",
+    "ko": "갈색",
+    "pl": "brązowy (kolor)",
+    "rom": "galsaek",
+    "level": 1,
+    "tts": "갈색",
+    "topic": "kolory",
+    "syllables": [
+      {
+        "char": "갈",
+        "cho": "ㄱ",
+        "jung": "ㅏ",
+        "jong": "ㄹ",
+        "rom": "gal"
+      },
+      {
+        "char": "색",
+        "cho": "ㅅ",
+        "jung": "ㅐ",
+        "jong": "ㄱ",
+        "rom": "saek"
+      }
+    ]
+  },
+  {
+    "id": "w-kolo-ebb3b4eb",
+    "ko": "보라색",
+    "pl": "fioletowy (kolor)",
+    "rom": "borasaek",
+    "level": 1,
+    "tts": "보라색",
+    "topic": "kolory",
+    "syllables": [
+      {
+        "char": "보",
+        "cho": "ㅂ",
+        "jung": "ㅗ",
+        "jong": "",
+        "rom": "bo"
+      },
+      {
+        "char": "라",
+        "cho": "ㄹ",
+        "jung": "ㅏ",
+        "jong": "",
+        "rom": "ra"
+      },
+      {
+        "char": "색",
+        "cho": "ㅅ",
+        "jung": "ㅐ",
+        "jong": "ㄱ",
+        "rom": "saek"
+      }
+    ]
+  },
+  {
+    "id": "w-kolo-eca3bced",
+    "ko": "주황색",
+    "pl": "pomarańczowy (kolor)",
+    "rom": "juhwangsaek",
+    "level": 1,
+    "tts": "주황색",
+    "topic": "kolory",
+    "syllables": [
+      {
+        "char": "주",
+        "cho": "ㅈ",
+        "jung": "ㅜ",
+        "jong": "",
+        "rom": "ju"
+      },
+      {
+        "char": "황",
+        "cho": "ㅎ",
+        "jung": "ㅘ",
+        "jong": "ㅇ",
+        "rom": "hwang"
+      },
+      {
+        "char": "색",
+        "cho": "ㅅ",
+        "jung": "ㅐ",
+        "jong": "ㄱ",
+        "rom": "saek"
+      }
+    ]
+  },
+  {
+    "id": "w-kolo-ebb684ed",
+    "ko": "분홍색",
+    "pl": "różowy (kolor)",
+    "rom": "bunhongsaek",
+    "level": 1,
+    "tts": "분홍색",
+    "topic": "kolory",
+    "syllables": [
+      {
+        "char": "분",
+        "cho": "ㅂ",
+        "jung": "ㅜ",
+        "jong": "ㄴ",
+        "rom": "bun"
+      },
+      {
+        "char": "홍",
+        "cho": "ㅎ",
+        "jung": "ㅗ",
+        "jong": "ㅇ",
+        "rom": "hong"
+      },
+      {
+        "char": "색",
+        "cho": "ㅅ",
+        "jung": "ㅐ",
+        "jong": "ㄱ",
+        "rom": "saek"
+      }
+    ]
+  },
+  {
+    "id": "w-kolo-ed9a8cec",
+    "ko": "회색",
+    "pl": "szary (kolor)",
+    "rom": "hoesaek",
+    "level": 1,
+    "tts": "회색",
+    "topic": "kolory",
+    "syllables": [
+      {
+        "char": "회",
+        "cho": "ㅎ",
+        "jung": "ㅚ",
+        "jong": "",
+        "rom": "hoe"
+      },
+      {
+        "char": "색",
+        "cho": "ㅅ",
+        "jung": "ㅐ",
+        "jong": "ㄱ",
+        "rom": "saek"
+      }
+    ]
+  },
+  {
+    "id": "w-kolo-ec8389",
+    "ko": "색",
+    "pl": "kolor",
+    "rom": "saek",
+    "level": 1,
+    "tts": "색",
+    "topic": "kolory",
+    "syllables": [
+      {
+        "char": "색",
+        "cho": "ㅅ",
+        "jung": "ㅐ",
+        "jong": "ㄱ",
+        "rom": "saek"
+      }
+    ]
+  },
+  {
+    "id": "w-licz-ec97acec",
+    "ko": "여섯",
+    "pl": "sześć",
+    "rom": "yeoseot",
+    "level": 1,
+    "tts": "여섯",
+    "topic": "liczby",
+    "syllables": [
+      {
+        "char": "여",
+        "cho": "ㅇ",
+        "jung": "ㅕ",
+        "jong": "",
+        "rom": "yeo"
+      },
+      {
+        "char": "섯",
+        "cho": "ㅅ",
+        "jung": "ㅓ",
+        "jong": "ㅅ",
+        "rom": "seos"
+      }
+    ]
+  },
+  {
+    "id": "w-licz-ec9dbcea",
+    "ko": "일곱",
+    "pl": "siedem",
+    "rom": "ilgop",
+    "level": 1,
+    "tts": "일곱",
+    "topic": "liczby",
+    "syllables": [
+      {
+        "char": "일",
+        "cho": "ㅇ",
+        "jung": "ㅣ",
+        "jong": "ㄹ",
+        "rom": "il"
+      },
+      {
+        "char": "곱",
+        "cho": "ㄱ",
+        "jung": "ㅗ",
+        "jong": "ㅂ",
+        "rom": "gop"
+      }
+    ]
+  },
+  {
+    "id": "w-licz-ec97aceb",
+    "ko": "여덟",
+    "pl": "osiem",
+    "rom": "yeodeol",
+    "level": 1,
+    "tts": "여덟",
+    "topic": "liczby",
+    "syllables": [
+      {
+        "char": "여",
+        "cho": "ㅇ",
+        "jung": "ㅕ",
+        "jong": "",
+        "rom": "yeo"
+      },
+      {
+        "char": "덟",
+        "cho": "ㄷ",
+        "jung": "ㅓ",
+        "jong": "ㄼ",
+        "rom": "deolb"
+      }
+    ]
+  },
+  {
+    "id": "w-licz-ec9584ed",
+    "ko": "아홉",
+    "pl": "dziewięć",
+    "rom": "ahop",
+    "level": 1,
+    "tts": "아홉",
+    "topic": "liczby",
+    "syllables": [
+      {
+        "char": "아",
+        "cho": "ㅇ",
+        "jung": "ㅏ",
+        "jong": "",
+        "rom": "a"
+      },
+      {
+        "char": "홉",
+        "cho": "ㅎ",
+        "jung": "ㅗ",
+        "jong": "ㅂ",
+        "rom": "hop"
+      }
+    ]
+  },
+  {
+    "id": "w-licz-ec97b4",
+    "ko": "열",
+    "pl": "dziesięć",
+    "rom": "yeol",
+    "level": 1,
+    "tts": "열",
+    "topic": "liczby",
+    "syllables": [
+      {
+        "char": "열",
+        "cho": "ㅇ",
+        "jung": "ㅕ",
+        "jong": "ㄹ",
+        "rom": "yeol"
+      }
+    ]
+  },
+  {
+    "id": "w-licz-ec8aa4eb",
+    "ko": "스물",
+    "pl": "dwadzieścia",
+    "rom": "seumul",
+    "level": 1,
+    "tts": "스물",
+    "topic": "liczby",
+    "syllables": [
+      {
+        "char": "스",
+        "cho": "ㅅ",
+        "jung": "ㅡ",
+        "jong": "",
+        "rom": "seu"
+      },
+      {
+        "char": "물",
+        "cho": "ㅁ",
+        "jung": "ㅜ",
+        "jong": "ㄹ",
+        "rom": "mul"
+      }
+    ]
+  },
+  {
+    "id": "w-licz-ebb0b1",
+    "ko": "백",
+    "pl": "sto",
+    "rom": "baek",
+    "level": 1,
+    "tts": "백",
+    "topic": "liczby",
+    "syllables": [
+      {
+        "char": "백",
+        "cho": "ㅂ",
+        "jung": "ㅐ",
+        "jong": "ㄱ",
+        "rom": "baek"
+      }
+    ]
+  },
+  {
+    "id": "w-licz-ecb29c",
+    "ko": "천",
+    "pl": "tysiąc",
+    "rom": "cheon",
+    "level": 1,
+    "tts": "천",
+    "topic": "liczby",
+    "syllables": [
+      {
+        "char": "천",
+        "cho": "ㅊ",
+        "jung": "ㅓ",
+        "jong": "ㄴ",
+        "rom": "cheon"
+      }
+    ]
+  },
+  {
+    "id": "w-licz-eba78c",
+    "ko": "만",
+    "pl": "dziesięć tysięcy",
+    "rom": "man",
+    "level": 1,
+    "tts": "만",
+    "topic": "liczby",
+    "syllables": [
+      {
+        "char": "만",
+        "cho": "ㅁ",
+        "jung": "ㅏ",
+        "jong": "ㄴ",
+        "rom": "man"
+      }
+    ]
+  },
+  {
+    "id": "w-rodz-ec96b4eb",
+    "ko": "어머니",
+    "pl": "matka (grzecznościowo)",
+    "rom": "eomeoni",
+    "level": 1,
+    "tts": "어머니",
+    "topic": "rodzina",
+    "syllables": [
+      {
+        "char": "어",
+        "cho": "ㅇ",
+        "jung": "ㅓ",
+        "jong": "",
+        "rom": "eo"
+      },
+      {
+        "char": "머",
+        "cho": "ㅁ",
+        "jung": "ㅓ",
+        "jong": "",
+        "rom": "meo"
+      },
+      {
+        "char": "니",
+        "cho": "ㄴ",
+        "jung": "ㅣ",
+        "jong": "",
+        "rom": "ni"
+      }
+    ]
+  },
+  {
+    "id": "w-rodz-ec9584eb",
+    "ko": "아버지",
+    "pl": "ojciec (grzecznościowo)",
+    "rom": "abeoji",
+    "level": 1,
+    "tts": "아버지",
+    "topic": "rodzina",
+    "syllables": [
+      {
+        "char": "아",
+        "cho": "ㅇ",
+        "jung": "ㅏ",
+        "jong": "",
+        "rom": "a"
+      },
+      {
+        "char": "버",
+        "cho": "ㅂ",
+        "jung": "ㅓ",
+        "jong": "",
+        "rom": "beo"
+      },
+      {
+        "char": "지",
+        "cho": "ㅈ",
+        "jung": "ㅣ",
+        "jong": "",
+        "rom": "ji"
+      }
+    ]
+  },
+  {
+    "id": "w-rodz-ed9895",
+    "ko": "형",
+    "pl": "starszy brat (mówiący: mężczyzna)",
+    "rom": "hyeong",
+    "level": 1,
+    "tts": "형",
+    "topic": "rodzina",
+    "syllables": [
+      {
+        "char": "형",
+        "cho": "ㅎ",
+        "jung": "ㅕ",
+        "jong": "ㅇ",
+        "rom": "hyeong"
+      }
+    ]
+  },
+  {
+    "id": "w-rodz-eb8884eb",
+    "ko": "누나",
+    "pl": "starsza siostra (mówiący: mężczyzna)",
+    "rom": "nuna",
+    "level": 1,
+    "tts": "누나",
+    "topic": "rodzina",
+    "syllables": [
+      {
+        "char": "누",
+        "cho": "ㄴ",
+        "jung": "ㅜ",
+        "jong": "",
+        "rom": "nu"
+      },
+      {
+        "char": "나",
+        "cho": "ㄴ",
+        "jung": "ㅏ",
+        "jong": "",
+        "rom": "na"
+      }
+    ]
+  },
+  {
+    "id": "w-rodz-ec98a4eb",
+    "ko": "오빠",
+    "pl": "starszy brat (mówiący: kobieta)",
+    "rom": "oppa",
+    "level": 1,
+    "tts": "오빠",
+    "topic": "rodzina",
+    "syllables": [
+      {
+        "char": "오",
+        "cho": "ㅇ",
+        "jung": "ㅗ",
+        "jong": "",
+        "rom": "o"
+      },
+      {
+        "char": "빠",
+        "cho": "ㅃ",
+        "jung": "ㅏ",
+        "jong": "",
+        "rom": "ppa"
+      }
+    ]
+  },
+  {
+    "id": "w-rodz-ec96b8eb",
+    "ko": "언니",
+    "pl": "starsza siostra (mówiący: kobieta)",
+    "rom": "eonni",
+    "level": 1,
+    "tts": "언니",
+    "topic": "rodzina",
+    "syllables": [
+      {
+        "char": "언",
+        "cho": "ㅇ",
+        "jung": "ㅓ",
+        "jong": "ㄴ",
+        "rom": "eon"
+      },
+      {
+        "char": "니",
+        "cho": "ㄴ",
+        "jung": "ㅣ",
+        "jong": "",
+        "rom": "ni"
+      }
+    ]
+  },
+  {
+    "id": "w-rodz-eb8f99ec",
+    "ko": "동생",
+    "pl": "młodsze rodzeństwo",
+    "rom": "dongsaeng",
+    "level": 1,
+    "tts": "동생",
+    "topic": "rodzina",
+    "syllables": [
+      {
+        "char": "동",
+        "cho": "ㄷ",
+        "jung": "ㅗ",
+        "jong": "ㅇ",
+        "rom": "dong"
+      },
+      {
+        "char": "생",
+        "cho": "ㅅ",
+        "jung": "ㅐ",
+        "jong": "ㅇ",
+        "rom": "saeng"
+      }
+    ]
+  },
+  {
+    "id": "w-rodz-eab080ec",
+    "ko": "가족",
+    "pl": "rodzina",
+    "rom": "gajok",
+    "level": 1,
+    "tts": "가족",
+    "topic": "rodzina",
+    "syllables": [
+      {
+        "char": "가",
+        "cho": "ㄱ",
+        "jung": "ㅏ",
+        "jong": "",
+        "rom": "ga"
+      },
+      {
+        "char": "족",
+        "cho": "ㅈ",
+        "jung": "ㅗ",
+        "jong": "ㄱ",
+        "rom": "jok"
+      }
+    ]
+  },
+  {
+    "id": "w-jedz-eab980ec",
+    "ko": "김치",
+    "pl": "kimchi (kiszona kapusta)",
+    "rom": "gimchi",
+    "level": 1,
+    "tts": "김치",
+    "topic": "jedzenie",
+    "syllables": [
+      {
+        "char": "김",
+        "cho": "ㄱ",
+        "jung": "ㅣ",
+        "jong": "ㅁ",
+        "rom": "gim"
+      },
+      {
+        "char": "치",
+        "cho": "ㅊ",
+        "jung": "ㅣ",
+        "jong": "",
+        "rom": "chi"
+      }
+    ]
+  },
+  {
+    "id": "w-jedz-ebb984eb",
+    "ko": "비빔밥",
+    "pl": "bibimbap (ryż z warzywami)",
+    "rom": "bibimbap",
+    "level": 1,
+    "tts": "비빔밥",
+    "topic": "jedzenie",
+    "syllables": [
+      {
+        "char": "비",
+        "cho": "ㅂ",
+        "jung": "ㅣ",
+        "jong": "",
+        "rom": "bi"
+      },
+      {
+        "char": "빔",
+        "cho": "ㅂ",
+        "jung": "ㅣ",
+        "jong": "ㅁ",
+        "rom": "bim"
+      },
+      {
+        "char": "밥",
+        "cho": "ㅂ",
+        "jung": "ㅏ",
+        "jong": "ㅂ",
+        "rom": "bap"
+      }
+    ]
+  },
+  {
+    "id": "w-jedz-eb9dbceb",
+    "ko": "라면",
+    "pl": "ramyeon (zupka)",
+    "rom": "ramyeon",
+    "level": 1,
+    "tts": "라면",
+    "topic": "jedzenie",
+    "syllables": [
+      {
+        "char": "라",
+        "cho": "ㄹ",
+        "jung": "ㅏ",
+        "jong": "",
+        "rom": "ra"
+      },
+      {
+        "char": "면",
+        "cho": "ㅁ",
+        "jung": "ㅕ",
+        "jong": "ㄴ",
+        "rom": "myeon"
+      }
+    ]
+  },
+  {
+    "id": "w-jedz-ebb688ea",
+    "ko": "불고기",
+    "pl": "bulgogi (grillowane mięso)",
+    "rom": "bulgogi",
+    "level": 1,
+    "tts": "불고기",
+    "topic": "jedzenie",
+    "syllables": [
+      {
+        "char": "불",
+        "cho": "ㅂ",
+        "jung": "ㅜ",
+        "jong": "ㄹ",
+        "rom": "bul"
+      },
+      {
+        "char": "고",
+        "cho": "ㄱ",
+        "jung": "ㅗ",
+        "jong": "",
+        "rom": "go"
+      },
+      {
+        "char": "기",
+        "cho": "ㄱ",
+        "jung": "ㅣ",
+        "jong": "",
+        "rom": "gi"
+      }
+    ]
+  },
+  {
+    "id": "w-jedz-eba78ceb",
+    "ko": "만두",
+    "pl": "pierogi",
+    "rom": "mandu",
+    "level": 1,
+    "tts": "만두",
+    "topic": "jedzenie",
+    "syllables": [
+      {
+        "char": "만",
+        "cho": "ㅁ",
+        "jung": "ㅏ",
+        "jong": "ㄴ",
+        "rom": "man"
+      },
+      {
+        "char": "두",
+        "cho": "ㄷ",
+        "jung": "ㅜ",
+        "jong": "",
+        "rom": "du"
+      }
+    ]
+  },
+  {
+    "id": "w-jedz-eb8badea",
+    "ko": "닭고기",
+    "pl": "kurczak (mięso)",
+    "rom": "dakgogi",
+    "level": 1,
+    "tts": "닭고기",
+    "topic": "jedzenie",
+    "syllables": [
+      {
+        "char": "닭",
+        "cho": "ㄷ",
+        "jung": "ㅏ",
+        "jong": "ㄺ",
+        "rom": "dalk"
+      },
+      {
+        "char": "고",
+        "cho": "ㄱ",
+        "jung": "ㅗ",
+        "jong": "",
+        "rom": "go"
+      },
+      {
+        "char": "기",
+        "cho": "ㄱ",
+        "jung": "ㅣ",
+        "jong": "",
+        "rom": "gi"
+      }
+    ]
+  },
+  {
+    "id": "w-jedz-ec868cea",
+    "ko": "소고기",
+    "pl": "wołowina",
+    "rom": "sogogi",
+    "level": 1,
+    "tts": "소고기",
+    "topic": "jedzenie",
+    "syllables": [
+      {
+        "char": "소",
+        "cho": "ㅅ",
+        "jung": "ㅗ",
+        "jong": "",
+        "rom": "so"
+      },
+      {
+        "char": "고",
+        "cho": "ㄱ",
+        "jung": "ㅗ",
+        "jong": "",
+        "rom": "go"
+      },
+      {
+        "char": "기",
+        "cho": "ㄱ",
+        "jung": "ㅣ",
+        "jong": "",
+        "rom": "gi"
+      }
+    ]
+  },
+  {
+    "id": "w-jedz-eab384eb",
+    "ko": "계란",
+    "pl": "jajko",
+    "rom": "gyeran",
+    "level": 1,
+    "tts": "계란",
+    "topic": "jedzenie",
+    "syllables": [
+      {
+        "char": "계",
+        "cho": "ㄱ",
+        "jung": "ㅖ",
+        "jong": "",
+        "rom": "gye"
+      },
+      {
+        "char": "란",
+        "cho": "ㄹ",
+        "jung": "ㅏ",
+        "jong": "ㄴ",
+        "rom": "ran"
+      }
+    ]
+  }
+]
