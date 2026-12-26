@@ -8,7 +8,7 @@ process.env.KT_PRIVATE_DIR = tmp();
 for (const k of ['DEEPSEEK_API_KEY', 'MIMO_API_KEY']) delete process.env[k]; // test nigdy nie woła mózgu
 fs.writeFileSync(
   path.join(process.env.KT_PRIVATE_DIR, 'zdania.json'),
-  JSON.stringify([{ id: 'z-test-01', lesson: '2030-01-01', text: '저는 학생입니다', pl: 'Jestem uczniem.', words: [['저는', 'ja'], ['학생입니다', 'jestem uczniem']] }])
+  JSON.stringify([{ id: 'z-test-01', lesson: '2030-01-01', text: '저는 의사예요', pl: 'Jestem lekarzem.', words: [['저는', 'ja'], ['의사예요', 'jestem lekarzem']] }])
 );
 const C = require('../lib/content');
 const H = require('../lib/hangul');
@@ -53,7 +53,7 @@ test('etykieta karty: text, potem ko, potem char', () => {
   assert.equal(C.textOf({ ko: 'b', char: 'c' }), 'b');
   assert.equal(C.textOf({ char: 'c' }), 'c');
   const z = C.loadDeck('zdania')[0];
-  assert.equal(C.itemLabel('zdania', z), '저는 학생입니다 (Jestem uczniem.)');
+  assert.equal(C.itemLabel('zdania', z), '저는 의사예요 (Jestem lekarzem.)');
   assert.equal(brain.focusItem('zdania', z.id).label, z.text);
   assert.equal(brain.normalizeModule('Zdania ze słuchu'), 'zdania');
   const { catalog } = brain.buildDigest();
@@ -117,5 +117,25 @@ test('runda „Na teraz” ma pięć nowych zdań, a blok powtórek nie wciąga 
   setNew(0);
   tasks = run();
   assert.deepEqual(tasks.map((t) => t.item), [ids()[1]]);
+  setNew(5);
+});
+
+test('zdania, które jeszcze czekają na termin, nie skracają rundy „Na teraz”', () => {
+  // wszystkie widziane zdania: źle, potem dobrze = słabe, ale do powtórki dopiero jutro
+  for (const id of ids().slice(0, 7)) for (const ok of [false, true]) answer(id, ok);
+  assert.ok(!local().blocks.some((b) => b.module === 'zdania' && !b.new));
+  const h = require('../lib/store').loadHistory();
+  const blocks = [
+    { module: 'zdania', focus: ids().slice(0, 5), count: 12, why: '', new: false },
+    { module: 'spolgloski', focus: [], count: 8, why: '', new: false },
+    { module: 'samogloski', focus: [], count: 8, why: '', new: false },
+  ];
+  h.suggestions.push({ id: 'n-weak', ts: Date.now(), source: 'local', headline: '', notes: [], blocks });
+  setNew(0);
+  const count = (mod) => T.startSession({ source: 'now', suggestion_id: 'n-weak' }).tasks.filter((t) => t.mod === mod && t.phase === 'odpytanie').length;
+  assert.equal(count('zdania'), 0);
+  assert.ok(count('spolgloski') > 10, 'wolne miejsca przechodzą na inne bloki');
+  setNew(20);
+  assert.equal(local().blocks.find((b) => b.module === 'zdania').focus.length, Math.min(20, ids().length - 7));
   setNew(5);
 });

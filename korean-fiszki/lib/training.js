@@ -294,13 +294,15 @@ function startSession({ source = 'deck', deck, suggestion_id, focus, label, max_
     }
     const nut = letterPhase ? [] : orzechTasks(jamoForKeys(sugBlocks.filter((b) => !b.new).flatMap((b) => b.focus)), tuning.get('orzech_size'));
     const quiz = Math.max(4, tuning.get('now_session_size') - nut.length - recallWanted);
-    // nowe zdania mają własny limit, więc ich liczby nie skalujemy; reszta dzieli się tym, co zostało
-    const fixed = (b) => b.module === 'zdania' && b.new;
-    const reserved = sugBlocks.filter(fixed).reduce((n, b) => n + b.count, 0);
+    // zdania dobieramy najpierw: mają własny limit nowych, a widziane wchodzą tylko po terminie,
+    // więc bywa ich mniej niż w planie — wolne miejsca biorą pozostałe bloki
+    const sentences = new Map(sugBlocks.filter((b) => b.module === 'zdania').map((b) => [b, flashQueue('zdania', { focus: b.focus, count: b.count, ...(!b.new && { maxNew: 0 }) })]));
+    const fixed = (b) => sentences.has(b);
+    const reserved = [...sentences.values()].reduce((n, part) => n + part.length, 0);
     const open = sugBlocks.filter((b) => !fixed(b));
     const total = reserved + (open.length ? Math.max(4, quiz - reserved) : 0);
     const sum = open.reduce((n, b) => n + (Number(b.count) || 0), 0) || 1;
-    const counts = sugBlocks.map((b) => (fixed(b) ? b.count : Math.max(2, Math.round(((Number(b.count) || 8) * (total - reserved)) / sum))));
+    const counts = sugBlocks.map((b) => (fixed(b) ? sentences.get(b).length : Math.max(2, Math.round(((Number(b.count) || 8) * (total - reserved)) / sum))));
     for (let i = 0; counts.reduce((a, c) => a + c, 0) !== total && i < 200; i++) {
       const j = i % counts.length;
       if (fixed(sugBlocks[j])) continue;
@@ -310,7 +312,7 @@ function startSession({ source = 'deck', deck, suggestion_id, focus, label, max_
     const parts = sugBlocks.map((b, bi) => {
       const count = counts[bi];
       const scope = b.scope || (letterPhase && b.module === 'polaczenia' ? { deck: 'polaczenia', kind: L.VOWEL_KIND } : null);
-      const part = b.module === 'batchim' ? batchimTasks({ focus: b.focus, count }).tasks : flashQueue(b.module, { focus: b.focus, count, scope, ...(b.module === 'zdania' && !b.new && { maxNew: 0 }) });
+      const part = fixed(b) ? sentences.get(b) : b.module === 'batchim' ? batchimTasks({ focus: b.focus, count }).tasks : flashQueue(b.module, { focus: b.focus, count, scope });
       part.forEach((t) => {
         t.block = bi;
         if (b.new) t.is_new_block = true;

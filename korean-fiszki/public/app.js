@@ -763,7 +763,7 @@ async function startTraining(params) {
     $('#choice-zone').hidden = true;
     const dz = $('#done-zone');
     dz.hidden = false;
-    dz.innerHTML = `<div class="done-card"><p class="done-title">Brak kart</p><p class="muted">Wszystko odpoczywa (zapamiętane wiele razy). Wróć później albo wybierz inny moduł.</p>
+    dz.innerHTML = `<div class="done-card"><p class="done-title">Brak kart</p><p class="muted">Na razie nie ma tu nic do ćwiczenia. Wróć później albo wybierz inny moduł.</p>
       <button class="button mt-3" data-go="home">Wróć</button></div>`;
     updateProgress();
     return;

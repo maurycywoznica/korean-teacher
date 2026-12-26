@@ -52,12 +52,14 @@ function localSuggestion(digest) {
   for (const deck of C.FLASH_DECKS) {
     if (require('./letters').vowelCompoundMastery() < 0.6 && deck === 'slowa') continue;
     const m = digest.modules[deck];
-    const rows = [...m.overdue, ...m.weakest];
+    // zdanie wraca dopiero po terminie, więc słabe, ale świeże, nie zajmują miejsca w rundzie
+    const sentences = deck === 'zdania';
+    const rows = sentences ? m.overdue : [...m.overdue, ...m.weakest];
     const focus = [...new Set(rows.map((r) => r.id))].slice(0, 8);
-    const need = m.due_count + m.weak_count * 1.5;
+    const need = m.due_count + (sentences ? 0 : m.weak_count * 1.5);
     if (need > 0 && focus.length) {
-      const worst = deck === 'zdania' ? null : m.weakest[0];
-      cands.push({ module: deck, focus, need, labels: deck === 'zdania' ? ['zdania ze słuchu'] : rows.slice(0, 3).map((r) => r.label.split(' (')[0]), why: m.due_count ? `${m.due_count} czeka na powtórkę${worst ? `, najsłabiej: ${worst.label.split(' (')[0]}` : ''}` : 'najsłabsze karty' });
+      const worst = sentences ? null : m.weakest[0];
+      cands.push({ module: deck, focus, need, max: sentences ? m.due_count : Infinity, labels: sentences ? ['zdania ze słuchu'] : rows.slice(0, 3).map((r) => r.label.split(' (')[0]), why: m.due_count ? `${m.due_count} czeka na powtórkę${worst ? `, najsłabiej: ${worst.label.split(' (')[0]}` : ''}` : 'najsłabsze karty' });
     }
   }
   const bSkills = digest.modules.batchim.skills.filter((s) => s.unlocked);
@@ -87,18 +89,19 @@ function localSuggestion(digest) {
     }
   }
   // nowe zdania mają własny limit, niezależny od „nowych rzeczy”
-  const freshSentences = digest.modules.zdania.unseen_sample.map((x) => x.split('=')[0]).slice(0, tuning.get('new_sentences'));
+  const seenSentences = C.deckStates('zdania').states;
+  const freshSentences = C.loadDeck('zdania').map((z) => z.id).filter((id) => !seenSentences.get(id).n).slice(0, tuning.get('new_sentences'));
   if (freshSentences.length) newBlocks.push({ module: 'zdania', focus: freshSentences, count: freshSentences.length, why: 'posłuchaj i sprawdź, czy rozumiesz', new: true });
   const newTotal = newBlocks.reduce((s, b) => s + b.focus.length, 0); // ile nowych rzeczy
   const rest = Math.max(S - newBlocks.reduce((s, b) => s + b.count, 0), 8);
   const needSum = picks.reduce((s, c) => s + c.need, 0) || 1;
   // żaden moduł nie zjada całej rundy (max ~40%), reszta rozdzielona po równo
   const cap = Math.ceil(S * 0.4);
-  const counts = picks.map((c) => Math.min(cap, Math.max(5, Math.round((rest * c.need) / needSum))));
+  const counts = picks.map((c) => Math.min(cap, c.max ?? Infinity, Math.max(5, Math.round((rest * c.need) / needSum))));
   let left = rest - counts.reduce((a, b) => a + b, 0);
   for (let i = 0; left > 0 && i < 50; i++) {
     const j = i % counts.length;
-    if (counts[j] < cap) {
+    if (counts[j] < Math.min(cap, picks[j]?.max ?? Infinity)) {
       counts[j] += 1;
       left -= 1;
     }
