@@ -22,6 +22,9 @@ function applyTheme(theme) {
   document.documentElement.setAttribute('data-theme', theme === 'dark' ? 'dark' : 'light');
 }
 
+// tekst karty w języku nauki: zdania mają `text`, słówka i zwroty `ko`, litery `char`
+const textOf = (item) => item.text || item.ko || item.char;
+
 const state = {
   autoplay: localStorage.getItem('kt-autoplay') !== '0',
   view: null,
@@ -40,6 +43,7 @@ const MODULE_LABELS = {
   polaczenia: 'Połączenia',
   slowa: 'Słówka',
   frazy: 'Zwroty',
+  zdania: 'Zdania ze słuchu',
   gramatyka: 'Gramatyka',
   batchim: 'Batchim',
   powtorka: 'Sprawdzian pamięci',
@@ -125,7 +129,7 @@ function stopAudio() {
     state.audio = null;
   }
 }
-function playUrl(src) {
+function playUrl(src, onError) {
   stopAudio();
   state.readQueue = null;
   const audio = new Audio(src);
@@ -134,10 +138,13 @@ function playUrl(src) {
     if (state.audio === audio) state.audio = null;
   };
   audio.addEventListener('ended', done);
-  audio.addEventListener('error', done);
-  audio.play().catch(done);
+  audio.addEventListener('error', () => {
+    if (onError && state.audio === audio) onError();
+    done();
+  });
+  audio.play().catch(() => audio.error || done());
 }
-const playSay = (text) => playUrl(`/api/tts/say?q=${encodeURIComponent(text)}`);
+const playSay = (text, onError) => playUrl(`/api/tts/say?q=${encodeURIComponent(text)}`, onError);
 
 function playQueue(urls) {
   stopAudio();
@@ -252,7 +259,7 @@ function nowBlock(b) {
     .join('');
   return `<div class="now-block ${b.new ? 'is-new' : ''}">
     <div class="now-block-head"><strong>${esc(b.label)}</strong>${b.new ? tag('nowe', 'is-warning is-light') : ''}${b.pattern ? tag('wzorzec', 'is-info is-light') : ''}<span class="muted is-size-7 ml-auto">${b.count} zadań</span></div>
-    ${chips ? `<div class="tags">${chips}${items.length > 8 ? '<span class="tag is-rounded">…</span>' : ''}</div>` : '<p class="muted is-size-7">dobierane z Twoich wyników</p>'}
+    ${chips ? `<div class="tags">${chips}${items.length > 8 ? '<span class="tag is-rounded">…</span>' : ''}</div>` : b.module === 'zdania' ? '' : '<p class="muted is-size-7">dobierane z Twoich wyników</p>'}
     ${b.why ? `<p class="now-block-why">${escK(b.why)}</p>` : ''}
   </div>`;
 }
@@ -866,24 +873,54 @@ function flip() {
   const s = state.session;
   if (!s || currentTask()?.kind !== 'flash') return;
   s.flipped = !s.flipped;
+  if (s.flipped && !s.revealed) {
+    s.revealed = true;
+    if (isSentence(currentTask())) revealSentence(currentTask().card);
+  }
   $('#flashcard-inner').classList.toggle('flipped', s.flipped);
   setCardSides(s.flipped);
   if (!s.flipped) stopAudio();
   else if (state.autoplay) playCurrentAudio();
 }
 
+// ---------- zdanie ze słuchu: przód to sam dźwięk; tył wypełniamy dopiero przy odwróceniu ----------
+const isSentence = (t) => t?.mod === 'zdania';
+
+function lockGrade(locked) {
+  $('#btn-forget').disabled = locked;
+  $('#btn-remember').disabled = locked;
+}
+
+function revealSentence(item) {
+  $('#back-char').textContent = item.text;
+  $('#back-syllables').innerHTML = item.words
+    .map(([w, pl]) => `<button type="button" class="syllable-btn" data-say="${esc(w)}" title="kliknij, aby usłyszeć słowo">
+      <span class="syllable-char">${esc(w)}</span><span class="syllable-rom">${esc(pl)}</span></button>`)
+    .join('');
+  $('#back-details').innerHTML = `<p class="sentence-pl">${esc(item.pl)}</p>${item.note ? `<div class="detail-note">${esc(item.note)}</div>` : ''}`;
+  lockGrade(false);
+}
+
 function renderCard(t) {
   stopAudio();
   const s = state.session;
   const item = t.card;
+  const sentence = isSentence(t);
   s.flipped = false;
+  s.revealed = false;
+  $('#flashcard').classList.toggle('is-sentence', sentence);
+  $('#btn-front-hear').hidden = !sentence;
+  $('#front-hint').textContent = sentence ? 'Posłuchaj. Co to znaczy?' : 'kliknij, aby odwrócić';
+  $('#btn-forget').innerHTML = `${sentence ? 'Nie rozumiem' : 'Nie wiem'} <kbd>1</kbd>`;
+  $('#btn-remember').innerHTML = `${sentence ? 'Rozumiem' : 'Zapamiętane'} <kbd>2</kbd>`;
+  lockGrade(sentence);
   $('#flash-actions').hidden = false;
   $('#flash-next-actions').hidden = true;
   $('#flashcard-inner').classList.remove('flipped');
   setCardSides(false);
 
   const isWord = t.mod === 'slowa' || t.mod === 'frazy';
-  const display = item.ko || item.char;
+  const display = sentence ? '' : textOf(item);
   $('#front-char').textContent = display;
   $('#back-char').textContent = display;
   const syl = isWord && item.syllables?.length ? syllableButtons(item) : '';
@@ -891,7 +928,9 @@ function renderCard(t) {
   $('#back-syllables').innerHTML = syl;
 
   const rows = [];
-  if (isWord) {
+  if (sentence) {
+    // tył wypełni revealSentence()
+  } else if (isWord) {
     rows.push(detailRow('Polski', item.pl));
     rows.push(detailRow('Czytanie', item.rom));
     if (t.mod === 'slowa' && item.level) rows.push(detailRow('Poziom', String(item.level)));
@@ -904,16 +943,17 @@ function renderCard(t) {
     if (item.name_pl) rows.push(detailRow('Nazwa (PL)', item.name_pl));
     rows.push(detailRow('IPA', item.ipa));
   }
-  let extra = item.note ? `<div class="detail-note">${esc(item.note)}</div>` : '';
+  let extra = item.note && !sentence ? `<div class="detail-note">${esc(item.note)}</div>` : '';
   if (isWord && item.syllables?.length) extra += item.syllables.map(structureBlock).join('');
   $('#back-details').innerHTML = rows.join('') + extra;
 
   const p = item.progress || { remembered: 0, forgotten: 0 };
   $('#front-badge').hidden = p.remembered + p.forgotten > 0;
-  const bits = [`Zapamiętane: ${p.remembered}`, `Nie umiem: ${p.forgotten}`];
+  const bits = sentence ? [`Rozumiem: ${p.remembered}`, `Nie rozumiem: ${p.forgotten}`] : [`Zapamiętane: ${p.remembered}`, `Nie umiem: ${p.forgotten}`];
   if (item.is_review) bits.push('→ powtórka z poprzedniej sesji');
   $('#session-meta').textContent = bits.join(' · ');
   // immersja: zwroty same się odzywają, żeby od razu się osłuchiwać
+  if (sentence) playCurrentAudio(); // bez dźwięku nie ma pytania, więc gra też przy wyłączonym „auto”
   if (t.mod === 'frazy' && state.autoplay) playUrl(`/api/tts/${t.mod}/${encodeURIComponent(t.item)}`);
 }
 
@@ -921,7 +961,13 @@ function playCurrentAudio() {
   const s = state.session;
   const t = currentTask();
   if (!t) return;
-  if (t.kind === 'flash') {
+  if (isSentence(t)) {
+    playSay(t.card.text, () => {
+      const msg = 'Nie udało się odtworzyć nagrania (brak internetu albo klucza głosu).';
+      $('#front-hint').textContent = `${msg} Odwróć kartę i przeczytaj zdanie.`;
+      if (s.flipped) toast(msg);
+    });
+  } else if (t.kind === 'flash') {
     if (!s.flipped) return;
     playUrl(`/api/tts/${t.mod}/${encodeURIComponent(t.item)}`);
   } else if (t.tts) {
@@ -932,7 +978,7 @@ function playCurrentAudio() {
 async function answerFlash(ok) {
   const s = state.session;
   const t = currentTask();
-  if (!t || t.kind !== 'flash' || s.busy || s.answered) return;
+  if (!t || t.kind !== 'flash' || s.busy || s.answered || (isSentence(t) && !s.revealed)) return;
   s.busy = true;
   const r = await post('/api/train/answer', {
     session_id: s.session_id,
@@ -1110,14 +1156,15 @@ async function finishTraining() {
   const pct = total ? Math.round((s.ok / total) * 100) : 0;
   const isNow = s.params.source === 'now';
   const isFlash = s.tasks.some((t) => t.kind === 'flash') && !isNow;
+  const onlySentences = !isNow && s.tasks.every(isSentence);
   const minutes = Math.max(1, Math.round((Date.now() - s.startedAt) / 60000));
   const extra = r.brain_started ? note('info', '🧠 Mózg już układa następną rundę z dzisiejszych wyników.') : '';
   dz.innerHTML = doneHtml({
     title: isNow ? 'Runda zaliczona!' : 'Koniec sesji',
     score: `${pct}%`,
-    scoreLabel: isFlash ? 'zapamiętanych' : 'poprawnych odpowiedzi',
+    scoreLabel: onlySentences ? 'zrozumianych' : isFlash ? 'zapamiętanych' : 'poprawnych odpowiedzi',
     tone: pct >= 80 ? 'ok' : pct >= 50 ? 'mid' : 'low',
-    stats: [[isFlash ? 'zapamiętane' : 'dobrze', s.ok, 'green'], [isFlash ? 'nie umiem' : 'źle', s.bad, 'red'], ['najdłuższa seria', `🔥 ${s.best}`, 'gold'], ['czas', `${minutes} min`, 'blue']],
+    stats: [[onlySentences ? 'rozumiem' : isFlash ? 'zapamiętane' : 'dobrze', s.ok, 'green'], [onlySentences ? 'nie rozumiem' : isFlash ? 'nie umiem' : 'źle', s.bad, 'red'], ['najdłuższa seria', `🔥 ${s.best}`, 'gold'], ['czas', `${minutes} min`, 'blue']],
     extra,
     actions: `<button class="button is-primary is-medium" id="btn-restart">${isNow ? 'Jeszcze runda →' : 'Nowa sesja'} <kbd>Enter</kbd></button>
       ${s.params.lesson ? `<a class="button" href="#wiedza/batchim/${esc(s.params.lesson)}">Wróć do lekcji</a>` : ''}
@@ -1181,7 +1228,7 @@ async function showStats() {
     .join('');
 
   const idMap = {};
-  for (const mode of ['samogloski', 'spolgloski', 'polaczenia', 'slowa', 'frazy']) {
+  for (const mode of ['samogloski', 'spolgloski', 'polaczenia', 'slowa', 'frazy', 'zdania']) {
     for (const it of await deckData(mode)) idMap[`${mode}:${it.id}`] = it;
   }
   const items = [...st.items].sort((a, b) => b.forgotten - b.remembered - (a.forgotten - a.remembered));
@@ -1189,7 +1236,7 @@ async function showStats() {
     ? items
         .map((it) => {
           const item = idMap[it.key] || {};
-          const label = item.ko || item.char || it.key.split(':')[1] || '?';
+          const label = textOf(item) || it.key.split(':')[1] || '?';
           const sub = item.pl || item.name_pl || item.name_en || it.key;
           return `<div class="stats-item">
             <div class="char">${esc(label)}</div>
@@ -1281,7 +1328,7 @@ function fillSettings(s) {
     : 'Brak klucza ElevenLabs — przyciski dźwięku nie zadziałają (klucz w <code>.env.local</code> → ELEVENLABS_ENV).';
 
   // wielkości porcji („Nauka — ile ćwiczysz”) — ustawiane ręcznie, mózg tylko proponuje
-  const TUNE_FIELDS = ['now_session_size', 'orzech_size', 'flash_session_size', 'batchim_session_size', 'new_per_session', 'hide_after'];
+  const TUNE_FIELDS = ['now_session_size', 'orzech_size', 'flash_session_size', 'batchim_session_size', 'new_per_session', 'new_sentences', 'hide_after'];
   const tuneWrap = $('#tuning-fields');
   tuneWrap.innerHTML = (s.tuning || [])
     .filter((p) => TUNE_FIELDS.includes(p.key))
@@ -2063,10 +2110,10 @@ function bindGlobal() {
     if (e.target.closest('[data-speak], .syllable-btn')) return;
     flip();
   });
-  $('[data-speak]').addEventListener('click', (e) => {
+  $$('[data-speak]').forEach((b) => b.addEventListener('click', (e) => {
     e.stopPropagation();
     playCurrentAudio();
-  });
+  }));
   $('#btn-flip').addEventListener('click', flip);
   $('#btn-remember').addEventListener('click', () => answerFlash(true));
   $('#btn-forget').addEventListener('click', () => answerFlash(false));
@@ -2151,7 +2198,12 @@ function bindGlobal() {
     const t = currentTask();
     if (!t) return;
     if (t.kind === 'flash') {
-      if (state.session.answered && (e.code === 'Enter' || e.code === 'Space')) {
+      // strzałki jak w fiszkach z lekcji: ← źle, → dobrze, ↓ odwraca, ↑ gra
+      const arrow = !e.metaKey && !e.ctrlKey && !e.altKey && { ArrowLeft: () => answerFlash(false), ArrowRight: () => answerFlash(true), ArrowDown: () => !state.session.answered && flip(), ArrowUp: playCurrentAudio }[e.key];
+      if (arrow) {
+        e.preventDefault();
+        arrow();
+      } else if (state.session.answered && (e.code === 'Enter' || e.code === 'Space')) {
         e.preventDefault();
         nextTask();
       } else if (!state.session.answered && (e.code === 'Space' || e.code === 'Enter')) {

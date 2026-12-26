@@ -48,7 +48,29 @@ więc materiały z kursu, do których nie masz praw, nie trafią przypadkiem do 
 Lekcja może mieć też `homework` (`due` = termin), `recording`, `slides`, `links` i `related` (powiązania z resztą aplikacji).
 
 Tak samo dołożysz własne słówka, tematy Wiedzy, słowa batchimu i rozdziały: plik o tej samej nazwie w `data/private/`
-(`slowa.json`, `knowledge.json`, `batchim.json`, `chapters.json`) dokłada się do danych aplikacji.
+(`slowa.json`, `zdania.json`, `knowledge.json`, `batchim.json`, `chapters.json`) dokłada się do danych aplikacji.
+
+## Zdania ze słuchu
+
+Talia `zdania`: przód karty to samo nagranie, po odwróceniu widać zdanie, tłumaczenie, słowa do odsłuchania i uwagę.
+Oceniasz się dopiero po odwróceniu. Na sesję wchodzi najwyżej 5 nowych zdań (Ustawienia → „Ile nowych zdań na sesję”),
+po kolei z pliku. Zdania są w `data/zdania.json`, a własne, np. z zajęć, dopisz w `data/private/zdania.json`:
+
+```json
+[{
+  "id": "z-1125-01",
+  "lesson": "2026-11-25",
+  "text": "저도 학생이에요.",
+  "pl": "Ja też jestem uczniem.",
+  "words": [["저도", "ja też"], ["학생이에요", "jestem uczniem"]],
+  "note": "도 („też”) zastępuje 은/는."
+}]
+```
+
+- `id` nie zmieniaj, bo łączy zdanie z historią odpowiedzi.
+- `text` ma najwyżej 40 znaków: tylko Hangul, spacje i `. , ? !`. Słowa z `words` muszą po kolei składać się na całe zdanie.
+- `lesson` (data zajęć) i `note` są opcjonalne. Zdania z `lesson` wchodzą przed pozostałymi.
+- `npm test` sprawdza zapis i partykuły także w prywatnym pliku.
 
 ## Mózg (DeepSeek Flash, zapasowo MiMo)
 

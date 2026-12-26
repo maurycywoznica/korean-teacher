@@ -367,6 +367,14 @@ kbd {
 .detail-label { color: var(--bulma-text-weak); white-space: nowrap; }
 .detail-value { text-align: right; font-weight: 800; }
 .detail-note { margin-top: .6rem; color: var(--bulma-text-weak); font-size: .9rem; text-align: center; }
+/* zdanie ze słuchu: całe zdanie zamiast jednej litery */
+.is-sentence .char-main { font-size: 1.9rem; line-height: 1.35; text-align: center; word-break: keep-all; text-wrap: balance; }
+.is-sentence .flashcard-front .char-main { display: none; }
+.is-sentence .flashcard-front .char-hint { text-align: center; }
+.is-sentence .flashcard-back { padding-top: 4.4rem; }
+.is-sentence .syllable-char { font-size: 1.2rem; }
+.sticky-actions .button[disabled] { color: #fff; opacity: .4; }
+.sentence-pl { text-align: center; font-size: 1.15rem; font-weight: 800; }
 .sticky-actions {
   position: sticky;
   bottom: 1rem;
@@ -737,6 +745,8 @@ kbd {
   .ex-options.is-long { grid-template-columns: 1fr; }
   .ex-feedback-actions .button.is-primary { flex: 1 1 100%; }
   .session-header { gap: .65rem; }
+  .sticky-actions kbd { display: none; } /* trzy przyciski w jednym rzędzie, żeby nie zasłaniały karty */
+  .sticky-actions .button { font-size: .95rem; padding-inline: .75em; }
 }
 
 /* ---------- wiedza ---------- */

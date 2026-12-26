@@ -9,8 +9,8 @@
     document.documentElement.setAttribute('data-theme', localStorage.getItem('kt-theme') === 'dark' ? 'dark' : 'light');
   </script>
   <link rel="stylesheet" href="/vendor/bulma.min.css" />
-  <link rel="stylesheet" href="/app.css?v=20261215z" />
-  <link rel="stylesheet" href="/courses.css?v=20261215z" />
+  <link rel="stylesheet" href="/app.css?v=20261226a" />
+  <link rel="stylesheet" href="/courses.css?v=20261226a" />
 </head>
 <body>
   <!-- ikony: <svg class="ico"><use href="#i-…"/></svg> -->
@@ -146,6 +146,15 @@
           </div>
         </div>
         <div class="column is-half-tablet is-one-third-desktop">
+          <div class="card mode-card" tabindex="0" data-mode="zdania">
+            <div class="card-content">
+              <div class="mode-head"><div class="mode-icon"><svg class="ico" aria-hidden="true"><use href="#i-sound"/></svg></div><p class="title is-5">Zdania ze słuchu</p></div>
+              <p class="mode-desc">Słuchasz całego zdania i sprawdzasz, czy rozumiesz. Najpierw zdania z zajęć.</p>
+              <span class="tag is-rounded mode-count" id="count-zdania">—</span>
+            </div>
+          </div>
+        </div>
+        <div class="column is-half-tablet is-one-third-desktop">
           <div class="card mode-card" tabindex="0" data-go="grammar">
             <div class="card-content">
               <div class="mode-head"><div class="mode-icon is-link">은</div><p class="title is-5">Gramatyka</p></div>
@@ -198,9 +207,10 @@
             <div class="flashcard-inner" id="flashcard-inner">
               <div class="flashcard-front">
                 <span class="tag is-warning card-badge" id="front-badge" hidden>nowe ✨</span>
+                <button type="button" class="button is-primary is-speaker is-hero" id="btn-front-hear" data-speak title="Posłuchaj (S)" aria-label="Posłuchaj zdania" hidden><svg class="ico" aria-hidden="true"><use href="#i-sound"/></svg></button>
                 <div class="char-main ko" id="front-char">?</div>
                 <div class="syllable-row" id="front-syllables"></div>
-                <div class="char-hint muted">kliknij, aby odwrócić</div>
+                <div class="char-hint muted" id="front-hint">kliknij, aby odwrócić</div>
               </div>
               <div class="flashcard-back">
                 <button class="speaker" data-speak title="Odtwórz wymowę" aria-label="Odtwórz wymowę"><svg class="ico" aria-hidden="true"><use href="#i-sound"/></svg></button>
@@ -504,7 +514,7 @@
   </div>
 
   <div class="notification is-dark toast" id="toast" hidden></div>
-  <script src="/courses.js?v=20261215z"></script>
-  <script src="/app.js?v=20261215z"></script>
+  <script src="/courses.js?v=20261226a"></script>
+  <script src="/app.js?v=20261226a"></script>
 </body>
 </html>
