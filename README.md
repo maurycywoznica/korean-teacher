@@ -143,3 +143,7 @@ Testy na osobnej bazie: `KT_DB_DIR=/tmp/kt-test PORT=17399 node server.js`.
 - Diagnoza na starcie (`GET /api/dashboard`): następny rozdział, słabe punkty, liczniki; przyciski „Nadrabiam słabości” (auto-ćwiczenie z błędów) i „Sprawdzian pamięci”.
 - Każda sesja nauki zaczyna się fazą „powtorka” (sprawdzian pamięci bez podpowiedzi; `recall_size` w Ustawieniach).
 - Talia `frazy` (podstawowe zwroty, audio-first) i słówka tematyczne (`topic` w `data/slowa.json`: kolory, liczby, rodzina, jedzenie).
+
+## Licencja
+
+[MIT](LICENSE). Bulma w `korean-fiszki/public/vendor/` ma własną licencję MIT.
