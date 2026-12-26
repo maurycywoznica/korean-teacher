@@ -127,14 +127,13 @@ test('zdania, które jeszcze czekają na termin, nie skracają rundy „Na teraz
   const h = require('../lib/store').loadHistory();
   const blocks = [
     { module: 'zdania', focus: ids().slice(0, 5), count: 12, why: '', new: false },
-    { module: 'spolgloski', focus: [], count: 8, why: '', new: false },
-    { module: 'samogloski', focus: [], count: 8, why: '', new: false },
+    { module: 'batchim', focus: [], count: 8, why: '', new: false },
   ];
   h.suggestions.push({ id: 'n-weak', ts: Date.now(), source: 'local', headline: '', notes: [], blocks });
   setNew(0);
   const count = (mod) => T.startSession({ source: 'now', suggestion_id: 'n-weak' }).tasks.filter((t) => t.mod === mod && t.phase === 'odpytanie').length;
   assert.equal(count('zdania'), 0);
-  assert.ok(count('spolgloski') > 10, 'wolne miejsca przechodzą na inne bloki');
+  assert.ok(count('batchim') > 15, 'wolne miejsca przechodzą na inne bloki');
   setNew(20);
   assert.equal(local().blocks.find((b) => b.module === 'zdania').focus.length, Math.min(20, ids().length - 7));
   setNew(5);
